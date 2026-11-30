@@ -3,7 +3,7 @@
   "type": "python3",
   "executable": "sports_monitor.py",
   "description": "Monitor sports teams, live scores, game schedules and results in IoX",
-  "notice": "Configure the sports teams you want to monitor. No ESPN API key is required.",
+  "notice": "Configure Sports Monitor using its secure web interface at https://<eisy-IP-address>:8770. Create an administrator password on your first visit, then select your leagues and teams. Supports up to 32 teams. No ESPN API key is required.",
   "shortPoll": 30,
   "longPoll": 300
 }

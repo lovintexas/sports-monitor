@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sports Monitor</title>
+<style>
+:root {
+    color-scheme: light;
+    --blue: #2563eb;
+    --border: #dbe2ea;
+    --muted: #64748b;
+}
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    background: #f1f5f9;
+    color: #1e293b;
+    font: 15px Arial, sans-serif;
+}
+header {
+    background: #172b4d;
+    color: white;
+    padding: 20px 28px;
+}
+header h1 { margin: 0 0 5px; font-size: 25px; }
+header p { margin: 0; color: #cbd5e1; }
+main {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 18px;
+}
+.card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px #00000008;
+}
+.auth-card {
+    max-width: 440px;
+    margin: 45px auto;
+}
+h2 { margin: 0 0 18px; font-size: 21px; }
+label {
+    display: block;
+    font-weight: bold;
+    margin: 16px 0 6px;
+}
+input, select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font: inherit;
+    background: white;
+    color: inherit;
+}
+button {
+    border: 0;
+    border-radius: 6px;
+    padding: 11px 17px;
+    font: inherit;
+    cursor: pointer;
+    background: var(--blue);
+    color: white;
+}
+button:disabled {
+    opacity: .55;
+    cursor: wait;
+}
+button.secondary {
+    background: #e2e8f0;
+    color: #334155;
+}
+button.danger {
+    background: #b91c1c;
+}
+.auth-card button[type="submit"] {
+    width: 100%;
+    margin-top: 22px;
+}
+.link {
+    background: transparent;
+    color: var(--blue);
+    padding: 10px 0;
+}
+.muted { color: var(--muted); }
+.message {
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 16px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+.error {
+    color: #991b1b;
+    background: #fee2e2;
+}
+.success {
+    color: #166534;
+    background: #dcfce7;
+}
+.toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.toolbar h2 {
+    flex: 1;
+    margin: 0;
+}
+[hidden] { display: none !important; }
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+    gap: 16px;
+}
+.team-card {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 18px;
+    background: #fff;
+}
+.team-card h3 {
+    margin: 0 0 6px;
+    font-size: 19px;
+}
+.team-meta {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+.team-score {
+    font-size: 26px;
+    font-weight: bold;
+    margin: 12px 0;
+}
+.team-detail {
+    margin: 7px 0;
+    overflow-wrap: anywhere;
+}
+.team-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    border-top: 1px solid var(--border);
+    padding-top: 14px;
+    margin-top: 16px;
+}
+.team-actions button {
+    padding: 8px 12px;
+    font-size: 13px;
+}
+.online { color: #15803d; }
+.offline { color: #b91c1c; }
+.live-game { color: #b91c1c; font-weight: bold; }
+
+</style>
+</head>
+<body>
+<header>
+    <h1>Sports Monitor</h1>
+    <p>Live sports monitoring for eisy / IoX</p>
+</header>
+
+<main>
+<div id="loading" class="card auth-card">
+    Connecting to Sports Monitor...
+</div>
+
+<section id="auth" class="card auth-card" hidden>
+    <div id="auth-message" class="message" hidden></div>
+
+    <form id="setup-form" hidden>
+        <h2>Create Administrator Password</h2>
+        <p class="muted">
+            Welcome to Sports Monitor. Create a password to
+            secure your configuration interface.
+        </p>
+        <label for="setup-password">Password</label>
+        <input id="setup-password" type="password"
+               autocomplete="new-password" minlength="12"
+               maxlength="1024" required>
+        <label for="setup-confirm">Confirm password</label>
+        <input id="setup-confirm" type="password"
+               autocomplete="new-password" minlength="12"
+               maxlength="1024" required>
+        <p class="muted">Minimum 12 characters.</p>
+        <button type="submit">Create Password</button>
+    </form>
+
+    <form id="login-form" hidden>
+        <h2>Administrator Login</h2>
+        <label for="login-username">Username</label>
+        <input id="login-username" value="admin"
+               autocomplete="username" required>
+        <label for="login-password">Password</label>
+        <input id="login-password" type="password"
+               autocomplete="current-password" required>
+        <button type="submit">Log In</button>
+        <button type="button" class="link" id="forgot">
+            Forgot password?
+        </button>
+    </form>
+
+    <form id="recover-form" hidden>
+        <h2>Recover Administrator Password</h2>
+        <p class="muted">
+            Log into your eisy using SSH and run the following command
+            to generate a password recovery code.
+        </p>
+        <pre id="recovery-command" style="white-space:pre-wrap;overflow-wrap:anywhere;padding:12px;border:1px solid #ccc;border-radius:6px;font-size:13px;">__RECOVERY_COMMAND__</pre>
+        <button type="button" id="copy-recovery-command">
+            Copy Command
+        </button>
+        <p id="recovery-copy-status" class="muted" aria-live="polite"></p>
+        <p class="muted">
+            Enter the generated recovery code below and choose a new
+            administrator password. The recovery code expires after
+            15 minutes and can only be used once.
+            Your existing password remains valid until recovery
+            is completed.
+        </p>
+        <label for="recovery-code">Recovery code</label>
+        <input id="recovery-code" autocomplete="off" required>
+        <label for="recovery-password">New password</label>
+        <input id="recovery-password" type="password"
+               autocomplete="new-password" minlength="12" required>
+        <label for="recovery-confirm">Confirm new password</label>
+        <input id="recovery-confirm" type="password"
+               autocomplete="new-password" minlength="12" required>
+        <button type="submit">Reset Password</button>
+        <button type="button" class="link" id="recover-back">
+            Return to login
+        </button>
+    </form>
+
+    <form id="change-form" hidden>
+        <h2>Change Administrator Password</h2>
+        <label for="current-password">Current password</label>
+        <input id="current-password" type="password"
+               autocomplete="current-password" required>
+        <label for="new-password">New password</label>
+        <input id="new-password" type="password"
+               autocomplete="new-password" minlength="12" required>
+        <label for="new-confirm">Confirm new password</label>
+        <input id="new-confirm" type="password"
+               autocomplete="new-password" minlength="12" required>
+        <button type="submit">Change Password</button>
+        <button type="button" class="link" id="change-back">
+            Cancel
+        </button>
+    </form>
+</section>
+
+<section id="dashboard" hidden>
+    <div class="toolbar">
+        <h2>Sports Monitor Configuration</h2>
+        <button class="secondary" id="change-password">
+            Change Password
+        </button>
+        <button class="secondary" id="logout">Log Out</button>
+    </div>
+    <div id="dashboard-message" class="message" hidden></div>
+    <div class="card">
+        <h2>Add Team</h2>
+        <form id="add-team-form">
+            <label for="league-select">League</label>
+            <select id="league-select" required>
+                <option value="">Select a league</option>
+            </select>
+
+            <label for="team-search">Search teams</label>
+            <input id="team-search" type="search"
+                   placeholder="Enter team name or abbreviation"
+                   disabled>
+
+            <label for="team-select">Team</label>
+            <select id="team-select" required disabled>
+                <option value="">Select a league first</option>
+            </select>
+
+            <label for="team-name">IoX node name</label>
+            <input id="team-name" maxlength="64"
+                   placeholder="Select a team" required disabled>
+
+            <p id="discovery-status" class="muted"></p>
+            <button id="add-team-button" type="submit" disabled>
+                Add Team
+            </button>
+        </form>
+    </div>
+    <div id="team-dashboard" class="card">
+        <h2>Monitored Teams</h2>
+        <div id="team-list">Loading teams...</div>
+    </div>
+</section>
+</main>
+
+<script>
+"use strict";
+
+const $ = id => document.getElementById(id);
+let authenticated = false;
+let lastHeartbeat = 0;
+
+function message(id, text, type = "error") {
+    const element = $(id);
+    element.textContent = text;
+    element.className = "message " + type;
+    element.hidden = !text;
+}
+
+function showAuth(mode, text = "", type = "error") {
+    authenticated = mode === "change";
+    $("loading").hidden = true;
+    $("dashboard").hidden = true;
+    $("auth").hidden = false;
+
+    for (const name of ["setup", "login", "recover", "change"]) {
+        const form = $(name + "-form");
+        form.reset();
+        form.hidden = name !== mode;
+    }
+
+    message("auth-message", text, type);
+}
+
+async function api(path, data, activity = false) {
+    const options = {
+        credentials: "same-origin",
+        cache: "no-store",
+        headers: {}
+    };
+
+    if (data !== undefined) {
+        options.method = "POST";
+        options.headers["Content-Type"] = "application/json";
+        options.body = JSON.stringify(data);
+    }
+
+    if (activity) {
+        options.headers["X-User-Activity"] = "1";
+    }
+
+    const response = await fetch(path, options);
+    const result = await response.json();
+
+    if (!response.ok) {
+        if (response.status === 401 &&
+            !path.startsWith("/api/auth/login") &&
+            !path.startsWith("/api/auth/recover") &&
+            !path.startsWith("/api/auth/setup")) {
+            showAuth("login", "Your session has expired. Please log in again.");
+        }
+
+        throw new Error(
+            typeof result.detail === "string"
+                ? result.detail
+                : "Request failed (" + response.status + ")"
+        );
+    }
+
+    return result;
+}
+
+let discoveredTeams = [];
+let leagueDirectory = [];
+let discoveryGeneration = 0;
+
+async function loadLeagues() {
+    if (leagueDirectory.length) return;
+
+    leagueDirectory = await api("/api/leagues");
+
+    for (const league of leagueDirectory) {
+        $("league-select").add(
+            new Option(league.name, league.id)
+        );
+    }
+}
+
+function filterTeams() {
+    const query = $("team-search").value.trim().toLowerCase();
+    const select = $("team-select");
+
+    select.replaceChildren(new Option("Select a team", ""));
+
+    const matches = discoveredTeams.filter(team =>
+        [team.name, team.abbreviation]
+            .filter(Boolean)
+            .join(" ")
+            .toLowerCase()
+            .includes(query)
+    );
+
+    for (const team of matches) {
+        select.add(new Option(team.name, String(team.id)));
+    }
+
+    select.disabled = matches.length === 0;
+    $("team-name").value = "";
+    $("team-name").disabled = true;
+    $("add-team-button").disabled = true;
+
+    $("discovery-status").textContent =
+        matches.length + " of " +
+        discoveredTeams.length + " teams";
+}
+
+$("league-select").onchange = async () => {
+    const league = $("league-select").value;
+    const generation = ++discoveryGeneration;
+
+    discoveredTeams = [];
+    $("team-search").value = "";
+    $("team-search").disabled = true;
+    $("team-select").replaceChildren(
+        new Option("Select a team", "")
+    );
+    $("team-select").disabled = true;
+    $("team-name").value = "";
+    $("team-name").disabled = true;
+    $("add-team-button").disabled = true;
+
+    if (!league) {
+        $("discovery-status").textContent = "";
+        return;
+    }
+
+    $("discovery-status").textContent =
+        "Retrieving teams from ESPN...";
+
+    try {
+        const teams = await api(
+            "/api/teams/" + encodeURIComponent(league),
+            undefined,
+            true
+        );
+
+        if (generation !== discoveryGeneration) return;
+
+        discoveredTeams = teams;
+        $("team-search").disabled = false;
+        filterTeams();
+
+    } catch (error) {
+        if (generation !== discoveryGeneration) return;
+        $("discovery-status").textContent = error.message;
+    }
+};
+
+$("team-search").oninput = filterTeams;
+
+$("team-select").onchange = () => {
+    const team = discoveredTeams.find(
+        item => String(item.id) === $("team-select").value
+    );
+
+    $("team-name").value = team ? team.name : "";
+    $("team-name").disabled = !team;
+    $("add-team-button").disabled = !team;
+};
+
+$("add-team-form").onsubmit = async event => {
+    event.preventDefault();
+
+    const button = $("add-team-button");
+    button.disabled = true;
+    button.textContent = "Adding team...";
+
+    $("league-select").disabled = true;
+    $("team-search").disabled = true;
+    $("team-select").disabled = true;
+    $("team-name").disabled = true;
+
+    message("dashboard-message", "");
+
+    try {
+        const result = await api("/api/config/add", {
+            league: $("league-select").value,
+            id: $("team-select").value,
+            name: $("team-name").value.trim()
+        }, true);
+
+        await showDashboard();
+
+        message(
+            "dashboard-message",
+            result.name + " added successfully.",
+            "success"
+        );
+
+        $("team-select").value = "";
+        $("team-name").value = "";
+
+    } catch (error) {
+        message("dashboard-message", error.message);
+
+    } finally {
+        $("league-select").disabled = false;
+        $("team-search").disabled = false;
+        $("team-select").disabled = false;
+        $("team-select").onchange();
+        button.textContent = "Add Team";
+    }
+};
+
+let dashboardBusy = false;
+let refreshBusy = false;
+
+function makeElement(tag, text, className = "") {
+    const element = document.createElement(tag);
+    element.textContent = text;
+    if (className) element.className = className;
+    return element;
+}
+
+function formatTime(timestamp) {
+    if (!timestamp) return "Not available";
+
+    const date = new Date(Number(timestamp) * 1000);
+
+    if (Number.isNaN(date.getTime())) {
+        return "Not available";
+    }
+
+    return date.toLocaleString([], {
+        weekday: "short",
+        month: "short",
+        day: "numeric",
+        hour: "numeric",
+        minute: "2-digit"
+    });
+}
+
+function leagueName(id) {
+    const league = leagueDirectory.find(item => item.id === id);
+    return league ? league.name : id;
+}
+
+async function teamAction(path, data, successText, button) {
+    if (dashboardBusy) return;
+
+    dashboardBusy = true;
+    const original = button.textContent;
+    button.textContent = "Please wait...";
+
+    document.querySelectorAll(".team-actions button")
+        .forEach(item => item.disabled = true);
+
+    $("add-team-button").disabled = true;
+    message("dashboard-message", "");
+
+    try {
+        await api(path, data, true);
+        message("dashboard-message", successText, "success");
+    } catch (error) {
+        message("dashboard-message", error.message);
+    } finally {
+        dashboardBusy = false;
+        button.textContent = original;
+
+        document.querySelectorAll(".team-actions button")
+            .forEach(item => item.disabled = false);
+
+        $("add-team-button").disabled = !$("team-select").value;
+
+        await refreshDashboard();
+    }
+}
+
+function renderTeam(team, state) {
+    const card = makeElement("article", "", "team-card");
+
+    card.append(makeElement("h3", team.name || "Unnamed team"));
+
+    card.append(makeElement(
+        "div",
+        leagueName(team.league),
+        "team-meta"
+    ));
+
+    if (!team.valid) {
+        card.append(makeElement(
+            "p",
+            team.error || "Invalid team configuration",
+            "offline"
+        ));
+        return card;
+    }
+
+    const connection = !state
+        ? "Node not active — restart may be required"
+        : state.online === true
+            ? "Online"
+            : state.online === false
+                ? "Offline"
+                : "Waiting for data";
+
+    card.append(makeElement(
+        "div",
+        connection,
+        state?.online === true
+            ? "online"
+            : state?.online === false || !state
+                ? "offline"
+                : "muted"
+    ));
+
+    const schedule = state?.schedule || {};
+    const game = schedule.live_game ||
+                 schedule.current_game ||
+                 schedule.previous_game;
+
+    if (schedule.record) {
+        card.append(makeElement(
+            "div",
+            "Record: " + schedule.record,
+            "team-detail"
+        ));
+    }
+
+    if (game) {
+        card.append(makeElement(
+            "div",
+            game.state === "in"
+                ? "Live game"
+                : "Most recent game",
+            game.state === "in" ? "live-game" : "muted"
+        ));
+
+        card.append(makeElement(
+            "div",
+            "vs. " + (game.opponent_name || "Unknown opponent"),
+            "team-detail"
+        ));
+
+        if (game.team_score != null &&
+            game.opponent_score != null) {
+            card.append(makeElement(
+                "div",
+                game.team_score + " – " + game.opponent_score,
+                "team-score"
+            ));
+        }
+
+        card.append(makeElement(
+            "div",
+            game.status_detail || game.status || "",
+            "team-detail"
+        ));
+
+        if (game.rank != null) {
+            card.append(makeElement(
+                "div",
+                "Ranking: #" + game.rank,
+                "team-detail"
+            ));
+        }
+    } else {
+        card.append(makeElement(
+            "p",
+            "No recent game data",
+            "muted"
+        ));
+    }
+
+    const next = schedule.next_game;
+
+    card.append(makeElement(
+        "div",
+        next
+            ? "Next: " + (next.opponent_name || "TBD")
+            : "No upcoming game scheduled",
+        "team-detail"
+    ));
+
+    if (next) {
+        card.append(makeElement(
+            "div",
+            next.time_valid === false
+                ? "Game time TBD"
+                : formatTime(next.timestamp),
+            "team-detail"
+        ));
+
+        if (next.home_away || next.neutral_site) {
+            card.append(makeElement(
+                "div",
+                next.neutral_site
+                    ? "Neutral site"
+                    : next.home_away === "home" ? "Home" : "Away",
+                "team-detail"
+            ));
+        }
+    }
+
+    if (state?.last_success) {
+        card.append(makeElement(
+            "div",
+            "Last updated: " + formatTime(state.last_success),
+            "team-meta"
+        ));
+    }
+
+    if (state?.error) {
+        card.append(makeElement(
+            "div", state.error, "offline"
+        ));
+    }
+
+    const actions = makeElement("div", "", "team-actions");
+
+    const poll = makeElement("button", "Poll Now", "secondary");
+    poll.disabled = !state;
+
+    poll.onclick = () => teamAction(
+        "/api/poll",
+        {address: team.address},
+        "Poll requested for " + team.name + ".",
+        poll
+    );
+
+    const rename = makeElement("button", "Rename", "secondary");
+    rename.disabled = !state;
+
+    rename.onclick = () => {
+        const name = window.prompt("IoX node name:", team.name);
+
+        if (name === null || !name.trim() ||
+            name.trim() === team.name) return;
+
+        if (name.trim().length > 64) {
+            message("dashboard-message", "Maximum 64 characters.");
+            return;
+        }
+
+        teamAction(
+            "/api/config/rename",
+            {address: team.address, name: name.trim()},
+            "Team renamed successfully.",
+            rename
+        );
+    };
+
+    const remove = makeElement("button", "Remove", "danger");
+    remove.disabled = !state;
+
+    remove.onclick = () => {
+        if (!window.confirm(
+            "Remove " + team.name +
+            " from Sports Monitor? This will delete its IoX node " +
+            "and may affect programs referencing that node."
+        )) return;
+
+        teamAction(
+            "/api/config/remove",
+            {address: team.address},
+            team.name + " removed successfully.",
+            remove
+        );
+    };
+
+    actions.append(poll, rename, remove);
+    card.append(actions);
+
+    return card;
+}
+
+async function refreshDashboard() {
+    if (!authenticated || $("dashboard").hidden ||
+        dashboardBusy || refreshBusy) return;
+
+    refreshBusy = true;
+
+    try {
+        const [config, states] = await Promise.all([
+            api("/api/config"),
+            api("/api/states")
+        ]);
+
+        if (!authenticated || $("dashboard").hidden ||
+            dashboardBusy) return;
+
+        const list = $("team-list");
+
+        const summary = makeElement(
+            "p",
+            config.teams.length + " of " +
+            config.max_teams + " team slots configured",
+            "muted"
+        );
+
+        const grid = makeElement("div", "", "team-grid");
+
+        for (const team of config.teams) {
+            grid.append(renderTeam(team, states[team.address]));
+        }
+
+        list.replaceChildren(summary, grid);
+
+        if (!config.teams.length) {
+            list.append(makeElement(
+                "p",
+                "Select a league above to add your first team.",
+                "muted"
+            ));
+        }
+    } catch (error) {
+        message("dashboard-message", error.message);
+    } finally {
+        refreshBusy = false;
+    }
+}
+
+async function showDashboard() {
+    message("dashboard-message", "");
+    authenticated = true;
+    $("loading").hidden = true;
+    $("auth").hidden = true;
+    $("dashboard").hidden = false;
+
+    try {
+        await loadLeagues();
+        await refreshDashboard();
+    } catch (error) {
+        message("dashboard-message", error.message);
+    }
+}
+
+setInterval(refreshDashboard, 15000);
+
+function handleForm(id, callback) {
+    $(id).addEventListener("submit", async event => {
+        event.preventDefault();
+
+        const button = event.currentTarget.querySelector(
+            'button[type="submit"]'
+        );
+        const original = button.textContent;
+
+        button.disabled = true;
+        button.textContent = "Please wait...";
+        message("auth-message", "");
+
+        try {
+            await callback();
+        } catch (error) {
+            message("auth-message", error.message);
+        } finally {
+            button.disabled = false;
+            button.textContent = original;
+        }
+    });
+}
+
+handleForm("setup-form", async () => {
+    const password = $("setup-password").value;
+    const confirm = $("setup-confirm").value;
+
+    if (password !== confirm) {
+        throw new Error("Passwords do not match.");
+    }
+
+    await api("/api/auth/setup", {password, confirm});
+
+    showAuth(
+        "login",
+        "Administrator password created. Please log in.",
+        "success"
+    );
+});
+
+handleForm("login-form", async () => {
+    await api("/api/auth/login", {
+        username: $("login-username").value,
+        password: $("login-password").value
+    });
+
+    $("login-form").reset();
+    await showDashboard();
+});
+
+handleForm("recover-form", async () => {
+    await api("/api/auth/recover", {
+        code: $("recovery-code").value.trim(),
+        new_password: $("recovery-password").value,
+        confirm_password: $("recovery-confirm").value
+    });
+
+    showAuth("login", "Password reset. Please log in.", "success");
+});
+
+handleForm("change-form", async () => {
+    await api("/api/auth/change", {
+        current_password: $("current-password").value,
+        new_password: $("new-password").value,
+        confirm_password: $("new-confirm").value
+    }, true);
+
+    showAuth("login", "Password changed. Please log in.", "success");
+});
+
+$("forgot").onclick = () => showAuth("recover");
+$("recover-back").onclick = () => showAuth("login");
+
+$("copy-recovery-command").onclick = async () => {
+    const command = $("recovery-command").textContent.trim();
+    try {
+        await navigator.clipboard.writeText(command);
+        $("recovery-copy-status").textContent = "Command copied.";
+    } catch (error) {
+        $("recovery-copy-status").textContent =
+            "Clipboard unavailable. Select and copy the command manually.";
+    }
+};
+
+$("change-password").onclick = () => showAuth("change");
+$("change-back").onclick = () => showDashboard();
+
+$("logout").onclick = async () => {
+    try {
+        await api("/api/auth/logout", {});
+        showAuth("login");
+    } catch (error) {
+        message("dashboard-message", error.message);
+    }
+};
+
+async function heartbeat() {
+    if (!authenticated || document.hidden) return;
+
+    const now = Date.now();
+    if (now - lastHeartbeat < 60000) return;
+    lastHeartbeat = now;
+
+    try {
+        await api("/api/auth/heartbeat", {}, true);
+    } catch (error) {
+        console.warn(error.message);
+    }
+}
+
+for (const event of ["pointerdown", "keydown", "touchstart"]) {
+    document.addEventListener(event, heartbeat, {passive: true});
+}
+
+setInterval(async () => {
+    if (!authenticated) return;
+
+    try {
+        const status = await api("/api/auth/status");
+        if (!status.authenticated) {
+            showAuth("login", "Your session has expired.");
+        }
+    } catch (error) {
+        console.warn(error.message);
+    }
+}, 30000);
+
+async function initialize() {
+    try {
+        const status = await api("/api/auth/status");
+
+        if (!status.configured) {
+            showAuth("setup");
+        } else if (!status.authenticated) {
+            showAuth("login");
+        } else {
+            await showDashboard();
+        }
+    } catch (error) {
+        $("loading").textContent =
+            "Unable to connect: " + error.message;
+    }
+}
+
+initialize();
+</script>
+</body>
+</html>

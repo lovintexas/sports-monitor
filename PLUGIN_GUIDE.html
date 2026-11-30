@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sports Monitor - User Guide</title>
+<style>
+:root {
+    --navy: #17324d;
+    --blue: #1769aa;
+    --background: #f3f6fa;
+    --border: #dce3eb;
+    --muted: #64748b;
+}
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    background: var(--background);
+    color: #243447;
+    font: 16px/1.65 Arial, sans-serif;
+}
+header {
+    background: var(--navy);
+    color: white;
+    padding: 36px 24px;
+}
+header div, main {
+    max-width: 1100px;
+    margin: auto;
+}
+header h1 { margin: 0; font-size: 34px; }
+header p { margin: 8px 0; color: #dce8f4; }
+main { padding: 24px 16px; }
+.card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 24px;
+    margin-bottom: 20px;
+}
+h2 {
+    color: var(--navy);
+    margin-top: 0;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 10px;
+}
+h3 { color: var(--navy); }
+a { color: var(--blue); }
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0;
+}
+th, td {
+    text-align: left;
+    vertical-align: top;
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+}
+th { background: #eaf0f7; }
+tr:nth-child(even) { background: #f8fafc; }
+.table-wrap { overflow-x: auto; }
+code, pre {
+    font-family: Consolas, monospace;
+    background: #edf2f7;
+}
+code { padding: 2px 5px; border-radius: 4px; }
+pre {
+    padding: 16px;
+    border-radius: 6px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font-size: 14px;
+}
+.note, .warning {
+    padding: 14px 18px;
+    margin: 16px 0;
+    border-left: 4px solid var(--blue);
+    background: #eef6ff;
+}
+.warning {
+    border-color: #b7791f;
+    background: #fff8e7;
+}
+.small { font-size: 14px; color: var(--muted); }
+li { margin-bottom: 6px; }
+footer {
+    text-align: center;
+    color: var(--muted);
+    padding: 20px;
+}
+@media (max-width: 600px) {
+    .card { padding: 16px; }
+    header h1 { font-size: 28px; }
+    th, td { padding: 8px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+<div>
+<h1>Sports Monitor</h1>
+<p>Live sports scores, schedules and team monitoring for IoX</p>
+<p>Version 1.0.0 &mdash; User Guide</p>
+</div>
+</header>
+
+<main>
+
+<section class="card" id="contents">
+<h2>Contents</h2>
+<ol>
+<li><a href="#overview">Overview</a></li>
+<li><a href="#leagues">Supported Leagues</a></li>
+<li><a href="#installation">Installation</a></li>
+<li><a href="#configuration">Team Configuration</a></li>
+<li><a href="#dashboard">Web Dashboard</a></li>
+<li><a href="#controller">Controller Node</a></li>
+<li><a href="#team">Team Nodes</a></li>
+<li><a href="#polling">Adaptive Polling</a></li>
+<li><a href="#automation">IoX Automation Examples</a></li>
+<li><a href="#security">Security and Password Management</a></li>
+<li><a href="#backup">System Backup</a></li>
+<li><a href="#troubleshooting">Troubleshooting</a></li>
+<li><a href="#limitations">Data Sources and Limitations</a></li>
+</ol>
+</section>
+
+<section class="card" id="overview">
+<h2>1. Overview</h2>
+<p>Sports Monitor brings professional and collegiate sports information
+into your IoX home automation system. Monitor your favorite teams and
+use their game status, scores, schedules and results to trigger
+automations throughout your home.</p>
+
+<ul>
+<li>Monitor up to 32 teams across 11 supported leagues.</li>
+<li>Automatically discover teams from ESPN.</li>
+<li>Create an individual IoX node for each monitored team.</li>
+<li>Monitor live scores, game status, possession and game clocks
+where available.</li>
+<li>Track season records, rankings and upcoming games.</li>
+<li>Automatically increase polling frequency as game time approaches.</li>
+<li>Configure and manage teams through a secure web interface.</li>
+<li>Add, rename and remove teams without restarting the plugin.</li>
+<li>No ESPN account, subscription or API key is required.</li>
+</ul>
+
+<p>Sports Monitor is designed primarily as an automation data source,
+rather than a replacement for a dedicated sports viewing application.</p>
+</section>
+
+<section class="card" id="leagues">
+<h2>2. Supported Leagues</h2>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>Sport</th><th>League</th></tr>
+</thead>
+<tbody>
+<tr><td>Football</td><td>NFL</td></tr>
+<tr><td>Football</td><td>NCAA Football</td></tr>
+<tr><td>Basketball</td><td>NBA</td></tr>
+<tr><td>Basketball</td><td>WNBA</td></tr>
+<tr><td>Basketball</td><td>NCAA Men's Basketball</td></tr>
+<tr><td>Basketball</td><td>NCAA Women's Basketball</td></tr>
+<tr><td>Baseball</td><td>MLB</td></tr>
+<tr><td>Baseball</td><td>NCAA Baseball</td></tr>
+<tr><td>Hockey</td><td>NHL</td></tr>
+<tr><td>Soccer</td><td>Major League Soccer (MLS)</td></tr>
+<tr><td>Soccer</td><td>English Premier League</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Available teams are retrieved directly from ESPN. The same school
+may be monitored independently in multiple sports.</p>
+</section>
+
+<section class="card" id="installation">
+<h2>3. Installation</h2>
+
+<ol>
+<li>Open the plugin Store in eisy-ui.</li>
+<li>Locate Sports Monitor and install it in an available plugin slot.</li>
+<li>Allow the installation to finish and verify that the plugin is running.</li>
+<li>Open the Sports Monitor web interface in your browser.</li>
+</ol>
+
+<pre>https://&lt;eisy-IP-address&gt;:8770</pre>
+
+<p>For example, if your eisy IP address is 192.168.1.100:</p>
+
+<pre>https://192.168.1.100:8770</pre>
+
+<h3>First-Time Administrator Setup</h3>
+<p>On your first visit, you will be prompted to create and confirm an
+administrator password. The password must contain at least 12 characters.</p>
+
+<p>After creating the password, log in using:</p>
+
+<table>
+<tr><th>Username</th><td>admin</td></tr>
+<tr><th>Password</th><td>The password you created</td></tr>
+</table>
+
+<div class="note">
+Your browser may display a certificate warning when accessing the
+local HTTPS interface. Verify that the address belongs to your eisy
+before proceeding.
+</div>
+
+<p>The web interface uses TCP port 8770. An internal backend uses
+loopback port 18770 and is not intended for direct user access.
+Install only one instance of Sports Monitor per eisy.</p>
+</section>
+
+<section class="card" id="configuration">
+<h2>4. Team Configuration</h2>
+
+<h3>Adding a Team</h3>
+<ol>
+<li>Log in to the web interface.</li>
+<li>Select a league from the league dropdown.</li>
+<li>Wait for the available teams to be retrieved.</li>
+<li>Optionally enter a team name or abbreviation in the search field.</li>
+<li>Select the desired team.</li>
+<li>Accept the suggested node name or enter a custom name.</li>
+<li>Click Add Team.</li>
+</ol>
+
+<p>The plugin saves the configuration, creates the corresponding IoX
+node and queues an initial data poll. A plugin restart is not required.</p>
+
+<p>Repeat these steps for additional teams, up to a combined maximum
+of 32 teams. Duplicate entries for the same team and league are not
+permitted.</p>
+
+<h3>Renaming a Team</h3>
+<p>Click Rename on the team card and enter the desired display name.
+The existing node address is retained.</p>
+
+<h3>Removing a Team</h3>
+<p>Click Remove on the team card and confirm the deletion.
+The plugin removes the IoX node and its saved team configuration.</p>
+
+<div class="warning">
+Removing a team deletes its IoX node. Review any programs that
+reference that node before removing it.
+</div>
+
+<h3>Configuration Persistence</h3>
+<p>Team configurations are saved through the plugin configuration
+system and are restored when Sports Monitor restarts.</p>
+</section>
+
+<section class="card" id="dashboard">
+<h2>5. Web Dashboard</h2>
+
+<p>The dashboard displays a separate card for each configured team.
+Depending on the available data, each card includes:</p>
+
+<ul>
+<li>Team name and league.</li>
+<li>Connection status.</li>
+<li>Season record.</li>
+<li>Current or most recent opponent.</li>
+<li>Team and opponent scores.</li>
+<li>Game status and ranking.</li>
+<li>Next opponent, scheduled game time and location.</li>
+<li>Last successful data update.</li>
+<li>Error information when applicable.</li>
+</ul>
+
+<table>
+<tr><th>Button</th><th>Function</th></tr>
+<tr><td>Poll Now</td><td>Queue an immediate data refresh for this team.</td></tr>
+<tr><td>Rename</td><td>Change the team's display name.</td></tr>
+<tr><td>Remove</td><td>Delete the team and its IoX node.</td></tr>
+</table>
+
+<p>The dashboard refreshes approximately every 15 seconds while
+displayed. It reads cached plugin data rather than making a separate
+ESPN request on every browser refresh.</p>
+
+<p>Sports monitoring continues even when the browser is closed
+or the administrator is logged out.</p>
+</section>
+
+<section class="card" id="controller">
+<h2>6. Controller Node</h2>
+
+<p>The Sports Monitor Controller provides overall plugin status.</p>
+
+<div class="table-wrap">
+<table>
+<tr><th>Field</th><th>Description</th></tr>
+<tr><td>Connection Status</td>
+<td>Unknown, Offline or Online. Online indicates at least one monitored
+team has an online connection status.</td></tr>
+<tr><td>Monitored Teams</td><td>Number of active team nodes.</td></tr>
+<tr><td>Online Teams</td><td>Number of teams with online connection status.</td></tr>
+<tr><td>Last Successful Update</td><td>Most recent successful team update,
+expressed as Unix time.</td></tr>
+</table>
+</div>
+
+<h3>Controller Commands</h3>
+<table>
+<tr><th>Command</th><th>Function</th></tr>
+<tr><td>Query</td><td>Report current node values to IoX.</td></tr>
+<tr><td>Poll All Teams</td><td>Queue an immediate poll of all monitored teams.</td></tr>
+</table>
+</section>
+
+<section class="card" id="team">
+<h2>7. Team Nodes</h2>
+
+<p>Each monitored team has its own IoX node containing the following
+21 status fields.</p>
+
+<div class="table-wrap">
+<table>
+<tr><th>Driver</th><th>IoX Field</th><th>Description</th></tr>
+<tr><td>ST</td><td>Connection Status</td>
+<td>Unknown, Offline, Online.</td></tr>
+<tr><td>GV1</td><td>Game Status</td>
+<td>Unknown, Scheduled, In Progress, Final, Postponed, Canceled,
+Delayed, Suspended, Halftime.</td></tr>
+<tr><td>GV2</td><td>Team Score</td>
+<td>Score of the monitored team.</td></tr>
+<tr><td>GV3</td><td>Opponent Score</td>
+<td>Score of the opposing team.</td></tr>
+<tr><td>GV4</td><td>Score Differential</td>
+<td>Team score minus opponent score. Positive when ahead,
+negative when behind.</td></tr>
+<tr><td>GV5</td><td>Score Status</td>
+<td>Unknown, Winning, Losing, Tied.</td></tr>
+<tr><td>GV6</td><td>Period</td>
+<td>Quarter, half, period or inning, depending on the sport.</td></tr>
+<tr><td>GV7</td><td>Game Clock (Seconds)</td>
+<td>Reported game clock expressed in seconds, where available.</td></tr>
+<tr><td>GV8</td><td>Home/Away</td>
+<td>Unknown, Home, Away, Neutral.</td></tr>
+<tr><td>GV9</td><td>Last Game Result</td>
+<td>Unknown, Win, Loss, Tie. Refers to the last completed game.</td></tr>
+<tr><td>GV10</td><td>Season Wins</td>
+<td>Number of season wins.</td></tr>
+<tr><td>GV11</td><td>Season Losses</td>
+<td>Number of season losses.</td></tr>
+<tr><td>GV12</td><td>Season Ties</td>
+<td>Number of season ties or draws, where applicable.</td></tr>
+<tr><td>GV13</td><td>Ranking</td>
+<td>Reported team ranking, when available.</td></tr>
+<tr><td>GV14</td><td>Next Game Unix Time</td>
+<td>Scheduled next game time in Unix seconds.</td></tr>
+<tr><td>GV15</td><td>Minutes Until Game</td>
+<td>Whole minutes until the next confirmed game time.</td></tr>
+<tr><td>GV16</td><td>Next Game Home/Away</td>
+<td>Unknown, Home, Away, Neutral.</td></tr>
+<tr><td>GV17</td><td>Next Game Time Confirmed</td>
+<td>Unknown, No, Yes.</td></tr>
+<tr><td>GV18</td><td>Last Successful Update</td>
+<td>Unix timestamp of the last successful data retrieval.</td></tr>
+<tr><td>GV19</td><td>Possession</td>
+<td>Unknown, Our Team, Opponent. Available for supported game feeds.</td></tr>
+<tr><td>GV20</td><td>Overtime Losses</td>
+<td>Overtime losses, primarily applicable to hockey.</td></tr>
+</table>
+</div>
+
+<h3>Enumerated Values</h3>
+
+<div class="table-wrap">
+<table>
+<tr><th>Field Type</th><th>Numeric Values</th></tr>
+<tr><td>Connection Status</td><td>0 Unknown, 1 Offline, 2 Online</td></tr>
+<tr><td>Game Status</td><td>0 Unknown, 1 Scheduled, 2 In Progress,
+3 Final, 4 Postponed, 5 Canceled, 6 Delayed, 7 Suspended, 8 Halftime</td></tr>
+<tr><td>Score Status</td><td>0 Unknown, 1 Winning, 2 Losing, 3 Tied</td></tr>
+<tr><td>Location</td><td>0 Unknown, 1 Home, 2 Away, 3 Neutral</td></tr>
+<tr><td>Last Game Result</td><td>0 Unknown, 1 Win, 2 Loss, 3 Tie</td></tr>
+<tr><td>Confirmation</td><td>0 Unknown, 1 No, 2 Yes</td></tr>
+<tr><td>Possession</td><td>0 Unknown, 1 Our Team, 2 Opponent</td></tr>
+</table>
+</div>
+
+<h3>Understanding Node Values</h3>
+<ul>
+<li>Current game fields generally represent the live game when one
+is in progress, or the most recently completed game between games.</li>
+<li>Next game fields are separate from current game fields.</li>
+<li>A team may display Final even though another game is scheduled
+for a future date.</li>
+<li>Unavailable numeric values generally use -1. Unavailable
+timestamps use 0. Enumerated fields use Unknown.</li>
+<li>A negative score differential is a valid value, not necessarily
+an indication of unavailable data.</li>
+<li>Unix timestamps represent seconds since January 1, 1970 UTC.
+They are independent of the local time zone.</li>
+<li>The game clock reflects the latest reported data and is not
+a continuously running local stopwatch.</li>
+<li>Not every sport supplies every field.</li>
+</ul>
+
+<div class="note">
+When creating automations, check Connection Status and Game Status
+as appropriate. A previously retrieved score may remain visible
+when the connection is offline.
+</div>
+
+<h3>Team Commands</h3>
+<table>
+<tr><th>Command</th><th>Function</th></tr>
+<tr><td>Query</td><td>Report the current node values to IoX.</td></tr>
+<tr><td>Poll Team</td><td>Queue an immediate data refresh for this team.</td></tr>
+</table>
+</section>
+
+<section class="card" id="polling">
+<h2>8. Adaptive Polling</h2>
+
+<p>Sports Monitor automatically adjusts polling frequency based
+on the next scheduled game and whether a game is in progress.
+This reduces unnecessary network traffic while providing more
+frequent updates when they are useful.</p>
+
+<table>
+<tr><th>Condition</th><th>Normal Polling Interval</th></tr>
+<tr><td>No upcoming game</td><td>12 hours</td></tr>
+<tr><td>Next game more than 24 hours away</td><td>60 minutes</td></tr>
+<tr><td>Next game within 24 hours</td><td>15 minutes</td></tr>
+<tr><td>Next game within 1 hour</td><td>5 minutes</td></tr>
+<tr><td>Next game within 5 minutes</td><td>30 seconds</td></tr>
+<tr><td>Game in progress</td><td>30 seconds</td></tr>
+<tr><td>Upcoming game time unconfirmed</td><td>60 minutes</td></tr>
+<tr><td>Data retrieval error</td><td>60-second retry interval</td></tr>
+</table>
+
+<p>Polling intervals may be shortened to transition into the next
+polling category at the appropriate time.</p>
+
+<p>These are target intervals. Network delays, ESPN response times
+and the number of monitored teams can affect actual update timing.</p>
+
+<p>The plugin can reuse recent league scoreboard responses when
+monitoring multiple teams, reducing duplicate ESPN requests.</p>
+
+<p>Adaptive polling is managed internally by Sports Monitor.
+Changing the standard plugin Short Poll or Long Poll settings is
+not necessary to achieve the intervals shown above.</p>
+
+<h3>Manual Polling</h3>
+<p>Use Poll Now in the dashboard, Poll Team on a team node,
+or Poll All Teams on the controller to request an immediate refresh
+without waiting for the next scheduled poll.</p>
+</section>
+
+<section class="card" id="automation">
+<h2>9. IoX Automation Examples</h2>
+
+<p>Sports Monitor allows IoX programs to respond to sports events.
+The following examples illustrate possible applications.
+Replace the example node names, scenes and notification actions
+with those in your own system.</p>
+
+<h3>Example 1: Upcoming Game Reminder</h3>
+<pre>If
+    'Texas Longhorns' Connection Status is Online
+And 'Texas Longhorns' Next Game Time Confirmed is Yes
+And 'Texas Longhorns' Minutes Until Game &gt;= 0
+And 'Texas Longhorns' Minutes Until Game &lt;= 15
+And 'Texas Longhorns' Game Status is not In Progress
+
+Then
+    Send Notification "Texas game starts soon"
+
+Else
+    - No Actions -</pre>
+
+<p>Use a state variable or a separate disabled action program to
+prevent repeated reminders for the same game.</p>
+
+<h3>Example 2: Activate Game Day Lighting</h3>
+<pre>If
+    'Dallas Cowboys' Connection Status is Online
+And 'Dallas Cowboys' Game Status is In Progress
+
+Then
+    Set 'Game Day Lighting' On
+
+Else
+    - No Actions -</pre>
+
+<p>This can activate team-colored lighting, a television scene
+or other entertainment equipment.</p>
+
+<h3>Example 3: Celebrate a Score</h3>
+
+<p>Create an integer variable to hold the team's previous score.
+Initialize it to the current score when a new game begins.</p>
+
+<pre>If
+    'Dallas Cowboys' Connection Status is Online
+And 'Dallas Cowboys' Game Status is In Progress
+And 'Dallas Cowboys' Team Score &gt; $PreviousScore
+
+Then
+    $PreviousScore = 'Dallas Cowboys' Team Score
+    Run Program 'Score Celebration' (Then Path)
+
+Else
+    - No Actions -</pre>
+
+<p>The celebration program might flash lights, play a sound or
+send a notification. Reset the stored score for each new game
+and account for score corrections if necessary.</p>
+
+<h3>Example 4: Celebrate a Victory</h3>
+<pre>If
+    'San Antonio Spurs' Connection Status is Online
+And 'San Antonio Spurs' Game Status is Final
+And 'San Antonio Spurs' Last Game Result is Win
+
+Then
+    Run Program 'Victory Celebration' (Then Path)
+
+Else
+    - No Actions -</pre>
+
+<p>Use a one-shot latch, armed when a new game begins, to prevent
+a previous victory from triggering again after a restart or
+connection recovery.</p>
+
+<h3>Example 5: Home Game Reminder</h3>
+<pre>If
+    'Texas Longhorns' Connection Status is Online
+And 'Texas Longhorns' Next Game Home/Away is Home
+And 'Texas Longhorns' Next Game Time Confirmed is Yes
+And 'Texas Longhorns' Minutes Until Game &gt;= 0
+And 'Texas Longhorns' Minutes Until Game &lt;= 120
+
+Then
+    Send Notification "Home game within two hours"
+
+Else
+    - No Actions -</pre>
+
+<div class="warning">
+These are illustrative IoX program examples, not directly importable
+program files. IoX can reevaluate conditions when node values change.
+Use appropriate state variables, latches and reset logic for actions
+that should occur only once per game. Data polling may also miss
+intermediate scoring events.
+</div>
+</section>
+
+<section class="card" id="security">
+<h2>10. Security and Password Management</h2>
+
+<p>The web configuration interface uses HTTPS and administrator
+authentication. Passwords are stored as salted password hashes
+rather than plaintext.</p>
+
+<h3>Changing the Administrator Password</h3>
+<ol>
+<li>Log in to the web interface.</li>
+<li>Click Change Password.</li>
+<li>Enter the current password.</li>
+<li>Enter and confirm the new password.</li>
+<li>Submit the change and log in using the new password.</li>
+</ol>
+
+<p>Changing the password invalidates existing authenticated sessions.</p>
+
+<h3>Session Expiration</h3>
+<p>Administrator sessions expire after approximately one hour
+of inactivity. Background dashboard refreshes do not by themselves
+keep an inactive administrator session alive.</p>
+
+<h3>Forgotten Administrator Password</h3>
+
+<p>If you forget your password, click Forgot Password on the login
+page. The recovery page displays an SSH command customized for
+your installed plugin slot.</p>
+
+<ol>
+<li>Copy the recovery command displayed on the page.</li>
+<li>Connect to your eisy using SSH.</li>
+<li>Run the displayed command.</li>
+<li>Copy the generated recovery code.</li>
+<li>Enter the recovery code and a new password on the recovery page.</li>
+<li>Log in using the new password.</li>
+</ol>
+
+<p>For example, if Sports Monitor is installed in slot 27:</p>
+
+<pre>sudo -u plugin_27 /usr/local/bin/python3 /var/eisyui/ns/plugin_27/sports_auth.py reset</pre>
+
+<p>The recovery code is valid for 15 minutes and is intended
+for one-time use. Generate another code if the original expires.</p>
+
+<div class="note">
+Always use the command displayed by your own recovery page.
+The plugin slot number in the example above may differ from
+your installation.
+</div>
+
+<h3>Network Security</h3>
+<p>Keep the configuration interface on your trusted local network.
+Do not expose the web interface directly to the public internet.
+Use a trusted VPN when remote access is needed.</p>
+</section>
+
+<section class="card" id="backup">
+<h2>11. System Backup</h2>
+
+<p>Sports Monitor is designed to be compatible with the eisy-ui
+system backup process. Required runtime files and administrator
+credential files are assigned restricted permissions with explicit
+read access for the eisy-ui backup service.</p>
+
+<p>These permissions are applied automatically when the relevant
+files are created or replaced. No manual permission changes
+should be necessary.</p>
+
+<p>Team configuration is maintained through the plugin configuration
+system. After restoring a system backup, verify that the plugin
+starts, the configured teams are present and the web interface
+is accessible.</p>
+
+<p>Historical game data is retrieved from ESPN rather than maintained
+as a permanent local sports database.</p>
+</section>
+
+<section class="card" id="troubleshooting">
+<h2>12. Troubleshooting</h2>
+
+<h3>Unable to Open the Web Interface</h3>
+<ul>
+<li>Verify that Sports Monitor is running.</li>
+<li>Verify the eisy IP address.</li>
+<li>Use HTTPS rather than HTTP.</li>
+<li>Confirm that you are using port 8770.</li>
+<li>Check whether another application is using the same port.</li>
+<li>Review the plugin logs for web server startup errors.</li>
+</ul>
+
+<p>Sports Monitor includes a watchdog that attempts to restart
+the web server if it exits unexpectedly.</p>
+
+<h3>Team Discovery Fails</h3>
+<ul>
+<li>Verify that eisy has internet access.</li>
+<li>Check DNS resolution and outbound HTTPS connectivity.</li>
+<li>Select the league again to retry discovery.</li>
+<li>Check whether ESPN's data service is temporarily unavailable.</li>
+</ul>
+
+<h3>Team Shows Offline</h3>
+<p>Offline indicates that the latest data retrieval attempt failed.
+Previously retrieved values may remain available. The plugin
+automatically retries failed requests.</p>
+
+<p>Use Poll Now to request an immediate retry.</p>
+
+<h3>Team Does Not Appear in IoX</h3>
+<ul>
+<li>Check that the team was added successfully.</li>
+<li>Refresh or reopen the IoX Admin Console if necessary.</li>
+<li>Review the plugin logs for node creation errors.</li>
+<li>If configuration exists but the node is missing, restart
+Sports Monitor and verify that the node is restored.</li>
+</ul>
+
+<h3>Next Game Time Is Missing</h3>
+<p>The next game may not yet be scheduled, its start time may be
+unconfirmed, or the team may be between seasons. Check the
+Next Game Time Confirmed field before using the countdown
+in an automation.</p>
+
+<h3>Scores Appear Delayed</h3>
+<p>Sports Monitor uses polling rather than a real-time streaming
+sports feed. Updates depend on ESPN's published data and the
+current polling interval. Short delays are normal.</p>
+
+<h3>Reviewing Logs</h3>
+<p>Use the plugin log viewer in eisy-ui. For advanced SSH
+troubleshooting, the following commands show recent plugin
+and web server log entries for an example installation in slot 27:</p>
+
+<pre>sudo tail -n 100 /var/eisyui/ns/plugin_27/logs/debug.log</pre>
+
+<pre>sudo tail -n 100 /var/eisyui/ns/plugin_27/logs/sports_web.log</pre>
+
+<p>Replace 27 with your actual plugin slot number.</p>
+</section>
+
+<section class="card" id="limitations">
+<h2>13. Data Sources and Limitations</h2>
+
+<p>Sports Monitor retrieves publicly accessible sports data from
+ESPN's JSON endpoints. These endpoints are unofficial and are
+not guaranteed to remain available or unchanged.</p>
+
+<ul>
+<li>Data availability and accuracy depend on ESPN.</li>
+<li>Live scores are periodically polled, not streamed.</li>
+<li>Individual scoring events may be missed between polls.</li>
+<li>Rankings, possession, clocks and other fields vary by sport.</li>
+<li>Game times and schedules may change without notice.</li>
+<li>Season records and standings depend on the information
+provided by the underlying league feed.</li>
+<li>Internet connectivity is required for new sports data.</li>
+</ul>
+
+<p>Sports Monitor is an independent home automation plugin and
+is not affiliated with or endorsed by ESPN or the supported
+sports leagues.</p>
+
+<p>It is intended for informational and home automation purposes,
+not for applications requiring guaranteed real-time sports data.</p>
+</section>
+
+<section class="card">
+<h2>Version History</h2>
+<h3>Version 1.0.0 &mdash; Initial Release</h3>
+<ul>
+<li>Support for 11 sports leagues and up to 32 monitored teams.</li>
+<li>Individual IoX team nodes with 21 status fields.</li>
+<li>Adaptive polling and shared scoreboard caching.</li>
+<li>HTTPS configuration interface and automatic team discovery.</li>
+<li>Live team addition, renaming and removal.</li>
+<li>Administrator authentication, password changes and recovery.</li>
+<li>Automatic web server recovery.</li>
+<li>Persistent team configuration and system backup compatibility.</li>
+<li>Optimized dashboard data transfer.</li>
+</ul>
+<p>Source repository:
+<a href="https://github.com/lovintexas/sports-monitor">
+GitHub - Sports Monitor</a></p>
+</section>
+
+</main>
+
+<footer>
+Sports Monitor &mdash; Version 1.0.0
+</footer>
+
+</body>
+</html>

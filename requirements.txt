@@ -1,1 +1,3 @@
 udi-interface>=3.0.0
+fastapi
+uvicorn
