@@ -63,3 +63,7 @@ ST-sportsteam-GV19-NAME = Possession
 ST-sportsteam-GV20-NAME = Overtime Losses
 CMD-sportsteam-QUERY-NAME = Query
 CMD-sportsteam-POLLTEAM-NAME = Poll Team
+
+ST-sportsctrl-GV4-NAME = Last Update Date/Time
+ST-sportsteam-GV21-NAME = Next Game Date/Time
+ST-sportsteam-GV22-NAME = Last Update Date/Time

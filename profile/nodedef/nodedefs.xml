@@ -5,6 +5,7 @@
       <st id="GV1" editor="record" />
       <st id="GV2" editor="record" />
       <st id="GV3" editor="timestamp" />
+      <st id="GV4" editor="datetime" />
     </sts>
     <cmds>
       <sends />
@@ -37,6 +38,8 @@
       <st id="GV18" editor="timestamp" />
       <st id="GV19" editor="possession" />
       <st id="GV20" editor="record" />
+      <st id="GV21" editor="datetime" />
+      <st id="GV22" editor="datetime" />
     </sts>
     <cmds>
       <sends />

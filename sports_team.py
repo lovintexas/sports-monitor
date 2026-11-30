@@ -122,6 +122,8 @@ class SportsTeam(udi_interface.Node):
         {"driver": "GV18", "value": 0, "uom": 56},
         {"driver": "GV19", "value": 0, "uom": 25},
         {"driver": "GV20", "value": -1, "uom": 56},
+        {"driver": "GV21", "value": 0, "uom": 151},
+        {"driver": "GV22", "value": 0, "uom": 151},
     ]
 
     def __init__(self, polyglot, primary, address, name,
@@ -186,6 +188,9 @@ class SportsTeam(udi_interface.Node):
             "GV18": number(state.get("last_success"), 0),
             "GV19": possession,
             "GV20": overtime,
+            "GV21": number(upcoming.get("timestamp"), 0)
+                    if confirmed == 2 else 0,
+            "GV22": number(state.get("last_success"), 0),
         }
 
         for driver, value in values.items():

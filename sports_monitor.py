@@ -42,6 +42,7 @@ class Controller(udi_interface.Node):
         {"driver": "GV1", "value": 0, "uom": 56},
         {"driver": "GV2", "value": 0, "uom": 56},
         {"driver": "GV3", "value": 0, "uom": 56},
+        {"driver": "GV4", "value": 0, "uom": 151},
     ]
 
     def __init__(self, polyglot, startup):
@@ -456,6 +457,7 @@ class Controller(udi_interface.Node):
         self.setDriver("GV1", len(self.team_nodes))
         self.setDriver("GV2", online_count)
         self.setDriver("GV3", last_success)
+        self.setDriver("GV4", last_success)
 
         if self._first_publish:
             self.reportDrivers()
