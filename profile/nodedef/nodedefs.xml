@@ -1,0 +1,49 @@
+<nodeDefs>
+  <nodeDef id="sportsctrl" nls="sportsctrl">
+    <sts>
+      <st id="ST" editor="connection" />
+      <st id="GV1" editor="record" />
+      <st id="GV2" editor="record" />
+      <st id="GV3" editor="timestamp" />
+    </sts>
+    <cmds>
+      <sends />
+      <accepts>
+        <cmd id="QUERY" />
+        <cmd id="POLLALL" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+  <nodeDef id="sportsteam" nls="sportsteam">
+    <sts>
+      <st id="ST" editor="connection" />
+      <st id="GV1" editor="gamestatus" />
+      <st id="GV2" editor="score" />
+      <st id="GV3" editor="score" />
+      <st id="GV4" editor="differential" />
+      <st id="GV5" editor="scorestatus" />
+      <st id="GV6" editor="period" />
+      <st id="GV7" editor="clock" />
+      <st id="GV8" editor="location" />
+      <st id="GV9" editor="result" />
+      <st id="GV10" editor="record" />
+      <st id="GV11" editor="record" />
+      <st id="GV12" editor="record" />
+      <st id="GV13" editor="ranking" />
+      <st id="GV14" editor="timestamp" />
+      <st id="GV15" editor="countdown" />
+      <st id="GV16" editor="location" />
+      <st id="GV17" editor="confirmation" />
+      <st id="GV18" editor="timestamp" />
+      <st id="GV19" editor="possession" />
+      <st id="GV20" editor="record" />
+    </sts>
+    <cmds>
+      <sends />
+      <accepts>
+        <cmd id="QUERY" />
+        <cmd id="POLLTEAM" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+</nodeDefs>

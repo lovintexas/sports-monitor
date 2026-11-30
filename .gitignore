@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+logs/
+data/
+persist/
+*.cert
+*.key
+*.sock
+*.tmp
+web_auth.txt
+sports_identity.json

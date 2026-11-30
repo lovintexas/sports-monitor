@@ -1,0 +1,47 @@
+<editors>
+  <editor id="connection">
+    <range uom="25" subset="0-2" nls="CONNECTION" />
+  </editor>
+  <editor id="gamestatus">
+    <range uom="25" subset="0-8" nls="GAMESTATUS" />
+  </editor>
+  <editor id="scorestatus">
+    <range uom="25" subset="0-3" nls="SCORESTATUS" />
+  </editor>
+  <editor id="location">
+    <range uom="25" subset="0-3" nls="LOCATION" />
+  </editor>
+  <editor id="result">
+    <range uom="25" subset="0-3" nls="RESULT" />
+  </editor>
+  <editor id="confirmation">
+    <range uom="25" subset="0-2" nls="CONFIRMATION" />
+  </editor>
+  <editor id="possession">
+    <range uom="25" subset="0-2" nls="POSSESSION" />
+  </editor>
+  <editor id="score">
+    <range uom="56" min="-1" max="999" step="1" />
+  </editor>
+  <editor id="differential">
+    <range uom="56" min="-999" max="999" step="1" />
+  </editor>
+  <editor id="period">
+    <range uom="56" min="-1" max="99" step="1" />
+  </editor>
+  <editor id="clock">
+    <range uom="56" min="-1" max="86400" step="1" />
+  </editor>
+  <editor id="record">
+    <range uom="56" min="-1" max="999" step="1" />
+  </editor>
+  <editor id="ranking">
+    <range uom="56" min="-1" max="1000" step="1" />
+  </editor>
+  <editor id="timestamp">
+    <range uom="56" min="0" max="4294967295" step="1" />
+  </editor>
+  <editor id="countdown">
+    <range uom="56" min="-1" max="1000000" step="1" />
+  </editor>
+</editors>
