@@ -10,6 +10,7 @@ import udi_interface
 from espn_api import LEAGUES
 from sports_engine import SportsEngine
 from sports_team import SportsTeam
+from sports_startup import StartupSync
 
 LOGGER = udi_interface.LOGGER
 
@@ -28,7 +29,7 @@ class Controller(udi_interface.Node):
         {"driver": "GV3", "value": 0, "uom": 56},
     ]
 
-    def __init__(self, polyglot):
+    def __init__(self, polyglot, startup):
         super().__init__(
             polyglot,
             "controller",
@@ -37,6 +38,8 @@ class Controller(udi_interface.Node):
         )
 
         self.poly = polyglot
+        self.startup = startup
+        self._first_publish = True
         self.engine = SportsEngine()
         self.params = {}
         self.team_nodes = {}
@@ -104,7 +107,7 @@ class Controller(udi_interface.Node):
                 self,
             )
 
-            self.poly.addNode(node)
+            self.startup.add_node(node)
             self.team_nodes[key] = node
             self.engine.add_team(league, team_id)
 
@@ -175,6 +178,8 @@ class Controller(udi_interface.Node):
 
             try:
                 node.update_state(state)
+                if self._first_publish:
+                    node.reportDrivers()
             except Exception:
                 LOGGER.exception(
                     "Unable to publish team state: %s", key
@@ -199,6 +204,10 @@ class Controller(udi_interface.Node):
         self.setDriver("GV1", len(self.team_nodes))
         self.setDriver("GV2", online_count)
         self.setDriver("GV3", last_success)
+
+        if self._first_publish:
+            self.reportDrivers()
+            self._first_publish = False
 
     def query(self, command=None):
         self.reportDrivers()
@@ -264,18 +273,25 @@ if __name__ == "__main__":
         )
 
         polyglot.ready()
-        polyglot.updateProfile()
-
-        controller = Controller(polyglot)
-        polyglot.addNode(controller)
 
         if not config_ready.wait(timeout=30):
-            LOGGER.warning(
+            raise TimeoutError(
                 "Timed out waiting for initial configuration"
             )
 
-        controller.configure(pending_params)
-        controller.start()
+        startup = StartupSync(polyglot)
+
+        try:
+            startup.install_profile()
+
+            controller = Controller(polyglot, startup)
+            controller.configure(pending_params)
+
+            startup.add_node(controller)
+            controller.start()
+
+        finally:
+            startup.close()
 
         polyglot.runForever()
 
