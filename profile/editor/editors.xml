@@ -21,28 +21,29 @@
     <range uom="25" subset="0-2" nls="POSSESSION" />
   </editor>
   <editor id="score">
-    <range uom="56" min="-1" max="999" step="1" />
+    <range uom="56" min="-1" max="999" step="1" nls="NUMERIC_NA" />
   </editor>
   <editor id="differential">
     <range uom="56" min="-999" max="999" step="1" />
   </editor>
   <editor id="period">
-    <range uom="56" min="-1" max="99" step="1" />
+    <range uom="56" min="-1" max="99" step="1" nls="NUMERIC_NA" />
   </editor>
   <editor id="clock">
-    <range uom="56" min="-1" max="86400" step="1" />
+    <range uom="56" min="-1" max="86400" step="1" nls="NUMERIC_NA" />
   </editor>
   <editor id="record">
-    <range uom="56" min="-1" max="999" step="1" />
+    <range uom="56" min="-1" max="999" step="1" nls="NUMERIC_NA" />
   </editor>
   <editor id="ranking">
-    <range uom="56" min="-1" max="1000" step="1" />
+    <range uom="56" min="-1" max="1000" step="1" nls="NUMERIC_NA" />
   </editor>
   <editor id="timestamp">
     <range uom="56" min="0" max="4294967295" step="1" />
   </editor>
   <editor id="countdown">
-    <range uom="56" min="-1" max="1000000" step="1" />
+    <range uom="56" min="-1" max="1000000" step="1" nls="NUMERIC_NA" />
   </editor>
 <editor id="datetime"><range uom="151" min="0" max="4294967295" step="1" /></editor>
+
 </editors>
