@@ -1,6 +1,24 @@
 """IoX team node for Sports Monitor."""
 
+import json
+from pathlib import Path
+
 import udi_interface
+
+OPPONENTS = {
+    (entry["espn_id"], entry["name"]): entry["value"]
+    for entry in json.loads(
+        Path(__file__).with_name("opponent_directory.json").read_text()
+    )
+}
+
+
+def opponent_value(game):
+    return OPPONENTS.get(
+        (str(game.get("opponent_id")), game.get("opponent_name")),
+        0
+    )
+
 
 LOGGER = udi_interface.LOGGER
 
@@ -124,6 +142,9 @@ class SportsTeam(udi_interface.Node):
         {"driver": "GV20", "value": -1, "uom": 56},
         {"driver": "GV21", "value": 0, "uom": 151},
         {"driver": "GV22", "value": 0, "uom": 151},
+        {"driver": "GV23", "value": 0, "uom": 25},
+        {"driver": "GV24", "value": 0, "uom": 25},
+        {"driver": "GV25", "value": 0, "uom": 25},
     ]
 
     def __init__(self, polyglot, primary, address, name,
@@ -191,6 +212,9 @@ class SportsTeam(udi_interface.Node):
             "GV21": number(upcoming.get("timestamp"), 0)
                     if confirmed == 2 else 0,
             "GV22": number(state.get("last_success"), 0),
+            "GV23": opponent_value(previous),
+            "GV24": opponent_value(upcoming),
+            "GV25": opponent_value(current),
         }
 
         for driver, value in values.items():

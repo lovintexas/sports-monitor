@@ -46,4 +46,7 @@
   </editor>
 <editor id="datetime"><range uom="151" min="0" max="4294967295" step="1" /></editor>
 
+  <editor id="opponent">
+    <range uom="25" subset="0-1519" nls="OPPONENT" />
+  </editor>
 </editors>

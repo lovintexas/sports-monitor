@@ -1,0 +1,7597 @@
+[
+  {
+    "value": 1,
+    "espn_id": "315",
+    "name": "Abilene Christian Wildcats"
+  },
+  {
+    "value": 2,
+    "espn_id": "2000",
+    "name": "Abilene Christian Wildcats"
+  },
+  {
+    "value": 3,
+    "espn_id": "2001",
+    "name": "Adams State Grizzlies"
+  },
+  {
+    "value": 4,
+    "espn_id": "2003",
+    "name": "Adrian Bulldogs"
+  },
+  {
+    "value": 5,
+    "espn_id": "349",
+    "name": "AFC Bournemouth"
+  },
+  {
+    "value": 6,
+    "espn_id": "155",
+    "name": "Air Force Falcons"
+  },
+  {
+    "value": 7,
+    "espn_id": "2005",
+    "name": "Air Force Falcons"
+  },
+  {
+    "value": 8,
+    "espn_id": "316",
+    "name": "Akron Zips"
+  },
+  {
+    "value": 9,
+    "espn_id": "2006",
+    "name": "Akron Zips"
+  },
+  {
+    "value": 10,
+    "espn_id": "317",
+    "name": "Alabama A&M Bulldogs"
+  },
+  {
+    "value": 11,
+    "espn_id": "2010",
+    "name": "Alabama A&M Bulldogs"
+  },
+  {
+    "value": 12,
+    "espn_id": "148",
+    "name": "Alabama Crimson Tide"
+  },
+  {
+    "value": 13,
+    "espn_id": "333",
+    "name": "Alabama Crimson Tide"
+  },
+  {
+    "value": 14,
+    "espn_id": "318",
+    "name": "Alabama State Hornets"
+  },
+  {
+    "value": 15,
+    "espn_id": "2011",
+    "name": "Alabama State Hornets"
+  },
+  {
+    "value": 16,
+    "espn_id": "2011",
+    "name": "Alabama State Lady Hornets"
+  },
+  {
+    "value": 17,
+    "espn_id": "2013",
+    "name": "Albany State Golden Rams"
+  },
+  {
+    "value": 18,
+    "espn_id": "2790",
+    "name": "Albion Britons"
+  },
+  {
+    "value": 19,
+    "espn_id": "2015",
+    "name": "Albright Lions"
+  },
+  {
+    "value": 20,
+    "espn_id": "260",
+    "name": "Alcorn State Braves"
+  },
+  {
+    "value": 21,
+    "espn_id": "2016",
+    "name": "Alcorn State Braves"
+  },
+  {
+    "value": 22,
+    "espn_id": "2016",
+    "name": "Alcorn State Lady Braves"
+  },
+  {
+    "value": 23,
+    "espn_id": "365",
+    "name": "Alfred Saxons"
+  },
+  {
+    "value": 24,
+    "espn_id": "3162",
+    "name": "Alfred State Pioneers"
+  },
+  {
+    "value": 25,
+    "espn_id": "2018",
+    "name": "Allegheny Gators"
+  },
+  {
+    "value": 26,
+    "espn_id": "2019",
+    "name": "Allen Yellow Jackets"
+  },
+  {
+    "value": 27,
+    "espn_id": "821",
+    "name": "Alma Scots"
+  },
+  {
+    "value": 28,
+    "espn_id": "2800",
+    "name": "Alma Scots"
+  },
+  {
+    "value": 29,
+    "espn_id": "111674",
+    "name": "Alvernia Golden Wolves"
+  },
+  {
+    "value": 30,
+    "espn_id": "2022",
+    "name": "American International Yellow Jackets"
+  },
+  {
+    "value": 31,
+    "espn_id": "44",
+    "name": "American University Eagles"
+  },
+  {
+    "value": 32,
+    "espn_id": "319",
+    "name": "American University Eagles"
+  },
+  {
+    "value": 33,
+    "espn_id": "7",
+    "name": "Amherst Mammoths"
+  },
+  {
+    "value": 34,
+    "espn_id": "25",
+    "name": "Anaheim Ducks"
+  },
+  {
+    "value": 35,
+    "espn_id": "822",
+    "name": "Anderson (IN) Ravens"
+  },
+  {
+    "value": 36,
+    "espn_id": "2023",
+    "name": "Anderson (IN) Ravens"
+  },
+  {
+    "value": 37,
+    "espn_id": "129469",
+    "name": "Anderson (SC) Trojans"
+  },
+  {
+    "value": 38,
+    "espn_id": "134002",
+    "name": "Andrew Fighting Tigers"
+  },
+  {
+    "value": 39,
+    "espn_id": "2025",
+    "name": "Angelo State Rams"
+  },
+  {
+    "value": 40,
+    "espn_id": "271",
+    "name": "App State Mountaineers"
+  },
+  {
+    "value": 41,
+    "espn_id": "2026",
+    "name": "App State Mountaineers"
+  },
+  {
+    "value": 42,
+    "espn_id": "3111",
+    "name": "Apprentice School Builders"
+  },
+  {
+    "value": 43,
+    "espn_id": "22",
+    "name": "Arizona Cardinals"
+  },
+  {
+    "value": 44,
+    "espn_id": "108358",
+    "name": "Arizona Christian Firestorm"
+  },
+  {
+    "value": 45,
+    "espn_id": "29",
+    "name": "Arizona Diamondbacks"
+  },
+  {
+    "value": 46,
+    "espn_id": "9",
+    "name": "Arizona State Sun Devils"
+  },
+  {
+    "value": 47,
+    "espn_id": "59",
+    "name": "Arizona State Sun Devils"
+  },
+  {
+    "value": 48,
+    "espn_id": "12",
+    "name": "Arizona Wildcats"
+  },
+  {
+    "value": 49,
+    "espn_id": "60",
+    "name": "Arizona Wildcats"
+  },
+  {
+    "value": 50,
+    "espn_id": "124386",
+    "name": "Arkansas Baptist Buffaloes"
+  },
+  {
+    "value": 51,
+    "espn_id": "2028",
+    "name": "Arkansas Monticello Boll Weevils"
+  },
+  {
+    "value": 52,
+    "espn_id": "8",
+    "name": "Arkansas Razorbacks"
+  },
+  {
+    "value": 53,
+    "espn_id": "58",
+    "name": "Arkansas Razorbacks"
+  },
+  {
+    "value": 54,
+    "espn_id": "320",
+    "name": "Arkansas State Red Wolves"
+  },
+  {
+    "value": 55,
+    "espn_id": "2032",
+    "name": "Arkansas State Red Wolves"
+  },
+  {
+    "value": 56,
+    "espn_id": "2033",
+    "name": "Arkansas Tech Wonder Boys"
+  },
+  {
+    "value": 57,
+    "espn_id": "321",
+    "name": "Arkansas-Pine Bluff Golden Lions"
+  },
+  {
+    "value": 58,
+    "espn_id": "2029",
+    "name": "Arkansas-Pine Bluff Golden Lions"
+  },
+  {
+    "value": 59,
+    "espn_id": "151",
+    "name": "Army Black Knights"
+  },
+  {
+    "value": 60,
+    "espn_id": "349",
+    "name": "Army Black Knights"
+  },
+  {
+    "value": 61,
+    "espn_id": "359",
+    "name": "Arsenal"
+  },
+  {
+    "value": 62,
+    "espn_id": "308",
+    "name": "Ashland Eagles"
+  },
+  {
+    "value": 63,
+    "espn_id": "2038",
+    "name": "Assumption Greyhounds"
+  },
+  {
+    "value": 64,
+    "espn_id": "362",
+    "name": "Aston Villa"
+  },
+  {
+    "value": 65,
+    "espn_id": "11",
+    "name": "Athletics"
+  },
+  {
+    "value": 66,
+    "espn_id": "15",
+    "name": "Atlanta Braves"
+  },
+  {
+    "value": 67,
+    "espn_id": "20",
+    "name": "Atlanta Dream"
+  },
+  {
+    "value": 68,
+    "espn_id": "1",
+    "name": "Atlanta Falcons"
+  },
+  {
+    "value": 69,
+    "espn_id": "1",
+    "name": "Atlanta Hawks"
+  },
+  {
+    "value": 70,
+    "espn_id": "18418",
+    "name": "Atlanta United FC"
+  },
+  {
+    "value": 71,
+    "espn_id": "2",
+    "name": "Auburn Tigers"
+  },
+  {
+    "value": 72,
+    "espn_id": "55",
+    "name": "Auburn Tigers"
+  },
+  {
+    "value": 73,
+    "espn_id": "124",
+    "name": "Augsburg Auggies"
+  },
+  {
+    "value": 74,
+    "espn_id": "2042",
+    "name": "Augustana (IL) Vikings"
+  },
+  {
+    "value": 75,
+    "espn_id": "129701",
+    "name": "Augustana (IL) Vikings"
+  },
+  {
+    "value": 76,
+    "espn_id": "2043",
+    "name": "Augustana (SD) Vikings"
+  },
+  {
+    "value": 77,
+    "espn_id": "2044",
+    "name": "Aurora Spartans"
+  },
+  {
+    "value": 78,
+    "espn_id": "129702",
+    "name": "Aurora Spartans"
+  },
+  {
+    "value": 79,
+    "espn_id": "2045",
+    "name": "Austin 'Roos"
+  },
+  {
+    "value": 80,
+    "espn_id": "20906",
+    "name": "Austin FC"
+  },
+  {
+    "value": 81,
+    "espn_id": "156",
+    "name": "Austin Peay Governors"
+  },
+  {
+    "value": 82,
+    "espn_id": "2046",
+    "name": "Austin Peay Governors"
+  },
+  {
+    "value": 83,
+    "espn_id": "3178",
+    "name": "Ave Maria University Gyrenes"
+  },
+  {
+    "value": 84,
+    "espn_id": "2047",
+    "name": "Averett Cougars"
+  },
+  {
+    "value": 85,
+    "espn_id": "2048",
+    "name": "Avila University Eagles"
+  },
+  {
+    "value": 86,
+    "espn_id": "2049",
+    "name": "Azusa Pacific Cougars"
+  },
+  {
+    "value": 87,
+    "espn_id": "824",
+    "name": "Baker University"
+  },
+  {
+    "value": 88,
+    "espn_id": "488",
+    "name": "Baker University Baker"
+  },
+  {
+    "value": 89,
+    "espn_id": "188",
+    "name": "Baldwin Wallace Yellow Jackets"
+  },
+  {
+    "value": 90,
+    "espn_id": "157",
+    "name": "Ball State Cardinals"
+  },
+  {
+    "value": 91,
+    "espn_id": "2050",
+    "name": "Ball State Cardinals"
+  },
+  {
+    "value": 92,
+    "espn_id": "1",
+    "name": "Baltimore Orioles"
+  },
+  {
+    "value": 93,
+    "espn_id": "33",
+    "name": "Baltimore Ravens"
+  },
+  {
+    "value": 94,
+    "espn_id": "825",
+    "name": "Barry Buccaneers"
+  },
+  {
+    "value": 95,
+    "espn_id": "122666",
+    "name": "Barton Bulldogs"
+  },
+  {
+    "value": 96,
+    "espn_id": "121",
+    "name": "Bates Bobcats"
+  },
+  {
+    "value": 97,
+    "espn_id": "121",
+    "name": "Baylor Bears"
+  },
+  {
+    "value": 98,
+    "espn_id": "239",
+    "name": "Baylor Bears"
+  },
+  {
+    "value": 99,
+    "espn_id": "2056",
+    "name": "Belhaven Blazers"
+  },
+  {
+    "value": 100,
+    "espn_id": "91",
+    "name": "Bellarmine Knights"
+  },
+  {
+    "value": 101,
+    "espn_id": "1143",
+    "name": "Bellarmine Knights"
+  },
+  {
+    "value": 102,
+    "espn_id": "262",
+    "name": "Belmont Bruins"
+  },
+  {
+    "value": 103,
+    "espn_id": "2057",
+    "name": "Belmont Bruins"
+  },
+  {
+    "value": 104,
+    "espn_id": "266",
+    "name": "Beloit Buccaneers"
+  },
+  {
+    "value": 105,
+    "espn_id": "132",
+    "name": "Bemidji State Beavers"
+  },
+  {
+    "value": 106,
+    "espn_id": "490",
+    "name": "Benedict Tigers"
+  },
+  {
+    "value": 107,
+    "espn_id": "2283",
+    "name": "Benedictine (IL) Eagles"
+  },
+  {
+    "value": 108,
+    "espn_id": "16111",
+    "name": "Benedictine College Ravens"
+  },
+  {
+    "value": 109,
+    "espn_id": "2060",
+    "name": "Bentley Falcons"
+  },
+  {
+    "value": 110,
+    "espn_id": "2757",
+    "name": "Berry Vikings"
+  },
+  {
+    "value": 111,
+    "espn_id": "826",
+    "name": "Bethany (KS) BETHANY (KS)"
+  },
+  {
+    "value": 112,
+    "espn_id": "492",
+    "name": "Bethany (KS) Swedes"
+  },
+  {
+    "value": 113,
+    "espn_id": "2062",
+    "name": "Bethany (WV) Bison"
+  },
+  {
+    "value": 114,
+    "espn_id": "2802",
+    "name": "Bethel (MN) Royals"
+  },
+  {
+    "value": 115,
+    "espn_id": "2064",
+    "name": "Bethel (TN) Wildcats"
+  },
+  {
+    "value": 116,
+    "espn_id": "158",
+    "name": "Bethune-Cookman Wildcats"
+  },
+  {
+    "value": 117,
+    "espn_id": "2065",
+    "name": "Bethune-Cookman Wildcats"
+  },
+  {
+    "value": 118,
+    "espn_id": "292",
+    "name": "Binghamton Bearcats"
+  },
+  {
+    "value": 119,
+    "espn_id": "2066",
+    "name": "Binghamton Bearcats"
+  },
+  {
+    "value": 120,
+    "espn_id": "56",
+    "name": "Birmingham Southern Panthers"
+  },
+  {
+    "value": 121,
+    "espn_id": "2069",
+    "name": "Black Hills State Yellow Jackets"
+  },
+  {
+    "value": 122,
+    "espn_id": "2071",
+    "name": "Bloomsburg Huskies"
+  },
+  {
+    "value": 123,
+    "espn_id": "495",
+    "name": "BLUEFIELD Ramblin' Rams"
+  },
+  {
+    "value": 124,
+    "espn_id": "124180",
+    "name": "Bluefield State Big Blue"
+  },
+  {
+    "value": 125,
+    "espn_id": "2074",
+    "name": "Bluffton Beavers"
+  },
+  {
+    "value": 126,
+    "espn_id": "68",
+    "name": "Boise State Broncos"
+  },
+  {
+    "value": 127,
+    "espn_id": "322",
+    "name": "Boise State Broncos"
+  },
+  {
+    "value": 128,
+    "espn_id": "1139",
+    "name": "Boise State Broncos"
+  },
+  {
+    "value": 129,
+    "espn_id": "1",
+    "name": "Boston Bruins"
+  },
+  {
+    "value": 130,
+    "espn_id": "2",
+    "name": "Boston Celtics"
+  },
+  {
+    "value": 131,
+    "espn_id": "86",
+    "name": "Boston College Eagles"
+  },
+  {
+    "value": 132,
+    "espn_id": "103",
+    "name": "Boston College Eagles"
+  },
+  {
+    "value": 133,
+    "espn_id": "2",
+    "name": "Boston Red Sox"
+  },
+  {
+    "value": 134,
+    "espn_id": "104",
+    "name": "Boston University Terriers"
+  },
+  {
+    "value": 135,
+    "espn_id": "323",
+    "name": "Boston University Terriers"
+  },
+  {
+    "value": 136,
+    "espn_id": "340",
+    "name": "Bowdoin Polar Bears"
+  },
+  {
+    "value": 137,
+    "espn_id": "2075",
+    "name": "Bowie State Bulldogs"
+  },
+  {
+    "value": 138,
+    "espn_id": "106",
+    "name": "Bowling Green Falcons"
+  },
+  {
+    "value": 139,
+    "espn_id": "189",
+    "name": "Bowling Green Falcons"
+  },
+  {
+    "value": 140,
+    "espn_id": "71",
+    "name": "Bradley Braves"
+  },
+  {
+    "value": 141,
+    "espn_id": "324",
+    "name": "Bradley Braves"
+  },
+  {
+    "value": 142,
+    "espn_id": "337",
+    "name": "Brentford"
+  },
+  {
+    "value": 143,
+    "espn_id": "2913",
+    "name": "Brevard Tornados"
+  },
+  {
+    "value": 144,
+    "espn_id": "2079",
+    "name": "Bridgewater Eagles"
+  },
+  {
+    "value": 145,
+    "espn_id": "18",
+    "name": "Bridgewater State Bears"
+  },
+  {
+    "value": 146,
+    "espn_id": "331",
+    "name": "Brighton & Hove Albion"
+  },
+  {
+    "value": 147,
+    "espn_id": "2080",
+    "name": "British Columbia British Col"
+  },
+  {
+    "value": 148,
+    "espn_id": "2781",
+    "name": "Brockport Golden Eagles"
+  },
+  {
+    "value": 149,
+    "espn_id": "17",
+    "name": "Brooklyn Nets"
+  },
+  {
+    "value": 150,
+    "espn_id": "116",
+    "name": "Brown Bears"
+  },
+  {
+    "value": 151,
+    "espn_id": "225",
+    "name": "Brown Bears"
+  },
+  {
+    "value": 152,
+    "espn_id": "299",
+    "name": "Bryant Bulldogs"
+  },
+  {
+    "value": 153,
+    "espn_id": "2803",
+    "name": "Bryant Bulldogs"
+  },
+  {
+    "value": 154,
+    "espn_id": "313",
+    "name": "Bucknell Bison"
+  },
+  {
+    "value": 155,
+    "espn_id": "2083",
+    "name": "Bucknell Bison"
+  },
+  {
+    "value": 156,
+    "espn_id": "63",
+    "name": "Buena Vista Beavers"
+  },
+  {
+    "value": 157,
+    "espn_id": "2",
+    "name": "Buffalo Bills"
+  },
+  {
+    "value": 158,
+    "espn_id": "325",
+    "name": "Buffalo Bulls"
+  },
+  {
+    "value": 159,
+    "espn_id": "2084",
+    "name": "Buffalo Bulls"
+  },
+  {
+    "value": 160,
+    "espn_id": "2",
+    "name": "Buffalo Sabres"
+  },
+  {
+    "value": 161,
+    "espn_id": "2085",
+    "name": "Buffalo State Bengals"
+  },
+  {
+    "value": 162,
+    "espn_id": "326",
+    "name": "Butler Bulldogs"
+  },
+  {
+    "value": 163,
+    "espn_id": "2086",
+    "name": "Butler Bulldogs"
+  },
+  {
+    "value": 164,
+    "espn_id": "127",
+    "name": "BYU Cougars"
+  },
+  {
+    "value": 165,
+    "espn_id": "252",
+    "name": "BYU Cougars"
+  },
+  {
+    "value": 166,
+    "espn_id": "2094",
+    "name": "Cal Lutheran Kingsmen"
+  },
+  {
+    "value": 167,
+    "espn_id": "13",
+    "name": "Cal Poly Mustangs"
+  },
+  {
+    "value": 168,
+    "espn_id": "61",
+    "name": "Cal Poly Mustangs"
+  },
+  {
+    "value": 169,
+    "espn_id": "827",
+    "name": "Cal Poly Pomona Broncos"
+  },
+  {
+    "value": 170,
+    "espn_id": "327",
+    "name": "Cal State Bakersfield Roadrunners"
+  },
+  {
+    "value": 171,
+    "espn_id": "2934",
+    "name": "Cal State Bakersfield Roadrunners"
+  },
+  {
+    "value": 172,
+    "espn_id": "165",
+    "name": "Cal State Fullerton Titans"
+  },
+  {
+    "value": 173,
+    "espn_id": "2239",
+    "name": "Cal State Fullerton Titans"
+  },
+  {
+    "value": 174,
+    "espn_id": "129760",
+    "name": "Cal State Los Angeles Golden Eagles"
+  },
+  {
+    "value": 175,
+    "espn_id": "185",
+    "name": "Cal State Northridge Matadors"
+  },
+  {
+    "value": 176,
+    "espn_id": "2463",
+    "name": "Cal State Northridge Matadors"
+  },
+  {
+    "value": 177,
+    "espn_id": "3",
+    "name": "Calgary Flames"
+  },
+  {
+    "value": 178,
+    "espn_id": "2858",
+    "name": "California (PA) Vulcans"
+  },
+  {
+    "value": 179,
+    "espn_id": "1105",
+    "name": "California Baptist Lancers"
+  },
+  {
+    "value": 180,
+    "espn_id": "2856",
+    "name": "California Baptist Lancers"
+  },
+  {
+    "value": 181,
+    "espn_id": "25",
+    "name": "California Golden Bears"
+  },
+  {
+    "value": 182,
+    "espn_id": "65",
+    "name": "California Golden Bears"
+  },
+  {
+    "value": 183,
+    "espn_id": "129738",
+    "name": "Calvin Knights"
+  },
+  {
+    "value": 184,
+    "espn_id": "293",
+    "name": "Campbell Fighting Camels"
+  },
+  {
+    "value": 185,
+    "espn_id": "2097",
+    "name": "Campbell Fighting Camels"
+  },
+  {
+    "value": 186,
+    "espn_id": "2098",
+    "name": "Campbellsville Tigers"
+  },
+  {
+    "value": 187,
+    "espn_id": "298",
+    "name": "Canisius Golden Griffins"
+  },
+  {
+    "value": 188,
+    "espn_id": "2099",
+    "name": "Canisius Golden Griffins"
+  },
+  {
+    "value": 189,
+    "espn_id": "424",
+    "name": "Capital Comets"
+  },
+  {
+    "value": 190,
+    "espn_id": "2101",
+    "name": "Carleton Knights"
+  },
+  {
+    "value": 191,
+    "espn_id": "2102",
+    "name": "Carnegie Mellon Tartans"
+  },
+  {
+    "value": 192,
+    "espn_id": "7",
+    "name": "Carolina Hurricanes"
+  },
+  {
+    "value": 193,
+    "espn_id": "29",
+    "name": "Carolina Panthers"
+  },
+  {
+    "value": 194,
+    "espn_id": "32",
+    "name": "Carroll (WI) Pioneers"
+  },
+  {
+    "value": 195,
+    "espn_id": "2105",
+    "name": "Carson Newman Eagles"
+  },
+  {
+    "value": 196,
+    "espn_id": "2106",
+    "name": "Carthage Firebirds"
+  },
+  {
+    "value": 197,
+    "espn_id": "2963",
+    "name": "Case Western Reserve Spartans"
+  },
+  {
+    "value": 198,
+    "espn_id": "2107",
+    "name": "Catawba Indians"
+  },
+  {
+    "value": 199,
+    "espn_id": "2108",
+    "name": "Catholic Cardinals"
+  },
+  {
+    "value": 200,
+    "espn_id": "828",
+    "name": "Centenary (LA) Gentlemen"
+  },
+  {
+    "value": 201,
+    "espn_id": "101442",
+    "name": "Centenary (LA) Gentlemen"
+  },
+  {
+    "value": 202,
+    "espn_id": "306",
+    "name": "Central Arkansas Bears"
+  },
+  {
+    "value": 203,
+    "espn_id": "2110",
+    "name": "Central Arkansas Bears"
+  },
+  {
+    "value": 204,
+    "espn_id": "2110",
+    "name": "Central Arkansas Sugar Bears"
+  },
+  {
+    "value": 205,
+    "espn_id": "2964",
+    "name": "Central College Dutch"
+  },
+  {
+    "value": 206,
+    "espn_id": "159",
+    "name": "Central Connecticut Blue Devils"
+  },
+  {
+    "value": 207,
+    "espn_id": "2115",
+    "name": "Central Connecticut Blue Devils"
+  },
+  {
+    "value": 208,
+    "espn_id": "2860",
+    "name": "Central Methodist Eagles"
+  },
+  {
+    "value": 209,
+    "espn_id": "328",
+    "name": "Central Michigan Chippewas"
+  },
+  {
+    "value": 210,
+    "espn_id": "2117",
+    "name": "Central Michigan Chippewas"
+  },
+  {
+    "value": 211,
+    "espn_id": "829",
+    "name": "Central Missouri Mules"
+  },
+  {
+    "value": 212,
+    "espn_id": "2118",
+    "name": "Central Missouri Mules"
+  },
+  {
+    "value": 213,
+    "espn_id": "2122",
+    "name": "Central Oklahoma Bronchos"
+  },
+  {
+    "value": 214,
+    "espn_id": "2119",
+    "name": "Central State Marauders"
+  },
+  {
+    "value": 215,
+    "espn_id": "2120",
+    "name": "Central Washington Wildcats"
+  },
+  {
+    "value": 216,
+    "espn_id": "2121",
+    "name": "Centre Colonels"
+  },
+  {
+    "value": 217,
+    "espn_id": "9720",
+    "name": "CF Montréal"
+  },
+  {
+    "value": 218,
+    "espn_id": "2123",
+    "name": "Chadron State Eagles"
+  },
+  {
+    "value": 219,
+    "espn_id": "411",
+    "name": "Chapman Panthers"
+  },
+  {
+    "value": 220,
+    "espn_id": "2128",
+    "name": "Charleston (WV) Golden Eagles"
+  },
+  {
+    "value": 221,
+    "espn_id": "118",
+    "name": "Charleston Cougars"
+  },
+  {
+    "value": 222,
+    "espn_id": "232",
+    "name": "Charleston Cougars"
+  },
+  {
+    "value": 223,
+    "espn_id": "329",
+    "name": "Charleston Southern Buccaneers"
+  },
+  {
+    "value": 224,
+    "espn_id": "2127",
+    "name": "Charleston Southern Buccaneers"
+  },
+  {
+    "value": 225,
+    "espn_id": "180",
+    "name": "Charlotte 49ers"
+  },
+  {
+    "value": 226,
+    "espn_id": "2429",
+    "name": "Charlotte 49ers"
+  },
+  {
+    "value": 227,
+    "espn_id": "21300",
+    "name": "Charlotte FC"
+  },
+  {
+    "value": 228,
+    "espn_id": "30",
+    "name": "Charlotte Hornets"
+  },
+  {
+    "value": 229,
+    "espn_id": "3253",
+    "name": "Charlotte Saints"
+  },
+  {
+    "value": 230,
+    "espn_id": "236",
+    "name": "Chattanooga Mocs"
+  },
+  {
+    "value": 231,
+    "espn_id": "330",
+    "name": "Chattanooga Mocs"
+  },
+  {
+    "value": 232,
+    "espn_id": "363",
+    "name": "Chelsea"
+  },
+  {
+    "value": 233,
+    "espn_id": "3",
+    "name": "Chicago Bears"
+  },
+  {
+    "value": 234,
+    "espn_id": "4",
+    "name": "Chicago Blackhawks"
+  },
+  {
+    "value": 235,
+    "espn_id": "4",
+    "name": "Chicago Bulls"
+  },
+  {
+    "value": 236,
+    "espn_id": "16",
+    "name": "Chicago Cubs"
+  },
+  {
+    "value": 237,
+    "espn_id": "182",
+    "name": "Chicago Fire FC"
+  },
+  {
+    "value": 238,
+    "espn_id": "80",
+    "name": "Chicago Maroons"
+  },
+  {
+    "value": 239,
+    "espn_id": "19",
+    "name": "Chicago Sky"
+  },
+  {
+    "value": 240,
+    "espn_id": "331",
+    "name": "Chicago St Cougars"
+  },
+  {
+    "value": 241,
+    "espn_id": "2130",
+    "name": "Chicago State Cougars"
+  },
+  {
+    "value": 242,
+    "espn_id": "4",
+    "name": "Chicago White Sox"
+  },
+  {
+    "value": 243,
+    "espn_id": "2804",
+    "name": "Chowan Hawks"
+  },
+  {
+    "value": 244,
+    "espn_id": "3112",
+    "name": "Christopher Newport Captains"
+  },
+  {
+    "value": 245,
+    "espn_id": "161",
+    "name": "Cincinnati Bearcats"
+  },
+  {
+    "value": 246,
+    "espn_id": "2132",
+    "name": "Cincinnati Bearcats"
+  },
+  {
+    "value": 247,
+    "espn_id": "4",
+    "name": "Cincinnati Bengals"
+  },
+  {
+    "value": 248,
+    "espn_id": "17",
+    "name": "Cincinnati Reds"
+  },
+  {
+    "value": 249,
+    "espn_id": "17",
+    "name": "Claremont Mudd Scripps Stags"
+  },
+  {
+    "value": 250,
+    "espn_id": "2134",
+    "name": "Clarion Golden Eagles"
+  },
+  {
+    "value": 251,
+    "espn_id": "2805",
+    "name": "Clark Atlanta Panthers"
+  },
+  {
+    "value": 252,
+    "espn_id": "117",
+    "name": "Clemson Tigers"
+  },
+  {
+    "value": 253,
+    "espn_id": "228",
+    "name": "Clemson Tigers"
+  },
+  {
+    "value": 254,
+    "espn_id": "5",
+    "name": "Cleveland Browns"
+  },
+  {
+    "value": 255,
+    "espn_id": "5",
+    "name": "Cleveland Cavaliers"
+  },
+  {
+    "value": 256,
+    "espn_id": "5",
+    "name": "Cleveland Guardians"
+  },
+  {
+    "value": 257,
+    "espn_id": "325",
+    "name": "Cleveland State Vikings"
+  },
+  {
+    "value": 258,
+    "espn_id": "332",
+    "name": "Cleveland State Vikings"
+  },
+  {
+    "value": 259,
+    "espn_id": "2557",
+    "name": "Coast Guard Bears"
+  },
+  {
+    "value": 260,
+    "espn_id": "146",
+    "name": "Coastal Carolina Chanticleers"
+  },
+  {
+    "value": 261,
+    "espn_id": "324",
+    "name": "Coastal Carolina Chanticleers"
+  },
+  {
+    "value": 262,
+    "espn_id": "1248",
+    "name": "Coe Kohawks"
+  },
+  {
+    "value": 263,
+    "espn_id": "2141",
+    "name": "Coe Kohawks"
+  },
+  {
+    "value": 264,
+    "espn_id": "33",
+    "name": "Colby White Mules"
+  },
+  {
+    "value": 265,
+    "espn_id": "3210",
+    "name": "Cole College Jaguars"
+  },
+  {
+    "value": 266,
+    "espn_id": "333",
+    "name": "Colgate Raiders"
+  },
+  {
+    "value": 267,
+    "espn_id": "2142",
+    "name": "Colgate Raiders"
+  },
+  {
+    "value": 268,
+    "espn_id": "108382",
+    "name": "College of Idaho Yotes"
+  },
+  {
+    "value": 269,
+    "espn_id": "17",
+    "name": "Colorado Avalanche"
+  },
+  {
+    "value": 270,
+    "espn_id": "38",
+    "name": "Colorado Buffaloes"
+  },
+  {
+    "value": 271,
+    "espn_id": "334",
+    "name": "Colorado Buffaloes"
+  },
+  {
+    "value": 272,
+    "espn_id": "11",
+    "name": "Colorado Mesa Mavericks"
+  },
+  {
+    "value": 273,
+    "espn_id": "184",
+    "name": "Colorado Rapids"
+  },
+  {
+    "value": 274,
+    "espn_id": "27",
+    "name": "Colorado Rockies"
+  },
+  {
+    "value": 275,
+    "espn_id": "2146",
+    "name": "Colorado School of Mines Orediggers"
+  },
+  {
+    "value": 276,
+    "espn_id": "36",
+    "name": "Colorado State Rams"
+  },
+  {
+    "value": 277,
+    "espn_id": "335",
+    "name": "Colorado State Rams"
+  },
+  {
+    "value": 278,
+    "espn_id": "171",
+    "name": "Columbia Lions"
+  },
+  {
+    "value": 279,
+    "espn_id": "284",
+    "name": "Columbia Lions"
+  },
+  {
+    "value": 280,
+    "espn_id": "29",
+    "name": "Columbus Blue Jackets"
+  },
+  {
+    "value": 281,
+    "espn_id": "183",
+    "name": "Columbus Crew"
+  },
+  {
+    "value": 282,
+    "espn_id": "2148",
+    "name": "Concord Mountain Lions"
+  },
+  {
+    "value": 283,
+    "espn_id": "2152",
+    "name": "Concordia (MN) Cobbers"
+  },
+  {
+    "value": 284,
+    "espn_id": "409",
+    "name": "Concordia (WI) Falcons"
+  },
+  {
+    "value": 285,
+    "espn_id": "2151",
+    "name": "Concordia Chicago Cougars"
+  },
+  {
+    "value": 286,
+    "espn_id": "1067",
+    "name": "Concordia St. Paul Golden Bears"
+  },
+  {
+    "value": 287,
+    "espn_id": "3066",
+    "name": "Concordia St. Paul Golden Bears"
+  },
+  {
+    "value": 288,
+    "espn_id": "507",
+    "name": "Concordia University Nebraska Clippers"
+  },
+  {
+    "value": 289,
+    "espn_id": "2985",
+    "name": "Concordia-Michigan Cardinals"
+  },
+  {
+    "value": 290,
+    "espn_id": "1280",
+    "name": "Copiah Lincoln CLCC"
+  },
+  {
+    "value": 291,
+    "espn_id": "162",
+    "name": "Coppin State Eagles"
+  },
+  {
+    "value": 292,
+    "espn_id": "2154",
+    "name": "Coppin State Eagles"
+  },
+  {
+    "value": 293,
+    "espn_id": "928",
+    "name": "Cornell (IA) Rams"
+  },
+  {
+    "value": 294,
+    "espn_id": "2155",
+    "name": "Cornell (IA) Rams"
+  },
+  {
+    "value": 295,
+    "espn_id": "172",
+    "name": "Cornell Big Red"
+  },
+  {
+    "value": 296,
+    "espn_id": "336",
+    "name": "Cornell Big Red"
+  },
+  {
+    "value": 297,
+    "espn_id": "388",
+    "name": "Coventry City"
+  },
+  {
+    "value": 298,
+    "espn_id": "98",
+    "name": "Creighton Bluejays"
+  },
+  {
+    "value": 299,
+    "espn_id": "156",
+    "name": "Creighton Bluejays"
+  },
+  {
+    "value": 300,
+    "espn_id": "509",
+    "name": "Crown Polars"
+  },
+  {
+    "value": 301,
+    "espn_id": "384",
+    "name": "Crystal Palace"
+  },
+  {
+    "value": 302,
+    "espn_id": "2570",
+    "name": "CSU Pueblo ThunderWolves"
+  },
+  {
+    "value": 303,
+    "espn_id": "510",
+    "name": "Culver-Stockton College Wildcats"
+  },
+  {
+    "value": 304,
+    "espn_id": "2161",
+    "name": "Cumberland (TN) Bulldogs"
+  },
+  {
+    "value": 305,
+    "espn_id": "511",
+    "name": "Cumberlands Indians"
+  },
+  {
+    "value": 306,
+    "espn_id": "40",
+    "name": "Curry Colonels"
+  },
+  {
+    "value": 307,
+    "espn_id": "193",
+    "name": "D.C. United"
+  },
+  {
+    "value": 308,
+    "espn_id": "512",
+    "name": "Dakota State University Trojans"
+  },
+  {
+    "value": 309,
+    "espn_id": "513",
+    "name": "Dakota Wesleyan Tigers"
+  },
+  {
+    "value": 310,
+    "espn_id": "263",
+    "name": "Dallas Baptist Patriots"
+  },
+  {
+    "value": 311,
+    "espn_id": "6",
+    "name": "Dallas Cowboys"
+  },
+  {
+    "value": 312,
+    "espn_id": "6",
+    "name": "Dallas Mavericks"
+  },
+  {
+    "value": 313,
+    "espn_id": "9",
+    "name": "Dallas Stars"
+  },
+  {
+    "value": 314,
+    "espn_id": "3",
+    "name": "Dallas Wings"
+  },
+  {
+    "value": 315,
+    "espn_id": "100",
+    "name": "Dartmouth Big Green"
+  },
+  {
+    "value": 316,
+    "espn_id": "159",
+    "name": "Dartmouth Big Green"
+  },
+  {
+    "value": 317,
+    "espn_id": "110254",
+    "name": "Davenport Panthers"
+  },
+  {
+    "value": 318,
+    "espn_id": "337",
+    "name": "Davidson Wildcats"
+  },
+  {
+    "value": 319,
+    "espn_id": "2166",
+    "name": "Davidson Wildcats"
+  },
+  {
+    "value": 320,
+    "espn_id": "338",
+    "name": "Dayton Flyers"
+  },
+  {
+    "value": 321,
+    "espn_id": "2168",
+    "name": "Dayton Flyers"
+  },
+  {
+    "value": 322,
+    "espn_id": "110438",
+    "name": "Dean Bulldogs"
+  },
+  {
+    "value": 323,
+    "espn_id": "190",
+    "name": "Defiance College Yellow Jackets"
+  },
+  {
+    "value": 324,
+    "espn_id": "48",
+    "name": "Delaware Blue Hens"
+  },
+  {
+    "value": 325,
+    "espn_id": "339",
+    "name": "Delaware Blue Hens"
+  },
+  {
+    "value": 326,
+    "espn_id": "340",
+    "name": "Delaware State Hornets"
+  },
+  {
+    "value": 327,
+    "espn_id": "2169",
+    "name": "Delaware State Hornets"
+  },
+  {
+    "value": 328,
+    "espn_id": "2808",
+    "name": "Delaware Valley Aggies"
+  },
+  {
+    "value": 329,
+    "espn_id": "2170",
+    "name": "Delta State Statesmen"
+  },
+  {
+    "value": 330,
+    "espn_id": "2171",
+    "name": "Denison Big Red"
+  },
+  {
+    "value": 331,
+    "espn_id": "7",
+    "name": "Denver Broncos"
+  },
+  {
+    "value": 332,
+    "espn_id": "7",
+    "name": "Denver Nuggets"
+  },
+  {
+    "value": 333,
+    "espn_id": "341",
+    "name": "Denver Pioneers"
+  },
+  {
+    "value": 334,
+    "espn_id": "2172",
+    "name": "Denver Pioneers"
+  },
+  {
+    "value": 335,
+    "espn_id": "305",
+    "name": "DePaul Blue Demons"
+  },
+  {
+    "value": 336,
+    "espn_id": "342",
+    "name": "DePaul Blue Demons"
+  },
+  {
+    "value": 337,
+    "espn_id": "83",
+    "name": "DePauw Tigers"
+  },
+  {
+    "value": 338,
+    "espn_id": "1286",
+    "name": "DePauw Tigers"
+  },
+  {
+    "value": 339,
+    "espn_id": "2254",
+    "name": "Des Moines Vikings"
+  },
+  {
+    "value": 340,
+    "espn_id": "8",
+    "name": "Detroit Lions"
+  },
+  {
+    "value": 341,
+    "espn_id": "343",
+    "name": "Detroit Mercy Titans"
+  },
+  {
+    "value": 342,
+    "espn_id": "2174",
+    "name": "Detroit Mercy Titans"
+  },
+  {
+    "value": 343,
+    "espn_id": "8",
+    "name": "Detroit Pistons"
+  },
+  {
+    "value": 344,
+    "espn_id": "5",
+    "name": "Detroit Red Wings"
+  },
+  {
+    "value": 345,
+    "espn_id": "6",
+    "name": "Detroit Tigers"
+  },
+  {
+    "value": 346,
+    "espn_id": "2175",
+    "name": "Dickinson Red Devils"
+  },
+  {
+    "value": 347,
+    "espn_id": "316",
+    "name": "Dickinson State University Blue Hawks"
+  },
+  {
+    "value": 348,
+    "espn_id": "344",
+    "name": "Drake Bulldogs"
+  },
+  {
+    "value": 349,
+    "espn_id": "2181",
+    "name": "Drake Bulldogs"
+  },
+  {
+    "value": 350,
+    "espn_id": "345",
+    "name": "Drexel Dragons"
+  },
+  {
+    "value": 351,
+    "espn_id": "2182",
+    "name": "Drexel Dragons"
+  },
+  {
+    "value": 352,
+    "espn_id": "49",
+    "name": "Dubuque Spartans"
+  },
+  {
+    "value": 353,
+    "espn_id": "93",
+    "name": "Duke Blue Devils"
+  },
+  {
+    "value": 354,
+    "espn_id": "150",
+    "name": "Duke Blue Devils"
+  },
+  {
+    "value": 355,
+    "espn_id": "346",
+    "name": "Duquesne Dukes"
+  },
+  {
+    "value": 356,
+    "espn_id": "2184",
+    "name": "Duquesne Dukes"
+  },
+  {
+    "value": 357,
+    "espn_id": "94",
+    "name": "East Carolina Pirates"
+  },
+  {
+    "value": 358,
+    "espn_id": "151",
+    "name": "East Carolina Pirates"
+  },
+  {
+    "value": 359,
+    "espn_id": "2191",
+    "name": "East Central Tigers"
+  },
+  {
+    "value": 360,
+    "espn_id": "2188",
+    "name": "East Stroudsburg Warriors"
+  },
+  {
+    "value": 361,
+    "espn_id": "304",
+    "name": "East Tennessee State Buccaneers"
+  },
+  {
+    "value": 362,
+    "espn_id": "2193",
+    "name": "East Tennessee State Buccaneers"
+  },
+  {
+    "value": 363,
+    "espn_id": "2837",
+    "name": "East Texas A&M Lions"
+  },
+  {
+    "value": 364,
+    "espn_id": "2194",
+    "name": "East Texas Baptist Tigers"
+  },
+  {
+    "value": 365,
+    "espn_id": "127954",
+    "name": "Eastern Eagles"
+  },
+  {
+    "value": 366,
+    "espn_id": "347",
+    "name": "Eastern Illinois Panthers"
+  },
+  {
+    "value": 367,
+    "espn_id": "2197",
+    "name": "Eastern Illinois Panthers"
+  },
+  {
+    "value": 368,
+    "espn_id": "348",
+    "name": "Eastern Kentucky Colonels"
+  },
+  {
+    "value": 369,
+    "espn_id": "2198",
+    "name": "Eastern Kentucky Colonels"
+  },
+  {
+    "value": 370,
+    "espn_id": "349",
+    "name": "Eastern Michigan Eagles"
+  },
+  {
+    "value": 371,
+    "espn_id": "2199",
+    "name": "Eastern Michigan Eagles"
+  },
+  {
+    "value": 372,
+    "espn_id": "2201",
+    "name": "Eastern New Mexico Greyhounds"
+  },
+  {
+    "value": 373,
+    "espn_id": "2202",
+    "name": "Eastern Oregon"
+  },
+  {
+    "value": 374,
+    "espn_id": "331",
+    "name": "Eastern Washington Eagles"
+  },
+  {
+    "value": 375,
+    "espn_id": "350",
+    "name": "Eastern Washington Eagles"
+  },
+  {
+    "value": 376,
+    "espn_id": "2205",
+    "name": "Edinboro Fighting Scots"
+  },
+  {
+    "value": 377,
+    "espn_id": "6",
+    "name": "Edmonton Oilers"
+  },
+  {
+    "value": 378,
+    "espn_id": "2206",
+    "name": "Edward Waters Tigers"
+  },
+  {
+    "value": 379,
+    "espn_id": "122775",
+    "name": "Elgin Eagles"
+  },
+  {
+    "value": 380,
+    "espn_id": "2207",
+    "name": "Elizabeth City State Vikings"
+  },
+  {
+    "value": 381,
+    "espn_id": "72",
+    "name": "Elmhurst Bluejays"
+  },
+  {
+    "value": 382,
+    "espn_id": "303",
+    "name": "Elon Phoenix"
+  },
+  {
+    "value": 383,
+    "espn_id": "2210",
+    "name": "Elon Phoenix"
+  },
+  {
+    "value": 384,
+    "espn_id": "2213",
+    "name": "Emory & Henry Wasps"
+  },
+  {
+    "value": 385,
+    "espn_id": "830",
+    "name": "Emporia State Hornets"
+  },
+  {
+    "value": 386,
+    "espn_id": "2214",
+    "name": "Emporia State Hornets"
+  },
+  {
+    "value": 387,
+    "espn_id": "452",
+    "name": "Endicott Gulls"
+  },
+  {
+    "value": 388,
+    "espn_id": "101784",
+    "name": "Erskine Flying Fleet"
+  },
+  {
+    "value": 389,
+    "espn_id": "101",
+    "name": "Eureka Red Devils"
+  },
+  {
+    "value": 390,
+    "espn_id": "2865",
+    "name": "Evangel University Crusaders"
+  },
+  {
+    "value": 391,
+    "espn_id": "149",
+    "name": "Evansville Purple Aces"
+  },
+  {
+    "value": 392,
+    "espn_id": "339",
+    "name": "Evansville Purple Aces"
+  },
+  {
+    "value": 393,
+    "espn_id": "368",
+    "name": "Everton"
+  },
+  {
+    "value": 394,
+    "espn_id": "351",
+    "name": "Fairfield Stags"
+  },
+  {
+    "value": 395,
+    "espn_id": "2217",
+    "name": "Fairfield Stags"
+  },
+  {
+    "value": 396,
+    "espn_id": "161",
+    "name": "Fairleigh Dickinson Knights"
+  },
+  {
+    "value": 397,
+    "espn_id": "352",
+    "name": "Fairleigh Dickinson Knights"
+  },
+  {
+    "value": 398,
+    "espn_id": "2986",
+    "name": "Fairmont State Falcons"
+  },
+  {
+    "value": 399,
+    "espn_id": "2219",
+    "name": "Faulkner University Eagles"
+  },
+  {
+    "value": 400,
+    "espn_id": "2220",
+    "name": "Fayetteville State Broncos"
+  },
+  {
+    "value": 401,
+    "espn_id": "18267",
+    "name": "FC Cincinnati"
+  },
+  {
+    "value": 402,
+    "espn_id": "185",
+    "name": "FC Dallas"
+  },
+  {
+    "value": 403,
+    "espn_id": "2221",
+    "name": "FDU Florham Devils"
+  },
+  {
+    "value": 404,
+    "espn_id": "2222",
+    "name": "Ferris State Bulldogs"
+  },
+  {
+    "value": 405,
+    "espn_id": "366",
+    "name": "Ferrum Panthers"
+  },
+  {
+    "value": 406,
+    "espn_id": "2224",
+    "name": "Findlay Oilers"
+  },
+  {
+    "value": 407,
+    "espn_id": "114",
+    "name": "Fitchburg State Falcons"
+  },
+  {
+    "value": 408,
+    "espn_id": "1282",
+    "name": "Florence Darlington Tech FDTC"
+  },
+  {
+    "value": 409,
+    "espn_id": "50",
+    "name": "Florida A&M Rattlers"
+  },
+  {
+    "value": 410,
+    "espn_id": "353",
+    "name": "Florida A&M Rattlers"
+  },
+  {
+    "value": 411,
+    "espn_id": "163",
+    "name": "Florida Atlantic Owls"
+  },
+  {
+    "value": 412,
+    "espn_id": "2226",
+    "name": "Florida Atlantic Owls"
+  },
+  {
+    "value": 413,
+    "espn_id": "57",
+    "name": "Florida Gators"
+  },
+  {
+    "value": 414,
+    "espn_id": "75",
+    "name": "Florida Gators"
+  },
+  {
+    "value": 415,
+    "espn_id": "291",
+    "name": "Florida Gulf Coast Eagles"
+  },
+  {
+    "value": 416,
+    "espn_id": "526",
+    "name": "Florida Gulf Coast Eagles"
+  },
+  {
+    "value": 417,
+    "espn_id": "164",
+    "name": "Florida International Panthers"
+  },
+  {
+    "value": 418,
+    "espn_id": "2229",
+    "name": "Florida International Panthers"
+  },
+  {
+    "value": 419,
+    "espn_id": "125762",
+    "name": "Florida Memorial Lions"
+  },
+  {
+    "value": 420,
+    "espn_id": "26",
+    "name": "Florida Panthers"
+  },
+  {
+    "value": 421,
+    "espn_id": "1274",
+    "name": "Florida Southern Moccasins"
+  },
+  {
+    "value": 422,
+    "espn_id": "52",
+    "name": "Florida State Seminoles"
+  },
+  {
+    "value": 423,
+    "espn_id": "72",
+    "name": "Florida State Seminoles"
+  },
+  {
+    "value": 424,
+    "espn_id": "354",
+    "name": "Fordham Rams"
+  },
+  {
+    "value": 425,
+    "espn_id": "2230",
+    "name": "Fordham Rams"
+  },
+  {
+    "value": 426,
+    "espn_id": "2231",
+    "name": "Fort Hays Tigers"
+  },
+  {
+    "value": 427,
+    "espn_id": "2237",
+    "name": "Fort Lewis Skyhawks"
+  },
+  {
+    "value": 428,
+    "espn_id": "2232",
+    "name": "Fort Valley State Wildcats"
+  },
+  {
+    "value": 429,
+    "espn_id": "2967",
+    "name": "Framingham State Rams"
+  },
+  {
+    "value": 430,
+    "espn_id": "831",
+    "name": "Francis Marion Patriots"
+  },
+  {
+    "value": 431,
+    "espn_id": "2234",
+    "name": "Franklin & Marshall Diplomats"
+  },
+  {
+    "value": 432,
+    "espn_id": "2233",
+    "name": "Franklin Grizzlies"
+  },
+  {
+    "value": 433,
+    "espn_id": "112334",
+    "name": "Franklin Pierce Ravens"
+  },
+  {
+    "value": 434,
+    "espn_id": "137",
+    "name": "Fresno State Bulldogs"
+  },
+  {
+    "value": 435,
+    "espn_id": "278",
+    "name": "Fresno State Bulldogs"
+  },
+  {
+    "value": 436,
+    "espn_id": "527",
+    "name": "Friends University Friends"
+  },
+  {
+    "value": 437,
+    "espn_id": "341",
+    "name": "Frostburg State Bobcats"
+  },
+  {
+    "value": 438,
+    "espn_id": "370",
+    "name": "Fulham"
+  },
+  {
+    "value": 439,
+    "espn_id": "231",
+    "name": "Furman Paladins"
+  },
+  {
+    "value": 440,
+    "espn_id": "355",
+    "name": "Furman Paladins"
+  },
+  {
+    "value": 441,
+    "espn_id": "417",
+    "name": "Gallaudet Bison"
+  },
+  {
+    "value": 442,
+    "espn_id": "367",
+    "name": "Gannon Golden Knights"
+  },
+  {
+    "value": 443,
+    "espn_id": "356",
+    "name": "Gardner-Webb Runnin' Bulldogs"
+  },
+  {
+    "value": 444,
+    "espn_id": "2241",
+    "name": "Gardner-Webb Runnin' Bulldogs"
+  },
+  {
+    "value": 445,
+    "espn_id": "2242",
+    "name": "Geneva Golden Tornadoes"
+  },
+  {
+    "value": 446,
+    "espn_id": "415",
+    "name": "George Fox Bruins"
+  },
+  {
+    "value": 447,
+    "espn_id": "166",
+    "name": "George Mason Patriots"
+  },
+  {
+    "value": 448,
+    "espn_id": "2244",
+    "name": "George Mason Patriots"
+  },
+  {
+    "value": 449,
+    "espn_id": "2244",
+    "name": "George Mason University Patriots"
+  },
+  {
+    "value": 450,
+    "espn_id": "45",
+    "name": "George Washington Revolutionaries"
+  },
+  {
+    "value": 451,
+    "espn_id": "71",
+    "name": "George Washington Revolutionaries"
+  },
+  {
+    "value": 452,
+    "espn_id": "2245",
+    "name": "Georgetown (KY) Tigers"
+  },
+  {
+    "value": 453,
+    "espn_id": "46",
+    "name": "Georgetown Hoyas"
+  },
+  {
+    "value": 454,
+    "espn_id": "357",
+    "name": "Georgetown Hoyas"
+  },
+  {
+    "value": 455,
+    "espn_id": "61",
+    "name": "Georgia Bulldogs"
+  },
+  {
+    "value": 456,
+    "espn_id": "78",
+    "name": "Georgia Bulldogs"
+  },
+  {
+    "value": 457,
+    "espn_id": "61",
+    "name": "Georgia Lady Bulldogs"
+  },
+  {
+    "value": 458,
+    "espn_id": "138",
+    "name": "Georgia Southern Eagles"
+  },
+  {
+    "value": 459,
+    "espn_id": "290",
+    "name": "Georgia Southern Eagles"
+  },
+  {
+    "value": 460,
+    "espn_id": "358",
+    "name": "Georgia State Panthers"
+  },
+  {
+    "value": 461,
+    "espn_id": "2247",
+    "name": "Georgia State Panthers"
+  },
+  {
+    "value": 462,
+    "espn_id": "59",
+    "name": "Georgia Tech Yellow Jackets"
+  },
+  {
+    "value": 463,
+    "espn_id": "77",
+    "name": "Georgia Tech Yellow Jackets"
+  },
+  {
+    "value": 464,
+    "espn_id": "2248",
+    "name": "Gettysburg Bullets"
+  },
+  {
+    "value": 465,
+    "espn_id": "2249",
+    "name": "Glenville State Pioneers"
+  },
+  {
+    "value": 466,
+    "espn_id": "129689",
+    "name": "Golden State Valkyries"
+  },
+  {
+    "value": 467,
+    "espn_id": "9",
+    "name": "Golden State Warriors"
+  },
+  {
+    "value": 468,
+    "espn_id": "287",
+    "name": "Gonzaga Bulldogs"
+  },
+  {
+    "value": 469,
+    "espn_id": "2250",
+    "name": "Gonzaga Bulldogs"
+  },
+  {
+    "value": 470,
+    "espn_id": "530",
+    "name": "Graceland University Graceland"
+  },
+  {
+    "value": 471,
+    "espn_id": "2755",
+    "name": "Grambling Lady Tigers"
+  },
+  {
+    "value": 472,
+    "espn_id": "359",
+    "name": "Grambling Tigers"
+  },
+  {
+    "value": 473,
+    "espn_id": "2755",
+    "name": "Grambling Tigers"
+  },
+  {
+    "value": 474,
+    "espn_id": "360",
+    "name": "Grand Canyon Lopes"
+  },
+  {
+    "value": 475,
+    "espn_id": "2253",
+    "name": "Grand Canyon Lopes"
+  },
+  {
+    "value": 476,
+    "espn_id": "125",
+    "name": "Grand Valley State Lakers"
+  },
+  {
+    "value": 477,
+    "espn_id": "1190",
+    "name": "Grand View Vikings"
+  },
+  {
+    "value": 478,
+    "espn_id": "9",
+    "name": "Green Bay Packers"
+  },
+  {
+    "value": 479,
+    "espn_id": "361",
+    "name": "Green Bay Phoenix"
+  },
+  {
+    "value": 480,
+    "espn_id": "2739",
+    "name": "Green Bay Phoenix"
+  },
+  {
+    "value": 481,
+    "espn_id": "2256",
+    "name": "Greensboro Pride"
+  },
+  {
+    "value": 482,
+    "espn_id": "2257",
+    "name": "Greenville Panthers"
+  },
+  {
+    "value": 483,
+    "espn_id": "65",
+    "name": "Grinnell Pioneers"
+  },
+  {
+    "value": 484,
+    "espn_id": "146",
+    "name": "Grove City Wolverines"
+  },
+  {
+    "value": 485,
+    "espn_id": "2258",
+    "name": "Guilford Quakers"
+  },
+  {
+    "value": 486,
+    "espn_id": "2968",
+    "name": "Gustavus Adolphus Golden Gusties"
+  },
+  {
+    "value": 487,
+    "espn_id": "348",
+    "name": "Hamilton Continentals"
+  },
+  {
+    "value": 488,
+    "espn_id": "162",
+    "name": "Hamline Pipers"
+  },
+  {
+    "value": 489,
+    "espn_id": "297",
+    "name": "Hampden Sydney Tigers"
+  },
+  {
+    "value": 490,
+    "espn_id": "2261",
+    "name": "Hampton Lady Pirates"
+  },
+  {
+    "value": 491,
+    "espn_id": "362",
+    "name": "Hampton Pirates"
+  },
+  {
+    "value": 492,
+    "espn_id": "2261",
+    "name": "Hampton Pirates"
+  },
+  {
+    "value": 493,
+    "espn_id": "2262",
+    "name": "Hanover Panthers"
+  },
+  {
+    "value": 494,
+    "espn_id": "2810",
+    "name": "Hardin Simmons Cowboys"
+  },
+  {
+    "value": 495,
+    "espn_id": "2264",
+    "name": "Harding Bisons"
+  },
+  {
+    "value": 496,
+    "espn_id": "70",
+    "name": "Hartford Hawks"
+  },
+  {
+    "value": 497,
+    "espn_id": "173",
+    "name": "Hartwick Hawks"
+  },
+  {
+    "value": 498,
+    "espn_id": "108",
+    "name": "Harvard Crimson"
+  },
+  {
+    "value": 499,
+    "espn_id": "363",
+    "name": "Harvard Crimson"
+  },
+  {
+    "value": 500,
+    "espn_id": "535",
+    "name": "Haskell Indian Nations Univ Jayhawks"
+  },
+  {
+    "value": 501,
+    "espn_id": "62",
+    "name": "Hawai'i Rainbow Wahine"
+  },
+  {
+    "value": 502,
+    "espn_id": "62",
+    "name": "Hawai'i Rainbow Warriors"
+  },
+  {
+    "value": 503,
+    "espn_id": "79",
+    "name": "Hawai'i Rainbow Warriors"
+  },
+  {
+    "value": 504,
+    "espn_id": "847",
+    "name": "Hawaiʻi Hilo Vulcans"
+  },
+  {
+    "value": 505,
+    "espn_id": "832",
+    "name": "Hawaiʻi Pacific Sea Warriors"
+  },
+  {
+    "value": 506,
+    "espn_id": "191",
+    "name": "Heidelberg Student Princes"
+  },
+  {
+    "value": 507,
+    "espn_id": "2271",
+    "name": "Henderson State Reddies"
+  },
+  {
+    "value": 508,
+    "espn_id": "418",
+    "name": "Hendrix Warriors"
+  },
+  {
+    "value": 509,
+    "espn_id": "364",
+    "name": "High Point Panthers"
+  },
+  {
+    "value": 510,
+    "espn_id": "2272",
+    "name": "High Point Panthers"
+  },
+  {
+    "value": 511,
+    "espn_id": "125974",
+    "name": "Hilbert Hawks"
+  },
+  {
+    "value": 512,
+    "espn_id": "2273",
+    "name": "Hillsdale Chargers"
+  },
+  {
+    "value": 513,
+    "espn_id": "2274",
+    "name": "Hiram Terriers"
+  },
+  {
+    "value": 514,
+    "espn_id": "174",
+    "name": "Hobart Statesmen"
+  },
+  {
+    "value": 515,
+    "espn_id": "365",
+    "name": "Hofstra Pride"
+  },
+  {
+    "value": 516,
+    "espn_id": "2275",
+    "name": "Hofstra Pride"
+  },
+  {
+    "value": 517,
+    "espn_id": "108354",
+    "name": "Holland College Hurricanes"
+  },
+  {
+    "value": 518,
+    "espn_id": "107",
+    "name": "Holy Cross Crusaders"
+  },
+  {
+    "value": 519,
+    "espn_id": "366",
+    "name": "Holy Cross Crusaders"
+  },
+  {
+    "value": 520,
+    "espn_id": "2812",
+    "name": "Hope Flying Dutchmen"
+  },
+  {
+    "value": 521,
+    "espn_id": "18",
+    "name": "Houston Astros"
+  },
+  {
+    "value": 522,
+    "espn_id": "367",
+    "name": "Houston Christian Huskies"
+  },
+  {
+    "value": 523,
+    "espn_id": "2277",
+    "name": "Houston Christian Huskies"
+  },
+  {
+    "value": 524,
+    "espn_id": "124",
+    "name": "Houston Cougars"
+  },
+  {
+    "value": 525,
+    "espn_id": "248",
+    "name": "Houston Cougars"
+  },
+  {
+    "value": 526,
+    "espn_id": "6077",
+    "name": "Houston Dynamo FC"
+  },
+  {
+    "value": 527,
+    "espn_id": "10",
+    "name": "Houston Rockets"
+  },
+  {
+    "value": 528,
+    "espn_id": "34",
+    "name": "Houston Texans"
+  },
+  {
+    "value": 529,
+    "espn_id": "47",
+    "name": "Howard Bison"
+  },
+  {
+    "value": 530,
+    "espn_id": "368",
+    "name": "Howard Bison"
+  },
+  {
+    "value": 531,
+    "espn_id": "2758",
+    "name": "Howard Payne Yellow Jackets"
+  },
+  {
+    "value": 532,
+    "espn_id": "306",
+    "name": "Hull City"
+  },
+  {
+    "value": 533,
+    "espn_id": "2938",
+    "name": "Huntingdon Hawks"
+  },
+  {
+    "value": 534,
+    "espn_id": "2280",
+    "name": "Husson Eagles"
+  },
+  {
+    "value": 535,
+    "espn_id": "304",
+    "name": "Idaho State Bengals"
+  },
+  {
+    "value": 536,
+    "espn_id": "370",
+    "name": "Idaho State Bengals"
+  },
+  {
+    "value": 537,
+    "espn_id": "70",
+    "name": "Idaho Vandals"
+  },
+  {
+    "value": 538,
+    "espn_id": "369",
+    "name": "Idaho Vandals"
+  },
+  {
+    "value": 539,
+    "espn_id": "2286",
+    "name": "Illinois College Blueboys"
+  },
+  {
+    "value": 540,
+    "espn_id": "153",
+    "name": "Illinois Fighting Illini"
+  },
+  {
+    "value": 541,
+    "espn_id": "356",
+    "name": "Illinois Fighting Illini"
+  },
+  {
+    "value": 542,
+    "espn_id": "288",
+    "name": "Illinois State Redbirds"
+  },
+  {
+    "value": 543,
+    "espn_id": "2287",
+    "name": "Illinois State Redbirds"
+  },
+  {
+    "value": 544,
+    "espn_id": "306",
+    "name": "Illinois Wesleyan Titans"
+  },
+  {
+    "value": 545,
+    "espn_id": "371",
+    "name": "Incarnate Word Cardinals"
+  },
+  {
+    "value": 546,
+    "espn_id": "2916",
+    "name": "Incarnate Word Cardinals"
+  },
+  {
+    "value": 547,
+    "espn_id": "5",
+    "name": "Indiana Fever"
+  },
+  {
+    "value": 548,
+    "espn_id": "84",
+    "name": "Indiana Hoosiers"
+  },
+  {
+    "value": 549,
+    "espn_id": "294",
+    "name": "Indiana Hoosiers"
+  },
+  {
+    "value": 550,
+    "espn_id": "11",
+    "name": "Indiana Pacers"
+  },
+  {
+    "value": 551,
+    "espn_id": "282",
+    "name": "Indiana State Sycamores"
+  },
+  {
+    "value": 552,
+    "espn_id": "308",
+    "name": "Indiana State Sycamores"
+  },
+  {
+    "value": 553,
+    "espn_id": "111756",
+    "name": "Indiana Wesleyan Wildcats"
+  },
+  {
+    "value": 554,
+    "espn_id": "11",
+    "name": "Indianapolis Colts"
+  },
+  {
+    "value": 555,
+    "espn_id": "2292",
+    "name": "Indianapolis Greyhounds"
+  },
+  {
+    "value": 556,
+    "espn_id": "20232",
+    "name": "Inter Miami CF"
+  },
+  {
+    "value": 557,
+    "espn_id": "314",
+    "name": "Iona Gaels"
+  },
+  {
+    "value": 558,
+    "espn_id": "372",
+    "name": "Iona Gaels"
+  },
+  {
+    "value": 559,
+    "espn_id": "167",
+    "name": "Iowa Hawkeyes"
+  },
+  {
+    "value": 560,
+    "espn_id": "2294",
+    "name": "Iowa Hawkeyes"
+  },
+  {
+    "value": 561,
+    "espn_id": "66",
+    "name": "Iowa State Cyclones"
+  },
+  {
+    "value": 562,
+    "espn_id": "373",
+    "name": "Iowa State Cyclones"
+  },
+  {
+    "value": 563,
+    "espn_id": "373",
+    "name": "Ipswich Town"
+  },
+  {
+    "value": 564,
+    "espn_id": "175",
+    "name": "Ithaca Bombers"
+  },
+  {
+    "value": 565,
+    "espn_id": "85",
+    "name": "IU Indianapolis Jaguars"
+  },
+  {
+    "value": 566,
+    "espn_id": "375",
+    "name": "IU Indianapolis Jaguars"
+  },
+  {
+    "value": 567,
+    "espn_id": "2291",
+    "name": "IU Pennsylvania Crimson Hawks"
+  },
+  {
+    "value": 568,
+    "espn_id": "2296",
+    "name": "Jackson State Lady Tigers"
+  },
+  {
+    "value": 569,
+    "espn_id": "285",
+    "name": "Jackson State Tigers"
+  },
+  {
+    "value": 570,
+    "espn_id": "2296",
+    "name": "Jackson State Tigers"
+  },
+  {
+    "value": 571,
+    "espn_id": "139",
+    "name": "Jacksonville Dolphins"
+  },
+  {
+    "value": 572,
+    "espn_id": "294",
+    "name": "Jacksonville Dolphins"
+  },
+  {
+    "value": 573,
+    "espn_id": "30",
+    "name": "Jacksonville Jaguars"
+  },
+  {
+    "value": 574,
+    "espn_id": "55",
+    "name": "Jacksonville State Gamecocks"
+  },
+  {
+    "value": 575,
+    "espn_id": "73",
+    "name": "Jacksonville State Gamecocks"
+  },
+  {
+    "value": 576,
+    "espn_id": "129",
+    "name": "James Madison Dukes"
+  },
+  {
+    "value": 577,
+    "espn_id": "256",
+    "name": "James Madison Dukes"
+  },
+  {
+    "value": 578,
+    "espn_id": "2939",
+    "name": "Jamestown Jimmies"
+  },
+  {
+    "value": 579,
+    "espn_id": "1276",
+    "name": "John A. Logan JALC"
+  },
+  {
+    "value": 580,
+    "espn_id": "2302",
+    "name": "John Carroll Blue Streaks"
+  },
+  {
+    "value": 581,
+    "espn_id": "118",
+    "name": "Johns Hopkins Blue Jays"
+  },
+  {
+    "value": 582,
+    "espn_id": "2304",
+    "name": "Johnson C. Smith Golden Bulls"
+  },
+  {
+    "value": 583,
+    "espn_id": "246",
+    "name": "Juniata Eagles"
+  },
+  {
+    "value": 584,
+    "espn_id": "126",
+    "name": "Kalamazoo Hornets"
+  },
+  {
+    "value": 585,
+    "espn_id": "12",
+    "name": "Kansas City Chiefs"
+  },
+  {
+    "value": 586,
+    "espn_id": "140",
+    "name": "Kansas City Roos"
+  },
+  {
+    "value": 587,
+    "espn_id": "451",
+    "name": "Kansas City Roos"
+  },
+  {
+    "value": 588,
+    "espn_id": "7",
+    "name": "Kansas City Royals"
+  },
+  {
+    "value": 589,
+    "espn_id": "168",
+    "name": "Kansas Jayhawks"
+  },
+  {
+    "value": 590,
+    "espn_id": "2305",
+    "name": "Kansas Jayhawks"
+  },
+  {
+    "value": 591,
+    "espn_id": "264",
+    "name": "Kansas State Wildcats"
+  },
+  {
+    "value": 592,
+    "espn_id": "2306",
+    "name": "Kansas State Wildcats"
+  },
+  {
+    "value": 593,
+    "espn_id": "547",
+    "name": "Kansas Wesleyan Ks Wesleyan"
+  },
+  {
+    "value": 594,
+    "espn_id": "2871",
+    "name": "Kean Cougars"
+  },
+  {
+    "value": 595,
+    "espn_id": "126110",
+    "name": "Keiser University Keiser"
+  },
+  {
+    "value": 596,
+    "espn_id": "307",
+    "name": "Kennesaw State Owls"
+  },
+  {
+    "value": 597,
+    "espn_id": "338",
+    "name": "Kennesaw State Owls"
+  },
+  {
+    "value": 598,
+    "espn_id": "169",
+    "name": "Kent State Golden Flashes"
+  },
+  {
+    "value": 599,
+    "espn_id": "2309",
+    "name": "Kent State Golden Flashes"
+  },
+  {
+    "value": 600,
+    "espn_id": "3077",
+    "name": "Kentucky Christian Knights"
+  },
+  {
+    "value": 601,
+    "espn_id": "2310",
+    "name": "Kentucky State Thorobreds"
+  },
+  {
+    "value": 602,
+    "espn_id": "2316",
+    "name": "Kentucky Wesleyan Panthers"
+  },
+  {
+    "value": 603,
+    "espn_id": "82",
+    "name": "Kentucky Wildcats"
+  },
+  {
+    "value": 604,
+    "espn_id": "96",
+    "name": "Kentucky Wildcats"
+  },
+  {
+    "value": 605,
+    "espn_id": "352",
+    "name": "Kenyon Owls"
+  },
+  {
+    "value": 606,
+    "espn_id": "122774",
+    "name": "Keystone Giants"
+  },
+  {
+    "value": 607,
+    "espn_id": "247",
+    "name": "King's Monarchs"
+  },
+  {
+    "value": 608,
+    "espn_id": "255",
+    "name": "Knox Prairie Fire"
+  },
+  {
+    "value": 609,
+    "espn_id": "2315",
+    "name": "Kutztown Golden Bears"
+  },
+  {
+    "value": 610,
+    "espn_id": "12",
+    "name": "LA Clippers"
+  },
+  {
+    "value": 611,
+    "espn_id": "187",
+    "name": "LA Galaxy"
+  },
+  {
+    "value": 612,
+    "espn_id": "376",
+    "name": "La Salle Explorers"
+  },
+  {
+    "value": 613,
+    "espn_id": "2325",
+    "name": "La Salle Explorers"
+  },
+  {
+    "value": 614,
+    "espn_id": "2318",
+    "name": "La Verne Leopards"
+  },
+  {
+    "value": 615,
+    "espn_id": "145",
+    "name": "Lafayette Leopards"
+  },
+  {
+    "value": 616,
+    "espn_id": "322",
+    "name": "Lafayette Leopards"
+  },
+  {
+    "value": 617,
+    "espn_id": "18966",
+    "name": "LAFC"
+  },
+  {
+    "value": 618,
+    "espn_id": "548",
+    "name": "LaGrange Panthers"
+  },
+  {
+    "value": 619,
+    "espn_id": "437",
+    "name": "Lake Erie Storm"
+  },
+  {
+    "value": 620,
+    "espn_id": "262",
+    "name": "Lake Forest Foresters"
+  },
+  {
+    "value": 621,
+    "espn_id": "6353",
+    "name": "Lakeland Muskies"
+  },
+  {
+    "value": 622,
+    "espn_id": "170",
+    "name": "Lamar Cardinals"
+  },
+  {
+    "value": 623,
+    "espn_id": "2320",
+    "name": "Lamar Cardinals"
+  },
+  {
+    "value": 624,
+    "espn_id": "2323",
+    "name": "Lane College Dragons"
+  },
+  {
+    "value": 625,
+    "espn_id": "2324",
+    "name": "Langston Lions"
+  },
+  {
+    "value": 626,
+    "espn_id": "17",
+    "name": "Las Vegas Aces"
+  },
+  {
+    "value": 627,
+    "espn_id": "13",
+    "name": "Las Vegas Raiders"
+  },
+  {
+    "value": 628,
+    "espn_id": "268",
+    "name": "Lawrence Vikings"
+  },
+  {
+    "value": 629,
+    "espn_id": "171",
+    "name": "Le Moyne Dolphins"
+  },
+  {
+    "value": 630,
+    "espn_id": "2330",
+    "name": "Le Moyne Dolphins"
+  },
+  {
+    "value": 631,
+    "espn_id": "388",
+    "name": "Lebanon Valley Flying Dutchmen"
+  },
+  {
+    "value": 632,
+    "espn_id": "357",
+    "name": "Leeds United"
+  },
+  {
+    "value": 633,
+    "espn_id": "377",
+    "name": "Lehigh Mountain Hawks"
+  },
+  {
+    "value": 634,
+    "espn_id": "2329",
+    "name": "Lehigh Mountain Hawks"
+  },
+  {
+    "value": 635,
+    "espn_id": "833",
+    "name": "Lenoir Rhyne Bears"
+  },
+  {
+    "value": 636,
+    "espn_id": "2331",
+    "name": "Lenoir Rhyne Bears"
+  },
+  {
+    "value": 637,
+    "espn_id": "2333",
+    "name": "Lewis & Clark River Otters"
+  },
+  {
+    "value": 638,
+    "espn_id": "172",
+    "name": "Liberty Flames"
+  },
+  {
+    "value": 639,
+    "espn_id": "2335",
+    "name": "Liberty Flames"
+  },
+  {
+    "value": 640,
+    "espn_id": "124179",
+    "name": "Lincoln (CA) Oaklanders"
+  },
+  {
+    "value": 641,
+    "espn_id": "2876",
+    "name": "Lincoln (MO) Blue Tigers"
+  },
+  {
+    "value": 642,
+    "espn_id": "2339",
+    "name": "Lincoln (PA) Lions"
+  },
+  {
+    "value": 643,
+    "espn_id": "834",
+    "name": "Lincoln Lions"
+  },
+  {
+    "value": 644,
+    "espn_id": "3209",
+    "name": "Lindenwood Belleville Lynx"
+  },
+  {
+    "value": 645,
+    "espn_id": "926",
+    "name": "Lindenwood Lions"
+  },
+  {
+    "value": 646,
+    "espn_id": "2815",
+    "name": "Lindenwood Lions"
+  },
+  {
+    "value": 647,
+    "espn_id": "2877",
+    "name": "Lindsey Wilson LINDSEY"
+  },
+  {
+    "value": 648,
+    "espn_id": "203",
+    "name": "Linfield Wildcats"
+  },
+  {
+    "value": 649,
+    "espn_id": "1247",
+    "name": "Linfield Wildcats"
+  },
+  {
+    "value": 650,
+    "espn_id": "288",
+    "name": "Lipscomb Bisons"
+  },
+  {
+    "value": 651,
+    "espn_id": "378",
+    "name": "Lipscomb Bisons"
+  },
+  {
+    "value": 652,
+    "espn_id": "261",
+    "name": "Little Rock Trojans"
+  },
+  {
+    "value": 653,
+    "espn_id": "2031",
+    "name": "Little Rock Trojans"
+  },
+  {
+    "value": 654,
+    "espn_id": "364",
+    "name": "Liverpool"
+  },
+  {
+    "value": 655,
+    "espn_id": "2940",
+    "name": "Livingstone Blue Bears"
+  },
+  {
+    "value": 656,
+    "espn_id": "209",
+    "name": "Lock Haven Bald Eagles"
+  },
+  {
+    "value": 657,
+    "espn_id": "141",
+    "name": "Long Beach State Beach"
+  },
+  {
+    "value": 658,
+    "espn_id": "299",
+    "name": "Long Beach State Beach"
+  },
+  {
+    "value": 659,
+    "espn_id": "379",
+    "name": "Long Island University Sharks"
+  },
+  {
+    "value": 660,
+    "espn_id": "2341",
+    "name": "Long Island University Sharks"
+  },
+  {
+    "value": 661,
+    "espn_id": "112358",
+    "name": "Long Island University Sharks"
+  },
+  {
+    "value": 662,
+    "espn_id": "380",
+    "name": "Longwood Lancers"
+  },
+  {
+    "value": 663,
+    "espn_id": "2344",
+    "name": "Longwood Lancers"
+  },
+  {
+    "value": 664,
+    "espn_id": "263",
+    "name": "Loras Duhawks"
+  },
+  {
+    "value": 665,
+    "espn_id": "1189",
+    "name": "Loras Duhawks"
+  },
+  {
+    "value": 666,
+    "espn_id": "3",
+    "name": "Los Angeles Angels"
+  },
+  {
+    "value": 667,
+    "espn_id": "24",
+    "name": "Los Angeles Chargers"
+  },
+  {
+    "value": 668,
+    "espn_id": "19",
+    "name": "Los Angeles Dodgers"
+  },
+  {
+    "value": 669,
+    "espn_id": "8",
+    "name": "Los Angeles Kings"
+  },
+  {
+    "value": 670,
+    "espn_id": "13",
+    "name": "Los Angeles Lakers"
+  },
+  {
+    "value": 671,
+    "espn_id": "14",
+    "name": "Los Angeles Rams"
+  },
+  {
+    "value": 672,
+    "espn_id": "6",
+    "name": "Los Angeles Sparks"
+  },
+  {
+    "value": 673,
+    "espn_id": "835",
+    "name": "Louisiana Christian Wildcats"
+  },
+  {
+    "value": 674,
+    "espn_id": "2347",
+    "name": "Louisiana Christian Wildcats"
+  },
+  {
+    "value": 675,
+    "espn_id": "144",
+    "name": "Louisiana Ragin' Cajuns"
+  },
+  {
+    "value": 676,
+    "espn_id": "309",
+    "name": "Louisiana Ragin' Cajuns"
+  },
+  {
+    "value": 677,
+    "espn_id": "173",
+    "name": "Louisiana Tech Bulldogs"
+  },
+  {
+    "value": 678,
+    "espn_id": "2348",
+    "name": "Louisiana Tech Bulldogs"
+  },
+  {
+    "value": 679,
+    "espn_id": "2348",
+    "name": "Louisiana Tech Lady Techsters"
+  },
+  {
+    "value": 680,
+    "espn_id": "83",
+    "name": "Louisville Cardinals"
+  },
+  {
+    "value": 681,
+    "espn_id": "97",
+    "name": "Louisville Cardinals"
+  },
+  {
+    "value": 682,
+    "espn_id": "381",
+    "name": "Loyola Chicago Ramblers"
+  },
+  {
+    "value": 683,
+    "espn_id": "2350",
+    "name": "Loyola Chicago Ramblers"
+  },
+  {
+    "value": 684,
+    "espn_id": "382",
+    "name": "Loyola Maryland Greyhounds"
+  },
+  {
+    "value": 685,
+    "espn_id": "2352",
+    "name": "Loyola Maryland Greyhounds"
+  },
+  {
+    "value": 686,
+    "espn_id": "174",
+    "name": "Loyola Marymount Lions"
+  },
+  {
+    "value": 687,
+    "espn_id": "2351",
+    "name": "Loyola Marymount Lions"
+  },
+  {
+    "value": 688,
+    "espn_id": "184",
+    "name": "LSU New Orleans Privateers"
+  },
+  {
+    "value": 689,
+    "espn_id": "2443",
+    "name": "LSU New Orleans Privateers"
+  },
+  {
+    "value": 690,
+    "espn_id": "85",
+    "name": "LSU Tigers"
+  },
+  {
+    "value": 691,
+    "espn_id": "99",
+    "name": "LSU Tigers"
+  },
+  {
+    "value": 692,
+    "espn_id": "836",
+    "name": "Lubbock Christian Chaparrals"
+  },
+  {
+    "value": 693,
+    "espn_id": "67",
+    "name": "Luther Norse"
+  },
+  {
+    "value": 694,
+    "espn_id": "2354",
+    "name": "Lycoming Warriors"
+  },
+  {
+    "value": 695,
+    "espn_id": "101161",
+    "name": "Lyon Scots"
+  },
+  {
+    "value": 696,
+    "espn_id": "2359",
+    "name": "Macalester Scots"
+  },
+  {
+    "value": 697,
+    "espn_id": "126146",
+    "name": "Madonna Crusaders"
+  },
+  {
+    "value": 698,
+    "espn_id": "259",
+    "name": "Maine Black Bears"
+  },
+  {
+    "value": 699,
+    "espn_id": "311",
+    "name": "Maine Black Bears"
+  },
+  {
+    "value": 700,
+    "espn_id": "274",
+    "name": "Maine Maritime Mariners"
+  },
+  {
+    "value": 701,
+    "espn_id": "382",
+    "name": "Manchester City"
+  },
+  {
+    "value": 702,
+    "espn_id": "2362",
+    "name": "Manchester Spartans"
+  },
+  {
+    "value": 703,
+    "espn_id": "360",
+    "name": "Manchester United"
+  },
+  {
+    "value": 704,
+    "espn_id": "265",
+    "name": "Manhattan Jaspers"
+  },
+  {
+    "value": 705,
+    "espn_id": "2363",
+    "name": "Manhattan Jaspers"
+  },
+  {
+    "value": 706,
+    "espn_id": "2770",
+    "name": "MANITOBA"
+  },
+  {
+    "value": 707,
+    "espn_id": "2365",
+    "name": "Mansfield Mountaineers"
+  },
+  {
+    "value": 708,
+    "espn_id": "2366",
+    "name": "Marian (IN) Knights"
+  },
+  {
+    "value": 709,
+    "espn_id": "317",
+    "name": "Marietta Pioneers"
+  },
+  {
+    "value": 710,
+    "espn_id": "175",
+    "name": "Marist Red Foxes"
+  },
+  {
+    "value": 711,
+    "espn_id": "2368",
+    "name": "Marist Red Foxes"
+  },
+  {
+    "value": 712,
+    "espn_id": "269",
+    "name": "Marquette Golden Eagles"
+  },
+  {
+    "value": 713,
+    "espn_id": "383",
+    "name": "Marquette Golden Eagles"
+  },
+  {
+    "value": 714,
+    "espn_id": "2369",
+    "name": "Mars Hill Lions"
+  },
+  {
+    "value": 715,
+    "espn_id": "276",
+    "name": "Marshall Thundering Herd"
+  },
+  {
+    "value": 716,
+    "espn_id": "384",
+    "name": "Marshall Thundering Herd"
+  },
+  {
+    "value": 717,
+    "espn_id": "446",
+    "name": "Martin Luther Knights"
+  },
+  {
+    "value": 718,
+    "espn_id": "2371",
+    "name": "Mary Hardin Baylor Crusaders"
+  },
+  {
+    "value": 719,
+    "espn_id": "385",
+    "name": "Maryland Eastern Shore Hawks"
+  },
+  {
+    "value": 720,
+    "espn_id": "2379",
+    "name": "Maryland Eastern Shore Hawks"
+  },
+  {
+    "value": 721,
+    "espn_id": "87",
+    "name": "Maryland Terrapins"
+  },
+  {
+    "value": 722,
+    "espn_id": "120",
+    "name": "Maryland Terrapins"
+  },
+  {
+    "value": 723,
+    "espn_id": "2373",
+    "name": "Maryville (TN) Scots"
+  },
+  {
+    "value": 724,
+    "espn_id": "110",
+    "name": "Mass Maritime Buccaneers"
+  },
+  {
+    "value": 725,
+    "espn_id": "113",
+    "name": "Massachusetts Minutemen"
+  },
+  {
+    "value": 726,
+    "espn_id": "386",
+    "name": "Massachusetts Minutemen"
+  },
+  {
+    "value": 727,
+    "espn_id": "113",
+    "name": "Massachusetts Minutewomen"
+  },
+  {
+    "value": 728,
+    "espn_id": "561",
+    "name": "Mayville State Comets"
+  },
+  {
+    "value": 729,
+    "espn_id": "2700",
+    "name": "McDaniel Green Terror"
+  },
+  {
+    "value": 730,
+    "espn_id": "2816",
+    "name": "McKendree Bearcats"
+  },
+  {
+    "value": 731,
+    "espn_id": "241",
+    "name": "McMurry War Hawks"
+  },
+  {
+    "value": 732,
+    "espn_id": "387",
+    "name": "McNeese Cowboys"
+  },
+  {
+    "value": 733,
+    "espn_id": "2377",
+    "name": "McNeese Cowboys"
+  },
+  {
+    "value": 734,
+    "espn_id": "2377",
+    "name": "McNeese Cowgirls"
+  },
+  {
+    "value": 735,
+    "espn_id": "29",
+    "name": "Memphis Grizzlies"
+  },
+  {
+    "value": 736,
+    "espn_id": "119",
+    "name": "Memphis Tigers"
+  },
+  {
+    "value": 737,
+    "espn_id": "235",
+    "name": "Memphis Tigers"
+  },
+  {
+    "value": 738,
+    "espn_id": "295",
+    "name": "Mercer Bears"
+  },
+  {
+    "value": 739,
+    "espn_id": "2382",
+    "name": "Mercer Bears"
+  },
+  {
+    "value": 740,
+    "espn_id": "2383",
+    "name": "Merchant Marine Mariners"
+  },
+  {
+    "value": 741,
+    "espn_id": "2385",
+    "name": "Mercyhurst Lakers"
+  },
+  {
+    "value": 742,
+    "espn_id": "129698",
+    "name": "Mercyhurst Lakers"
+  },
+  {
+    "value": 743,
+    "espn_id": "1148",
+    "name": "Merrimack Warriors"
+  },
+  {
+    "value": 744,
+    "espn_id": "2771",
+    "name": "Merrimack Warriors"
+  },
+  {
+    "value": 745,
+    "espn_id": "291",
+    "name": "Methodist Monarchs"
+  },
+  {
+    "value": 746,
+    "espn_id": "107",
+    "name": "Miami (OH) RedHawks"
+  },
+  {
+    "value": 747,
+    "espn_id": "193",
+    "name": "Miami (OH) RedHawks"
+  },
+  {
+    "value": 748,
+    "espn_id": "15",
+    "name": "Miami Dolphins"
+  },
+  {
+    "value": 749,
+    "espn_id": "14",
+    "name": "Miami Heat"
+  },
+  {
+    "value": 750,
+    "espn_id": "176",
+    "name": "Miami Hurricanes"
+  },
+  {
+    "value": 751,
+    "espn_id": "2390",
+    "name": "Miami Hurricanes"
+  },
+  {
+    "value": 752,
+    "espn_id": "28",
+    "name": "Miami Marlins"
+  },
+  {
+    "value": 753,
+    "espn_id": "88",
+    "name": "Michigan State Spartans"
+  },
+  {
+    "value": 754,
+    "espn_id": "127",
+    "name": "Michigan State Spartans"
+  },
+  {
+    "value": 755,
+    "espn_id": "2392",
+    "name": "Michigan Tech Huskies"
+  },
+  {
+    "value": 756,
+    "espn_id": "89",
+    "name": "Michigan Wolverines"
+  },
+  {
+    "value": 757,
+    "espn_id": "130",
+    "name": "Michigan Wolverines"
+  },
+  {
+    "value": 758,
+    "espn_id": "837",
+    "name": "Mid America Christian Evangels"
+  },
+  {
+    "value": 759,
+    "espn_id": "177",
+    "name": "Middle Tennessee Blue Raiders"
+  },
+  {
+    "value": 760,
+    "espn_id": "2393",
+    "name": "Middle Tennessee Blue Raiders"
+  },
+  {
+    "value": 761,
+    "espn_id": "2394",
+    "name": "Middlebury Panthers"
+  },
+  {
+    "value": 762,
+    "espn_id": "565",
+    "name": "Midland MIDLAND LUTHERAN"
+  },
+  {
+    "value": 763,
+    "espn_id": "2395",
+    "name": "Midwestern State Mustangs"
+  },
+  {
+    "value": 764,
+    "espn_id": "2396",
+    "name": "Miles Golden Bears"
+  },
+  {
+    "value": 765,
+    "espn_id": "210",
+    "name": "Millersville Marauders"
+  },
+  {
+    "value": 766,
+    "espn_id": "74",
+    "name": "Millikin Big Blue"
+  },
+  {
+    "value": 767,
+    "espn_id": "2398",
+    "name": "Millsaps Majors"
+  },
+  {
+    "value": 768,
+    "espn_id": "8",
+    "name": "Milwaukee Brewers"
+  },
+  {
+    "value": 769,
+    "espn_id": "15",
+    "name": "Milwaukee Bucks"
+  },
+  {
+    "value": 770,
+    "espn_id": "135",
+    "name": "Milwaukee Panthers"
+  },
+  {
+    "value": 771,
+    "espn_id": "270",
+    "name": "Milwaukee Panthers"
+  },
+  {
+    "value": 772,
+    "espn_id": "134",
+    "name": "Minnesota Duluth Bulldogs"
+  },
+  {
+    "value": 773,
+    "espn_id": "90",
+    "name": "Minnesota Golden Gophers"
+  },
+  {
+    "value": 774,
+    "espn_id": "135",
+    "name": "Minnesota Golden Gophers"
+  },
+  {
+    "value": 775,
+    "espn_id": "8",
+    "name": "Minnesota Lynx"
+  },
+  {
+    "value": 776,
+    "espn_id": "2399",
+    "name": "Minnesota Morris Cougars"
+  },
+  {
+    "value": 777,
+    "espn_id": "2817",
+    "name": "Minnesota St Moorhead Dragons"
+  },
+  {
+    "value": 778,
+    "espn_id": "2364",
+    "name": "Minnesota State Mavericks"
+  },
+  {
+    "value": 779,
+    "espn_id": "16",
+    "name": "Minnesota Timberwolves"
+  },
+  {
+    "value": 780,
+    "espn_id": "9",
+    "name": "Minnesota Twins"
+  },
+  {
+    "value": 781,
+    "espn_id": "17362",
+    "name": "Minnesota United FC"
+  },
+  {
+    "value": 782,
+    "espn_id": "16",
+    "name": "Minnesota Vikings"
+  },
+  {
+    "value": 783,
+    "espn_id": "30",
+    "name": "Minnesota Wild"
+  },
+  {
+    "value": 784,
+    "espn_id": "568",
+    "name": "Minot State Beavers"
+  },
+  {
+    "value": 785,
+    "espn_id": "2969",
+    "name": "Misericordia Cougars"
+  },
+  {
+    "value": 786,
+    "espn_id": "150",
+    "name": "Mississippi State Bulldogs"
+  },
+  {
+    "value": 787,
+    "espn_id": "344",
+    "name": "Mississippi State Bulldogs"
+  },
+  {
+    "value": 788,
+    "espn_id": "388",
+    "name": "Mississippi Valley State Delta Devils"
+  },
+  {
+    "value": 789,
+    "espn_id": "2400",
+    "name": "Mississippi Valley State Delta Devils"
+  },
+  {
+    "value": 790,
+    "espn_id": "2400",
+    "name": "Mississippi Valley State Devilettes"
+  },
+  {
+    "value": 791,
+    "espn_id": "2880",
+    "name": "Missouri Baptist Spartans"
+  },
+  {
+    "value": 792,
+    "espn_id": "2402",
+    "name": "Missouri S&T Miners"
+  },
+  {
+    "value": 793,
+    "espn_id": "2403",
+    "name": "Missouri Southern State Lions"
+  },
+  {
+    "value": 794,
+    "espn_id": "197",
+    "name": "Missouri State Bears"
+  },
+  {
+    "value": 795,
+    "espn_id": "2623",
+    "name": "Missouri State Bears"
+  },
+  {
+    "value": 796,
+    "espn_id": "2623",
+    "name": "Missouri State Lady Bears"
+  },
+  {
+    "value": 797,
+    "espn_id": "91",
+    "name": "Missouri Tigers"
+  },
+  {
+    "value": 798,
+    "espn_id": "142",
+    "name": "Missouri Tigers"
+  },
+  {
+    "value": 799,
+    "espn_id": "137",
+    "name": "Missouri Western Griffons"
+  },
+  {
+    "value": 800,
+    "espn_id": "109",
+    "name": "MIT Engineers"
+  },
+  {
+    "value": 801,
+    "espn_id": "2919",
+    "name": "Monmouth (IL) Fighting Scots"
+  },
+  {
+    "value": 802,
+    "espn_id": "178",
+    "name": "Monmouth Hawks"
+  },
+  {
+    "value": 803,
+    "espn_id": "2405",
+    "name": "Monmouth Hawks"
+  },
+  {
+    "value": 804,
+    "espn_id": "134001",
+    "name": "Monroe (NY) Mustangs"
+  },
+  {
+    "value": 805,
+    "espn_id": "149",
+    "name": "Montana Grizzlies"
+  },
+  {
+    "value": 806,
+    "espn_id": "389",
+    "name": "Montana Grizzlies"
+  },
+  {
+    "value": 807,
+    "espn_id": "149",
+    "name": "Montana Lady Griz"
+  },
+  {
+    "value": 808,
+    "espn_id": "147",
+    "name": "Montana State Bobcats"
+  },
+  {
+    "value": 809,
+    "espn_id": "390",
+    "name": "Montana State Bobcats"
+  },
+  {
+    "value": 810,
+    "espn_id": "2701",
+    "name": "Montana Western Bulldogs"
+  },
+  {
+    "value": 811,
+    "espn_id": "2818",
+    "name": "Montclair State Red Hawks"
+  },
+  {
+    "value": 812,
+    "espn_id": "3100",
+    "name": "Monterrey Tech Borregos"
+  },
+  {
+    "value": 813,
+    "espn_id": "10",
+    "name": "Montreal Canadiens"
+  },
+  {
+    "value": 814,
+    "espn_id": "323",
+    "name": "Moravian Greyhounds"
+  },
+  {
+    "value": 815,
+    "espn_id": "391",
+    "name": "Morehead State Eagles"
+  },
+  {
+    "value": 816,
+    "espn_id": "2413",
+    "name": "Morehead State Eagles"
+  },
+  {
+    "value": 817,
+    "espn_id": "60",
+    "name": "Morehouse Maroon Tigers"
+  },
+  {
+    "value": 818,
+    "espn_id": "392",
+    "name": "Morgan State Bears"
+  },
+  {
+    "value": 819,
+    "espn_id": "2415",
+    "name": "Morgan State Bears"
+  },
+  {
+    "value": 820,
+    "espn_id": "2415",
+    "name": "Morgan State Lady Bears"
+  },
+  {
+    "value": 821,
+    "espn_id": "2416",
+    "name": "Morningside Chiefs"
+  },
+  {
+    "value": 822,
+    "espn_id": "2419",
+    "name": "Mount St Joseph Lions"
+  },
+  {
+    "value": 823,
+    "espn_id": "116",
+    "name": "Mount St. Mary's Mountaineers"
+  },
+  {
+    "value": 824,
+    "espn_id": "393",
+    "name": "Mount St. Mary's Mountaineers"
+  },
+  {
+    "value": 825,
+    "espn_id": "426",
+    "name": "Mount Union Purple Raiders"
+  },
+  {
+    "value": 826,
+    "espn_id": "2422",
+    "name": "Muhlenberg Mules"
+  },
+  {
+    "value": 827,
+    "espn_id": "93",
+    "name": "Murray State Racers"
+  },
+  {
+    "value": 828,
+    "espn_id": "394",
+    "name": "Murray State Racers"
+  },
+  {
+    "value": 829,
+    "espn_id": "332",
+    "name": "Muskingum Fighting Muskies"
+  },
+  {
+    "value": 830,
+    "espn_id": "823",
+    "name": "MUSKOGEE Bacone"
+  },
+  {
+    "value": 831,
+    "espn_id": "27",
+    "name": "Nashville Predators"
+  },
+  {
+    "value": 832,
+    "espn_id": "18986",
+    "name": "Nashville SC"
+  },
+  {
+    "value": 833,
+    "espn_id": "179",
+    "name": "Navy Midshipmen"
+  },
+  {
+    "value": 834,
+    "espn_id": "2426",
+    "name": "Navy Midshipmen"
+  },
+  {
+    "value": 835,
+    "espn_id": "95",
+    "name": "NC State Wolfpack"
+  },
+  {
+    "value": 836,
+    "espn_id": "152",
+    "name": "NC State Wolfpack"
+  },
+  {
+    "value": 837,
+    "espn_id": "99",
+    "name": "Nebraska Cornhuskers"
+  },
+  {
+    "value": 838,
+    "espn_id": "158",
+    "name": "Nebraska Cornhuskers"
+  },
+  {
+    "value": 839,
+    "espn_id": "849",
+    "name": "Nebraska Kearney Lopers"
+  },
+  {
+    "value": 840,
+    "espn_id": "2438",
+    "name": "Nebraska Kearney Lopers"
+  },
+  {
+    "value": 841,
+    "espn_id": "6845",
+    "name": "Nebraska Wesleyan Prairie Wolves"
+  },
+  {
+    "value": 842,
+    "espn_id": "2904",
+    "name": "Nelson (TX) Lions"
+  },
+  {
+    "value": 843,
+    "espn_id": "183",
+    "name": "Nevada Wolf Pack"
+  },
+  {
+    "value": 844,
+    "espn_id": "2440",
+    "name": "Nevada Wolf Pack"
+  },
+  {
+    "value": 845,
+    "espn_id": "111675",
+    "name": "New England Nor'easters"
+  },
+  {
+    "value": 846,
+    "espn_id": "17",
+    "name": "New England Patriots"
+  },
+  {
+    "value": 847,
+    "espn_id": "189",
+    "name": "New England Revolution"
+  },
+  {
+    "value": 848,
+    "espn_id": "160",
+    "name": "New Hampshire Wildcats"
+  },
+  {
+    "value": 849,
+    "espn_id": "397",
+    "name": "New Hampshire Wildcats"
+  },
+  {
+    "value": 850,
+    "espn_id": "2441",
+    "name": "New Haven Chargers"
+  },
+  {
+    "value": 851,
+    "espn_id": "129706",
+    "name": "New Haven Chargers"
+  },
+  {
+    "value": 852,
+    "espn_id": "11",
+    "name": "New Jersey Devils"
+  },
+  {
+    "value": 853,
+    "espn_id": "2424",
+    "name": "New Mexico Highlands Cowboys"
+  },
+  {
+    "value": 854,
+    "espn_id": "104",
+    "name": "New Mexico Lobos"
+  },
+  {
+    "value": 855,
+    "espn_id": "167",
+    "name": "New Mexico Lobos"
+  },
+  {
+    "value": 856,
+    "espn_id": "103",
+    "name": "New Mexico State Aggies"
+  },
+  {
+    "value": 857,
+    "espn_id": "166",
+    "name": "New Mexico State Aggies"
+  },
+  {
+    "value": 858,
+    "espn_id": "3",
+    "name": "New Orleans Pelicans"
+  },
+  {
+    "value": 859,
+    "espn_id": "18",
+    "name": "New Orleans Saints"
+  },
+  {
+    "value": 860,
+    "espn_id": "17606",
+    "name": "New York City FC"
+  },
+  {
+    "value": 861,
+    "espn_id": "19",
+    "name": "New York Giants"
+  },
+  {
+    "value": 862,
+    "espn_id": "12",
+    "name": "New York Islanders"
+  },
+  {
+    "value": 863,
+    "espn_id": "20",
+    "name": "New York Jets"
+  },
+  {
+    "value": 864,
+    "espn_id": "18",
+    "name": "New York Knicks"
+  },
+  {
+    "value": 865,
+    "espn_id": "9",
+    "name": "New York Liberty"
+  },
+  {
+    "value": 866,
+    "espn_id": "21",
+    "name": "New York Mets"
+  },
+  {
+    "value": 867,
+    "espn_id": "13",
+    "name": "New York Rangers"
+  },
+  {
+    "value": 868,
+    "espn_id": "10",
+    "name": "New York Yankees"
+  },
+  {
+    "value": 869,
+    "espn_id": "2444",
+    "name": "Newberry Wolves"
+  },
+  {
+    "value": 870,
+    "espn_id": "361",
+    "name": "Newcastle United"
+  },
+  {
+    "value": 871,
+    "espn_id": "315",
+    "name": "Niagara Purple Eagles"
+  },
+  {
+    "value": 872,
+    "espn_id": "398",
+    "name": "Niagara Purple Eagles"
+  },
+  {
+    "value": 873,
+    "espn_id": "399",
+    "name": "Nicholls Colonels"
+  },
+  {
+    "value": 874,
+    "espn_id": "2447",
+    "name": "Nicholls Colonels"
+  },
+  {
+    "value": 875,
+    "espn_id": "2884",
+    "name": "Nichols Bison"
+  },
+  {
+    "value": 876,
+    "espn_id": "395",
+    "name": "NJIT Highlanders"
+  },
+  {
+    "value": 877,
+    "espn_id": "2885",
+    "name": "NJIT Highlanders"
+  },
+  {
+    "value": 878,
+    "espn_id": "400",
+    "name": "Norfolk State Spartans"
+  },
+  {
+    "value": 879,
+    "espn_id": "2450",
+    "name": "Norfolk State Spartans"
+  },
+  {
+    "value": 880,
+    "espn_id": "1103",
+    "name": "North Alabama Lions"
+  },
+  {
+    "value": 881,
+    "espn_id": "2453",
+    "name": "North Alabama Lions"
+  },
+  {
+    "value": 882,
+    "espn_id": "123086",
+    "name": "North American Stallions"
+  },
+  {
+    "value": 883,
+    "espn_id": "401",
+    "name": "North Carolina A&T Aggies"
+  },
+  {
+    "value": 884,
+    "espn_id": "2448",
+    "name": "North Carolina A&T Aggies"
+  },
+  {
+    "value": 885,
+    "espn_id": "402",
+    "name": "North Carolina Central Eagles"
+  },
+  {
+    "value": 886,
+    "espn_id": "2428",
+    "name": "North Carolina Central Eagles"
+  },
+  {
+    "value": 887,
+    "espn_id": "96",
+    "name": "North Carolina Tar Heels"
+  },
+  {
+    "value": 888,
+    "espn_id": "153",
+    "name": "North Carolina Tar Heels"
+  },
+  {
+    "value": 889,
+    "espn_id": "286",
+    "name": "North Carolina Wesleyan Battling Bishops"
+  },
+  {
+    "value": 890,
+    "espn_id": "3071",
+    "name": "North Central (IL) Cardinals"
+  },
+  {
+    "value": 891,
+    "espn_id": "155",
+    "name": "North Dakota Fighting Hawks"
+  },
+  {
+    "value": 892,
+    "espn_id": "403",
+    "name": "North Dakota Fighting Hawks"
+  },
+  {
+    "value": 893,
+    "espn_id": "310",
+    "name": "North Dakota State Bison"
+  },
+  {
+    "value": 894,
+    "espn_id": "2449",
+    "name": "North Dakota State Bison"
+  },
+  {
+    "value": 895,
+    "espn_id": "296",
+    "name": "North Florida Ospreys"
+  },
+  {
+    "value": 896,
+    "espn_id": "2454",
+    "name": "North Florida Ospreys"
+  },
+  {
+    "value": 897,
+    "espn_id": "839",
+    "name": "North Georgia Saints"
+  },
+  {
+    "value": 898,
+    "espn_id": "2822",
+    "name": "North Greenville Trailblazers"
+  },
+  {
+    "value": 899,
+    "espn_id": "75",
+    "name": "North Park Vikings"
+  },
+  {
+    "value": 900,
+    "espn_id": "249",
+    "name": "North Texas Mean Green"
+  },
+  {
+    "value": 901,
+    "espn_id": "404",
+    "name": "North Texas Mean Green"
+  },
+  {
+    "value": 902,
+    "espn_id": "111",
+    "name": "Northeastern Huskies"
+  },
+  {
+    "value": 903,
+    "espn_id": "405",
+    "name": "Northeastern Huskies"
+  },
+  {
+    "value": 904,
+    "espn_id": "196",
+    "name": "Northeastern State RiverHawks"
+  },
+  {
+    "value": 905,
+    "espn_id": "406",
+    "name": "Northern Arizona Lumberjacks"
+  },
+  {
+    "value": 906,
+    "espn_id": "2464",
+    "name": "Northern Arizona Lumberjacks"
+  },
+  {
+    "value": 907,
+    "espn_id": "407",
+    "name": "Northern Colorado Bears"
+  },
+  {
+    "value": 908,
+    "espn_id": "2458",
+    "name": "Northern Colorado Bears"
+  },
+  {
+    "value": 909,
+    "espn_id": "408",
+    "name": "Northern Illinois Huskies"
+  },
+  {
+    "value": 910,
+    "espn_id": "2459",
+    "name": "Northern Illinois Huskies"
+  },
+  {
+    "value": 911,
+    "espn_id": "409",
+    "name": "Northern Iowa Panthers"
+  },
+  {
+    "value": 912,
+    "espn_id": "2460",
+    "name": "Northern Iowa Panthers"
+  },
+  {
+    "value": 913,
+    "espn_id": "94",
+    "name": "Northern Kentucky Norse"
+  },
+  {
+    "value": 914,
+    "espn_id": "410",
+    "name": "Northern Kentucky Norse"
+  },
+  {
+    "value": 915,
+    "espn_id": "128",
+    "name": "Northern Michigan Wildcats"
+  },
+  {
+    "value": 916,
+    "espn_id": "425",
+    "name": "Northern State Wolves"
+  },
+  {
+    "value": 917,
+    "espn_id": "1277",
+    "name": "Northwest Mississippi CC NMCC"
+  },
+  {
+    "value": 918,
+    "espn_id": "138",
+    "name": "Northwest Missouri State Bearcats"
+  },
+  {
+    "value": 919,
+    "espn_id": "840",
+    "name": "Northwestern (IA) NORTHWESTERN COLLEGE (IA)"
+  },
+  {
+    "value": 920,
+    "espn_id": "583",
+    "name": "Northwestern (MN) Eagles"
+  },
+  {
+    "value": 921,
+    "espn_id": "2823",
+    "name": "Northwestern (OK) Rangers"
+  },
+  {
+    "value": 922,
+    "espn_id": "186",
+    "name": "Northwestern State Demons"
+  },
+  {
+    "value": 923,
+    "espn_id": "2466",
+    "name": "Northwestern State Demons"
+  },
+  {
+    "value": 924,
+    "espn_id": "2466",
+    "name": "Northwestern State Lady Demons"
+  },
+  {
+    "value": 925,
+    "espn_id": "77",
+    "name": "Northwestern Wildcats"
+  },
+  {
+    "value": 926,
+    "espn_id": "411",
+    "name": "Northwestern Wildcats"
+  },
+  {
+    "value": 927,
+    "espn_id": "2886",
+    "name": "Northwood Timberwolves"
+  },
+  {
+    "value": 928,
+    "espn_id": "2467",
+    "name": "Norwich Cadets"
+  },
+  {
+    "value": 929,
+    "espn_id": "81",
+    "name": "Notre Dame Fighting Irish"
+  },
+  {
+    "value": 930,
+    "espn_id": "87",
+    "name": "Notre Dame Fighting Irish"
+  },
+  {
+    "value": 931,
+    "espn_id": "393",
+    "name": "Nottingham Forest"
+  },
+  {
+    "value": 932,
+    "espn_id": "935",
+    "name": "Nova Southeastern Sharks"
+  },
+  {
+    "value": 933,
+    "espn_id": "838",
+    "name": "NY Institute of Technology Yellow Jackets"
+  },
+  {
+    "value": 934,
+    "espn_id": "129772",
+    "name": "Oakland City Mighty Oaks"
+  },
+  {
+    "value": 935,
+    "espn_id": "412",
+    "name": "Oakland Golden Grizzlies"
+  },
+  {
+    "value": 936,
+    "espn_id": "2473",
+    "name": "Oakland Golden Grizzlies"
+  },
+  {
+    "value": 937,
+    "espn_id": "391",
+    "name": "Oberlin Yeomen"
+  },
+  {
+    "value": 938,
+    "espn_id": "109",
+    "name": "Ohio Bobcats"
+  },
+  {
+    "value": 939,
+    "espn_id": "195",
+    "name": "Ohio Bobcats"
+  },
+  {
+    "value": 940,
+    "espn_id": "2477",
+    "name": "Ohio Dominican Panthers"
+  },
+  {
+    "value": 941,
+    "espn_id": "427",
+    "name": "Ohio Northern Polar Bears"
+  },
+  {
+    "value": 942,
+    "espn_id": "108",
+    "name": "Ohio State Buckeyes"
+  },
+  {
+    "value": 943,
+    "espn_id": "194",
+    "name": "Ohio State Buckeyes"
+  },
+  {
+    "value": 944,
+    "espn_id": "3161",
+    "name": "Ohio State Newark Titans"
+  },
+  {
+    "value": 945,
+    "espn_id": "2980",
+    "name": "Ohio Wesleyan Battling Bishops"
+  },
+  {
+    "value": 946,
+    "espn_id": "319",
+    "name": "Oklahoma Baptist Bison"
+  },
+  {
+    "value": 947,
+    "espn_id": "25",
+    "name": "Oklahoma City Thunder"
+  },
+  {
+    "value": 948,
+    "espn_id": "2824",
+    "name": "Oklahoma Panhandle Aggies"
+  },
+  {
+    "value": 949,
+    "espn_id": "112",
+    "name": "Oklahoma Sooners"
+  },
+  {
+    "value": 950,
+    "espn_id": "201",
+    "name": "Oklahoma Sooners"
+  },
+  {
+    "value": 951,
+    "espn_id": "110",
+    "name": "Oklahoma State Cowboys"
+  },
+  {
+    "value": 952,
+    "espn_id": "197",
+    "name": "Oklahoma State Cowboys"
+  },
+  {
+    "value": 953,
+    "espn_id": "197",
+    "name": "Oklahoma State Cowgirls"
+  },
+  {
+    "value": 954,
+    "espn_id": "140",
+    "name": "Old Dominion Monarchs"
+  },
+  {
+    "value": 955,
+    "espn_id": "295",
+    "name": "Old Dominion Monarchs"
+  },
+  {
+    "value": 956,
+    "espn_id": "92",
+    "name": "Ole Miss Rebels"
+  },
+  {
+    "value": 957,
+    "espn_id": "145",
+    "name": "Ole Miss Rebels"
+  },
+  {
+    "value": 958,
+    "espn_id": "354",
+    "name": "Olivet Comets"
+  },
+  {
+    "value": 959,
+    "espn_id": "396",
+    "name": "Omaha Mavericks"
+  },
+  {
+    "value": 960,
+    "espn_id": "2437",
+    "name": "Omaha Mavericks"
+  },
+  {
+    "value": 961,
+    "espn_id": "111",
+    "name": "Oral Roberts Golden Eagles"
+  },
+  {
+    "value": 962,
+    "espn_id": "198",
+    "name": "Oral Roberts Golden Eagles"
+  },
+  {
+    "value": 963,
+    "espn_id": "273",
+    "name": "Oregon Ducks"
+  },
+  {
+    "value": 964,
+    "espn_id": "2483",
+    "name": "Oregon Ducks"
+  },
+  {
+    "value": 965,
+    "espn_id": "113",
+    "name": "Oregon State Beavers"
+  },
+  {
+    "value": 966,
+    "espn_id": "204",
+    "name": "Oregon State Beavers"
+  },
+  {
+    "value": 967,
+    "espn_id": "12011",
+    "name": "Orlando City SC"
+  },
+  {
+    "value": 968,
+    "espn_id": "19",
+    "name": "Orlando Magic"
+  },
+  {
+    "value": 969,
+    "espn_id": "14",
+    "name": "Ottawa Senators"
+  },
+  {
+    "value": 970,
+    "espn_id": "359",
+    "name": "Otterbein Cardinals"
+  },
+  {
+    "value": 971,
+    "espn_id": "2888",
+    "name": "Ouachita Baptist Tigers"
+  },
+  {
+    "value": 972,
+    "espn_id": "2487",
+    "name": "Pace Setters"
+  },
+  {
+    "value": 973,
+    "espn_id": "205",
+    "name": "Pacific (OR) Boxers"
+  },
+  {
+    "value": 974,
+    "espn_id": "2486",
+    "name": "Pacific Lutheran Lutes"
+  },
+  {
+    "value": 975,
+    "espn_id": "129700",
+    "name": "Pacific Lutheran Lutes"
+  },
+  {
+    "value": 976,
+    "espn_id": "279",
+    "name": "Pacific Tigers"
+  },
+  {
+    "value": 977,
+    "espn_id": "413",
+    "name": "Pacific Tigers"
+  },
+  {
+    "value": 978,
+    "espn_id": "1279",
+    "name": "Pearl River PEARL"
+  },
+  {
+    "value": 979,
+    "espn_id": "213",
+    "name": "Penn State Lady Lions"
+  },
+  {
+    "value": 980,
+    "espn_id": "213",
+    "name": "Penn State Nittany Lions"
+  },
+  {
+    "value": 981,
+    "espn_id": "414",
+    "name": "Penn State Nittany Lions"
+  },
+  {
+    "value": 982,
+    "espn_id": "219",
+    "name": "Pennsylvania Quakers"
+  },
+  {
+    "value": 983,
+    "espn_id": "415",
+    "name": "Pennsylvania Quakers"
+  },
+  {
+    "value": 984,
+    "espn_id": "187",
+    "name": "Pepperdine Waves"
+  },
+  {
+    "value": 985,
+    "espn_id": "2492",
+    "name": "Pepperdine Waves"
+  },
+  {
+    "value": 986,
+    "espn_id": "20",
+    "name": "Philadelphia 76ers"
+  },
+  {
+    "value": 987,
+    "espn_id": "21",
+    "name": "Philadelphia Eagles"
+  },
+  {
+    "value": 988,
+    "espn_id": "15",
+    "name": "Philadelphia Flyers"
+  },
+  {
+    "value": 989,
+    "espn_id": "22",
+    "name": "Philadelphia Phillies"
+  },
+  {
+    "value": 990,
+    "espn_id": "10739",
+    "name": "Philadelphia Union"
+  },
+  {
+    "value": 991,
+    "espn_id": "11",
+    "name": "Phoenix Mercury"
+  },
+  {
+    "value": 992,
+    "espn_id": "21",
+    "name": "Phoenix Suns"
+  },
+  {
+    "value": 993,
+    "espn_id": "95",
+    "name": "Pikeville Bears"
+  },
+  {
+    "value": 994,
+    "espn_id": "90",
+    "name": "Pittsburg State Gorillas"
+  },
+  {
+    "value": 995,
+    "espn_id": "115",
+    "name": "Pittsburgh Panthers"
+  },
+  {
+    "value": 996,
+    "espn_id": "221",
+    "name": "Pittsburgh Panthers"
+  },
+  {
+    "value": 997,
+    "espn_id": "16",
+    "name": "Pittsburgh Penguins"
+  },
+  {
+    "value": 998,
+    "espn_id": "23",
+    "name": "Pittsburgh Pirates"
+  },
+  {
+    "value": 999,
+    "espn_id": "23",
+    "name": "Pittsburgh Steelers"
+  },
+  {
+    "value": 1000,
+    "espn_id": "2972",
+    "name": "Plymouth State Panthers"
+  },
+  {
+    "value": 1001,
+    "espn_id": "3179",
+    "name": "Point University Skyhawks"
+  },
+  {
+    "value": 1002,
+    "espn_id": "2923",
+    "name": "Pomona Pitzer Sagehens"
+  },
+  {
+    "value": 1003,
+    "espn_id": "132052",
+    "name": "Portland Fire"
+  },
+  {
+    "value": 1004,
+    "espn_id": "416",
+    "name": "Portland Pilots"
+  },
+  {
+    "value": 1005,
+    "espn_id": "2501",
+    "name": "Portland Pilots"
+  },
+  {
+    "value": 1006,
+    "espn_id": "417",
+    "name": "Portland State Vikings"
+  },
+  {
+    "value": 1007,
+    "espn_id": "2502",
+    "name": "Portland State Vikings"
+  },
+  {
+    "value": 1008,
+    "espn_id": "9723",
+    "name": "Portland Timbers"
+  },
+  {
+    "value": 1009,
+    "espn_id": "22",
+    "name": "Portland Trail Blazers"
+  },
+  {
+    "value": 1010,
+    "espn_id": "126086",
+    "name": "Post Eagles"
+  },
+  {
+    "value": 1011,
+    "espn_id": "2504",
+    "name": "Prairie View A&M Lady Panthers"
+  },
+  {
+    "value": 1012,
+    "espn_id": "188",
+    "name": "Prairie View A&M Panthers"
+  },
+  {
+    "value": 1013,
+    "espn_id": "2504",
+    "name": "Prairie View A&M Panthers"
+  },
+  {
+    "value": 1014,
+    "espn_id": "418",
+    "name": "Presbyterian Blue Hose"
+  },
+  {
+    "value": 1015,
+    "espn_id": "2506",
+    "name": "Presbyterian Blue Hose"
+  },
+  {
+    "value": 1016,
+    "espn_id": "101",
+    "name": "Princeton Tigers"
+  },
+  {
+    "value": 1017,
+    "espn_id": "163",
+    "name": "Princeton Tigers"
+  },
+  {
+    "value": 1018,
+    "espn_id": "419",
+    "name": "Providence Friars"
+  },
+  {
+    "value": 1019,
+    "espn_id": "2507",
+    "name": "Providence Friars"
+  },
+  {
+    "value": 1020,
+    "espn_id": "2508",
+    "name": "Puget Sound Loggers"
+  },
+  {
+    "value": 1021,
+    "espn_id": "189",
+    "name": "Purdue Boilermakers"
+  },
+  {
+    "value": 1022,
+    "espn_id": "2509",
+    "name": "Purdue Boilermakers"
+  },
+  {
+    "value": 1023,
+    "espn_id": "374",
+    "name": "Purdue Fort Wayne Mastodons"
+  },
+  {
+    "value": 1024,
+    "espn_id": "2870",
+    "name": "Purdue Fort Wayne Mastodons"
+  },
+  {
+    "value": 1025,
+    "espn_id": "1238",
+    "name": "Queens University Royals"
+  },
+  {
+    "value": 1026,
+    "espn_id": "2511",
+    "name": "Queens University Royals"
+  },
+  {
+    "value": 1027,
+    "espn_id": "2825",
+    "name": "Quincy Hawks"
+  },
+  {
+    "value": 1028,
+    "espn_id": "420",
+    "name": "Quinnipiac Bobcats"
+  },
+  {
+    "value": 1029,
+    "espn_id": "2514",
+    "name": "Quinnipiac Bobcats"
+  },
+  {
+    "value": 1030,
+    "espn_id": "421",
+    "name": "Radford Highlanders"
+  },
+  {
+    "value": 1031,
+    "espn_id": "2515",
+    "name": "Radford Highlanders"
+  },
+  {
+    "value": 1032,
+    "espn_id": "2516",
+    "name": "Randolph Macon Yellow Jackets"
+  },
+  {
+    "value": 1033,
+    "espn_id": "4771",
+    "name": "Real Salt Lake"
+  },
+  {
+    "value": 1034,
+    "espn_id": "190",
+    "name": "Red Bull New York"
+  },
+  {
+    "value": 1035,
+    "espn_id": "29",
+    "name": "Redlands Bulldogs"
+  },
+  {
+    "value": 1036,
+    "espn_id": "2890",
+    "name": "Reinhardt Eagles"
+  },
+  {
+    "value": 1037,
+    "espn_id": "2528",
+    "name": "Rensselaer Engineers"
+  },
+  {
+    "value": 1038,
+    "espn_id": "227",
+    "name": "Rhode Island Rams"
+  },
+  {
+    "value": 1039,
+    "espn_id": "422",
+    "name": "Rhode Island Rams"
+  },
+  {
+    "value": 1040,
+    "espn_id": "2519",
+    "name": "Rhodes Lynx"
+  },
+  {
+    "value": 1041,
+    "espn_id": "122",
+    "name": "Rice Owls"
+  },
+  {
+    "value": 1042,
+    "espn_id": "242",
+    "name": "Rice Owls"
+  },
+  {
+    "value": 1043,
+    "espn_id": "130",
+    "name": "Richmond Spiders"
+  },
+  {
+    "value": 1044,
+    "espn_id": "257",
+    "name": "Richmond Spiders"
+  },
+  {
+    "value": 1045,
+    "espn_id": "423",
+    "name": "Rider Broncs"
+  },
+  {
+    "value": 1046,
+    "espn_id": "2520",
+    "name": "Rider Broncs"
+  },
+  {
+    "value": 1047,
+    "espn_id": "2891",
+    "name": "Ripon Red Hawks"
+  },
+  {
+    "value": 1048,
+    "espn_id": "424",
+    "name": "Robert Morris Colonials"
+  },
+  {
+    "value": 1049,
+    "espn_id": "2523",
+    "name": "Robert Morris Colonials"
+  },
+  {
+    "value": 1050,
+    "espn_id": "184",
+    "name": "Rochester (NY) Yellow Jackets"
+  },
+  {
+    "value": 1051,
+    "espn_id": "2524",
+    "name": "Rockford Regents"
+  },
+  {
+    "value": 1052,
+    "espn_id": "599",
+    "name": "Roosevelt Lakers"
+  },
+  {
+    "value": 1053,
+    "espn_id": "1191",
+    "name": "Roosevelt Lakers"
+  },
+  {
+    "value": 1054,
+    "espn_id": "127991",
+    "name": "Roosevelt Lakers"
+  },
+  {
+    "value": 1055,
+    "espn_id": "86",
+    "name": "Rose Hulman Fightin' Engineers"
+  },
+  {
+    "value": 1056,
+    "espn_id": "2827",
+    "name": "Rowan Profs"
+  },
+  {
+    "value": 1057,
+    "espn_id": "102",
+    "name": "Rutgers Scarlet Knights"
+  },
+  {
+    "value": 1058,
+    "espn_id": "164",
+    "name": "Rutgers Scarlet Knights"
+  },
+  {
+    "value": 1059,
+    "espn_id": "23",
+    "name": "Sacramento Kings"
+  },
+  {
+    "value": 1060,
+    "espn_id": "16",
+    "name": "Sacramento State Hornets"
+  },
+  {
+    "value": 1061,
+    "espn_id": "314",
+    "name": "Sacramento State Hornets"
+  },
+  {
+    "value": 1062,
+    "espn_id": "266",
+    "name": "Sacred Heart Pioneers"
+  },
+  {
+    "value": 1063,
+    "espn_id": "2529",
+    "name": "Sacred Heart Pioneers"
+  },
+  {
+    "value": 1064,
+    "espn_id": "129",
+    "name": "Saginaw Valley State Cardinals"
+  },
+  {
+    "value": 1065,
+    "espn_id": "2830",
+    "name": "Saint Anselm Hawks"
+  },
+  {
+    "value": 1066,
+    "espn_id": "2831",
+    "name": "Saint Francis (IN) Cougars"
+  },
+  {
+    "value": 1067,
+    "espn_id": "436",
+    "name": "Saint Francis Red Flash"
+  },
+  {
+    "value": 1068,
+    "espn_id": "2598",
+    "name": "Saint Francis Red Flash"
+  },
+  {
+    "value": 1069,
+    "espn_id": "2600",
+    "name": "Saint John's (MN) Johnnies"
+  },
+  {
+    "value": 1070,
+    "espn_id": "425",
+    "name": "Saint Joseph's Hawks"
+  },
+  {
+    "value": 1071,
+    "espn_id": "2603",
+    "name": "Saint Joseph's Hawks"
+  },
+  {
+    "value": 1072,
+    "espn_id": "139",
+    "name": "Saint Louis Billikens"
+  },
+  {
+    "value": 1073,
+    "espn_id": "300",
+    "name": "Saint Louis Billikens"
+  },
+  {
+    "value": 1074,
+    "espn_id": "844",
+    "name": "Saint Martin's Saints"
+  },
+  {
+    "value": 1075,
+    "espn_id": "426",
+    "name": "Saint Mary's Gaels"
+  },
+  {
+    "value": 1076,
+    "espn_id": "2608",
+    "name": "Saint Mary's Gaels"
+  },
+  {
+    "value": 1077,
+    "espn_id": "437",
+    "name": "Saint Peter's Peacocks"
+  },
+  {
+    "value": 1078,
+    "espn_id": "2612",
+    "name": "Saint Peter's Peacocks"
+  },
+  {
+    "value": 1079,
+    "espn_id": "2614",
+    "name": "Saint Vincent Bearcats"
+  },
+  {
+    "value": 1080,
+    "espn_id": "2615",
+    "name": "Saint Xavier Cougars"
+  },
+  {
+    "value": 1081,
+    "espn_id": "841",
+    "name": "Salisbury Sea Gulls"
+  },
+  {
+    "value": 1082,
+    "espn_id": "2532",
+    "name": "Salisbury Sea Gulls"
+  },
+  {
+    "value": 1083,
+    "espn_id": "2776",
+    "name": "Salve Regina Seahawks"
+  },
+  {
+    "value": 1084,
+    "espn_id": "190",
+    "name": "Sam Houston Bearkats"
+  },
+  {
+    "value": 1085,
+    "espn_id": "2534",
+    "name": "Sam Houston Bearkats"
+  },
+  {
+    "value": 1086,
+    "espn_id": "274",
+    "name": "Samford Bulldogs"
+  },
+  {
+    "value": 1087,
+    "espn_id": "2535",
+    "name": "Samford Bulldogs"
+  },
+  {
+    "value": 1088,
+    "espn_id": "24",
+    "name": "San Antonio Spurs"
+  },
+  {
+    "value": 1089,
+    "espn_id": "22529",
+    "name": "San Diego FC"
+  },
+  {
+    "value": 1090,
+    "espn_id": "25",
+    "name": "San Diego Padres"
+  },
+  {
+    "value": 1091,
+    "espn_id": "21",
+    "name": "San Diego State Aztecs"
+  },
+  {
+    "value": 1092,
+    "espn_id": "62",
+    "name": "San Diego State Aztecs"
+  },
+  {
+    "value": 1093,
+    "espn_id": "143",
+    "name": "San Diego Toreros"
+  },
+  {
+    "value": 1094,
+    "espn_id": "301",
+    "name": "San Diego Toreros"
+  },
+  {
+    "value": 1095,
+    "espn_id": "25",
+    "name": "San Francisco 49ers"
+  },
+  {
+    "value": 1096,
+    "espn_id": "267",
+    "name": "San Francisco Dons"
+  },
+  {
+    "value": 1097,
+    "espn_id": "2539",
+    "name": "San Francisco Dons"
+  },
+  {
+    "value": 1098,
+    "espn_id": "26",
+    "name": "San Francisco Giants"
+  },
+  {
+    "value": 1099,
+    "espn_id": "1275",
+    "name": "San Jacinto SANJACJC"
+  },
+  {
+    "value": 1100,
+    "espn_id": "191",
+    "name": "San Jose Earthquakes"
+  },
+  {
+    "value": 1101,
+    "espn_id": "18",
+    "name": "San Jose Sharks"
+  },
+  {
+    "value": 1102,
+    "espn_id": "23",
+    "name": "San José State Spartans"
+  },
+  {
+    "value": 1103,
+    "espn_id": "63",
+    "name": "San José State Spartans"
+  },
+  {
+    "value": 1104,
+    "espn_id": "427",
+    "name": "Santa Clara Broncos"
+  },
+  {
+    "value": 1105,
+    "espn_id": "2541",
+    "name": "Santa Clara Broncos"
+  },
+  {
+    "value": 1106,
+    "espn_id": "286",
+    "name": "Savannah State Tigers"
+  },
+  {
+    "value": 1107,
+    "espn_id": "2542",
+    "name": "Savannah State Tigers"
+  },
+  {
+    "value": 1108,
+    "espn_id": "2545",
+    "name": "SE Louisiana Lady Lions"
+  },
+  {
+    "value": 1109,
+    "espn_id": "309",
+    "name": "SE Louisiana Lions"
+  },
+  {
+    "value": 1110,
+    "espn_id": "2545",
+    "name": "SE Louisiana Lions"
+  },
+  {
+    "value": 1111,
+    "espn_id": "124292",
+    "name": "Seattle Kraken"
+  },
+  {
+    "value": 1112,
+    "espn_id": "12",
+    "name": "Seattle Mariners"
+  },
+  {
+    "value": 1113,
+    "espn_id": "26",
+    "name": "Seattle Seahawks"
+  },
+  {
+    "value": 1114,
+    "espn_id": "9726",
+    "name": "Seattle Sounders FC"
+  },
+  {
+    "value": 1115,
+    "espn_id": "14",
+    "name": "Seattle Storm"
+  },
+  {
+    "value": 1116,
+    "espn_id": "428",
+    "name": "Seattle U Redhawks"
+  },
+  {
+    "value": 1117,
+    "espn_id": "2547",
+    "name": "Seattle U Redhawks"
+  },
+  {
+    "value": 1118,
+    "espn_id": "268",
+    "name": "Seton Hall Pirates"
+  },
+  {
+    "value": 1119,
+    "espn_id": "2550",
+    "name": "Seton Hall Pirates"
+  },
+  {
+    "value": 1120,
+    "espn_id": "611",
+    "name": "Seton Hill Griffins"
+  },
+  {
+    "value": 1121,
+    "espn_id": "2553",
+    "name": "Sewanee Tigers"
+  },
+  {
+    "value": 1122,
+    "espn_id": "2551",
+    "name": "Shaw Bears"
+  },
+  {
+    "value": 1123,
+    "espn_id": "2828",
+    "name": "Shenandoah Hornets"
+  },
+  {
+    "value": 1124,
+    "espn_id": "2974",
+    "name": "Shepherd Rams"
+  },
+  {
+    "value": 1125,
+    "espn_id": "2559",
+    "name": "Shippensburg Raiders"
+  },
+  {
+    "value": 1126,
+    "espn_id": "2560",
+    "name": "Shorter Hawks"
+  },
+  {
+    "value": 1127,
+    "espn_id": "2562",
+    "name": "Siena Heights Saints"
+  },
+  {
+    "value": 1128,
+    "espn_id": "311",
+    "name": "Siena Saints"
+  },
+  {
+    "value": 1129,
+    "espn_id": "2561",
+    "name": "Siena Saints"
+  },
+  {
+    "value": 1130,
+    "espn_id": "129758",
+    "name": "Simpson (CA) Red Hawks"
+  },
+  {
+    "value": 1131,
+    "espn_id": "2564",
+    "name": "Simpson (IA) Storm"
+  },
+  {
+    "value": 1132,
+    "espn_id": "2894",
+    "name": "Sioux Falls Cougars"
+  },
+  {
+    "value": 1133,
+    "espn_id": "429",
+    "name": "SIU Edwardsville Cougars"
+  },
+  {
+    "value": 1134,
+    "espn_id": "2565",
+    "name": "SIU Edwardsville Cougars"
+  },
+  {
+    "value": 1135,
+    "espn_id": "215",
+    "name": "Slippery Rock The Rock"
+  },
+  {
+    "value": 1136,
+    "espn_id": "433",
+    "name": "SMU Mustangs"
+  },
+  {
+    "value": 1137,
+    "espn_id": "2567",
+    "name": "SMU Mustangs"
+  },
+  {
+    "value": 1138,
+    "espn_id": "6",
+    "name": "South Alabama Jaguars"
+  },
+  {
+    "value": 1139,
+    "espn_id": "57",
+    "name": "South Alabama Jaguars"
+  },
+  {
+    "value": 1140,
+    "espn_id": "193",
+    "name": "South Carolina Gamecocks"
+  },
+  {
+    "value": 1141,
+    "espn_id": "2579",
+    "name": "South Carolina Gamecocks"
+  },
+  {
+    "value": 1142,
+    "espn_id": "430",
+    "name": "South Carolina State Bulldogs"
+  },
+  {
+    "value": 1143,
+    "espn_id": "2569",
+    "name": "South Carolina State Bulldogs"
+  },
+  {
+    "value": 1144,
+    "espn_id": "2569",
+    "name": "South Carolina State Lady Bulldogs"
+  },
+  {
+    "value": 1145,
+    "espn_id": "453",
+    "name": "South Carolina Upstate Spartans"
+  },
+  {
+    "value": 1146,
+    "espn_id": "2908",
+    "name": "South Carolina Upstate Spartans"
+  },
+  {
+    "value": 1147,
+    "espn_id": "233",
+    "name": "South Dakota Coyotes"
+  },
+  {
+    "value": 1148,
+    "espn_id": "431",
+    "name": "South Dakota Coyotes"
+  },
+  {
+    "value": 1149,
+    "espn_id": "613",
+    "name": "South Dakota Mines Hardrockers"
+  },
+  {
+    "value": 1150,
+    "espn_id": "301",
+    "name": "South Dakota State Jackrabbits"
+  },
+  {
+    "value": 1151,
+    "espn_id": "2571",
+    "name": "South Dakota State Jackrabbits"
+  },
+  {
+    "value": 1152,
+    "espn_id": "58",
+    "name": "South Florida Bulls"
+  },
+  {
+    "value": 1153,
+    "espn_id": "76",
+    "name": "South Florida Bulls"
+  },
+  {
+    "value": 1154,
+    "espn_id": "191",
+    "name": "Southeast Missouri State Redhawks"
+  },
+  {
+    "value": 1155,
+    "espn_id": "2546",
+    "name": "Southeast Missouri State Redhawks"
+  },
+  {
+    "value": 1156,
+    "espn_id": "267",
+    "name": "Southeastern Fires"
+  },
+  {
+    "value": 1157,
+    "espn_id": "1197",
+    "name": "Southeastern Fires"
+  },
+  {
+    "value": 1158,
+    "espn_id": "199",
+    "name": "Southeastern Oklahoma State Savage Storm"
+  },
+  {
+    "value": 1159,
+    "espn_id": "2568",
+    "name": "Southern Arkansas Muleriders"
+  },
+  {
+    "value": 1160,
+    "espn_id": "2583",
+    "name": "Southern Connecticut State Owls"
+  },
+  {
+    "value": 1161,
+    "espn_id": "79",
+    "name": "Southern Illinois Salukis"
+  },
+  {
+    "value": 1162,
+    "espn_id": "432",
+    "name": "Southern Illinois Salukis"
+  },
+  {
+    "value": 1163,
+    "espn_id": "88",
+    "name": "Southern Indiana Screaming Eagles"
+  },
+  {
+    "value": 1164,
+    "espn_id": "1246",
+    "name": "Southern Indiana Screaming Eagles"
+  },
+  {
+    "value": 1165,
+    "espn_id": "194",
+    "name": "Southern Jaguars"
+  },
+  {
+    "value": 1166,
+    "espn_id": "2582",
+    "name": "Southern Jaguars"
+  },
+  {
+    "value": 1167,
+    "espn_id": "192",
+    "name": "Southern Miss Golden Eagles"
+  },
+  {
+    "value": 1168,
+    "espn_id": "2572",
+    "name": "Southern Miss Golden Eagles"
+  },
+  {
+    "value": 1169,
+    "espn_id": "2572",
+    "name": "Southern Miss Lady Eagles"
+  },
+  {
+    "value": 1170,
+    "espn_id": "200",
+    "name": "Southern Nazarene Crimson Storm"
+  },
+  {
+    "value": 1171,
+    "espn_id": "1281",
+    "name": "Southern Nevada Coyotes"
+  },
+  {
+    "value": 1172,
+    "espn_id": "2584",
+    "name": "Southern Oregon Raiders"
+  },
+  {
+    "value": 1173,
+    "espn_id": "253",
+    "name": "Southern Utah Thunderbirds"
+  },
+  {
+    "value": 1174,
+    "espn_id": "434",
+    "name": "Southern Utah Thunderbirds"
+  },
+  {
+    "value": 1175,
+    "espn_id": "2896",
+    "name": "Southern Virginia Knights"
+  },
+  {
+    "value": 1176,
+    "espn_id": "2586",
+    "name": "Southwest Baptist Bearcats"
+  },
+  {
+    "value": 1177,
+    "espn_id": "2587",
+    "name": "Southwest Minnesota State Mustangs"
+  },
+  {
+    "value": 1178,
+    "espn_id": "129762",
+    "name": "Southwest Mustangs"
+  },
+  {
+    "value": 1179,
+    "espn_id": "616",
+    "name": "Southwestern (KS) Moundbuilders"
+  },
+  {
+    "value": 1180,
+    "espn_id": "842",
+    "name": "Southwestern Oklahoma State Bulldogs"
+  },
+  {
+    "value": 1181,
+    "espn_id": "2927",
+    "name": "Southwestern Oklahoma State Bulldogs"
+  },
+  {
+    "value": 1182,
+    "espn_id": "2588",
+    "name": "Southwestern U Pirates"
+  },
+  {
+    "value": 1183,
+    "espn_id": "186",
+    "name": "Sporting Kansas City"
+  },
+  {
+    "value": 1184,
+    "espn_id": "81",
+    "name": "Springfield Pride"
+  },
+  {
+    "value": 1185,
+    "espn_id": "2591",
+    "name": "St. Ambrose Fighting Bees"
+  },
+  {
+    "value": 1186,
+    "espn_id": "111610",
+    "name": "St. Andrews Knights"
+  },
+  {
+    "value": 1187,
+    "espn_id": "105",
+    "name": "St. Bonaventure Bonnies"
+  },
+  {
+    "value": 1188,
+    "espn_id": "179",
+    "name": "St. Bonaventure Bonnies"
+  },
+  {
+    "value": 1189,
+    "espn_id": "435",
+    "name": "St. Francis (BKN) Terriers"
+  },
+  {
+    "value": 1190,
+    "espn_id": "2595",
+    "name": "St. Francis (IL) Fighting Saints"
+  },
+  {
+    "value": 1191,
+    "espn_id": "843",
+    "name": "St. Gregory Cavaliers"
+  },
+  {
+    "value": 1192,
+    "espn_id": "374",
+    "name": "St. John Fisher Cardinals"
+  },
+  {
+    "value": 1193,
+    "espn_id": "195",
+    "name": "St. John's Red Storm"
+  },
+  {
+    "value": 1194,
+    "espn_id": "2599",
+    "name": "St. John's Red Storm"
+  },
+  {
+    "value": 1195,
+    "espn_id": "2779",
+    "name": "St. Lawrence Saints"
+  },
+  {
+    "value": 1196,
+    "espn_id": "19",
+    "name": "St. Louis Blues"
+  },
+  {
+    "value": 1197,
+    "espn_id": "24",
+    "name": "St. Louis Cardinals"
+  },
+  {
+    "value": 1198,
+    "espn_id": "21812",
+    "name": "St. Louis CITY SC"
+  },
+  {
+    "value": 1199,
+    "espn_id": "2832",
+    "name": "St. Norbert Green Knights"
+  },
+  {
+    "value": 1200,
+    "espn_id": "133",
+    "name": "St. Olaf Oles"
+  },
+  {
+    "value": 1201,
+    "espn_id": "1287",
+    "name": "St. Olaf Oles"
+  },
+  {
+    "value": 1202,
+    "espn_id": "3254",
+    "name": "St. Petersburg Glory Eagles"
+  },
+  {
+    "value": 1203,
+    "espn_id": "375",
+    "name": "St. Scholastica Saints"
+  },
+  {
+    "value": 1204,
+    "espn_id": "929",
+    "name": "St. Thomas (FL) Bobcats"
+  },
+  {
+    "value": 1205,
+    "espn_id": "850",
+    "name": "St. Thomas Tommies"
+  },
+  {
+    "value": 1206,
+    "espn_id": "2900",
+    "name": "St. Thomas Tommies"
+  },
+  {
+    "value": 1207,
+    "espn_id": "24",
+    "name": "Stanford Cardinal"
+  },
+  {
+    "value": 1208,
+    "espn_id": "64",
+    "name": "Stanford Cardinal"
+  },
+  {
+    "value": 1209,
+    "espn_id": "1278",
+    "name": "State College of Florida SCOF"
+  },
+  {
+    "value": 1210,
+    "espn_id": "2617",
+    "name": "Stephen F. Austin Ladyjacks"
+  },
+  {
+    "value": 1211,
+    "espn_id": "438",
+    "name": "Stephen F. Austin Lumberjacks"
+  },
+  {
+    "value": 1212,
+    "espn_id": "2617",
+    "name": "Stephen F. Austin Lumberjacks"
+  },
+  {
+    "value": 1213,
+    "espn_id": "618",
+    "name": "Sterling STERLING KS"
+  },
+  {
+    "value": 1214,
+    "espn_id": "56",
+    "name": "Stetson Hatters"
+  },
+  {
+    "value": 1215,
+    "espn_id": "74",
+    "name": "Stetson Hatters"
+  },
+  {
+    "value": 1216,
+    "espn_id": "471",
+    "name": "Stevenson Mustangs"
+  },
+  {
+    "value": 1217,
+    "espn_id": "284",
+    "name": "Stonehill Skyhawks"
+  },
+  {
+    "value": 1218,
+    "espn_id": "1245",
+    "name": "Stonehill Skyhawks"
+  },
+  {
+    "value": 1219,
+    "espn_id": "196",
+    "name": "Stony Brook Seawolves"
+  },
+  {
+    "value": 1220,
+    "espn_id": "2619",
+    "name": "Stony Brook Seawolves"
+  },
+  {
+    "value": 1221,
+    "espn_id": "2834",
+    "name": "Sul Ross State Lobos"
+  },
+  {
+    "value": 1222,
+    "espn_id": "366",
+    "name": "Sunderland"
+  },
+  {
+    "value": 1223,
+    "espn_id": "2782",
+    "name": "SUNY Cortland Red Dragons"
+  },
+  {
+    "value": 1224,
+    "espn_id": "3236",
+    "name": "SUNY Erie Kats"
+  },
+  {
+    "value": 1225,
+    "espn_id": "2951",
+    "name": "SUNY Maritime Privateers"
+  },
+  {
+    "value": 1226,
+    "espn_id": "3110",
+    "name": "SUNY Morrisville Mustangs"
+  },
+  {
+    "value": 1227,
+    "espn_id": "216",
+    "name": "Susquehanna River Hawks"
+  },
+  {
+    "value": 1228,
+    "espn_id": "183",
+    "name": "Syracuse Orange"
+  },
+  {
+    "value": 1229,
+    "espn_id": "439",
+    "name": "Syracuse Orange"
+  },
+  {
+    "value": 1230,
+    "espn_id": "845",
+    "name": "Tabor TABOR"
+  },
+  {
+    "value": 1231,
+    "espn_id": "27",
+    "name": "Tampa Bay Buccaneers"
+  },
+  {
+    "value": 1232,
+    "espn_id": "20",
+    "name": "Tampa Bay Lightning"
+  },
+  {
+    "value": 1233,
+    "espn_id": "30",
+    "name": "Tampa Bay Rays"
+  },
+  {
+    "value": 1234,
+    "espn_id": "1273",
+    "name": "Tampa Spartans"
+  },
+  {
+    "value": 1235,
+    "espn_id": "1145",
+    "name": "Tarleton State Texans"
+  },
+  {
+    "value": 1236,
+    "espn_id": "2627",
+    "name": "Tarleton State Texans"
+  },
+  {
+    "value": 1237,
+    "espn_id": "620",
+    "name": "Taylor Trojans"
+  },
+  {
+    "value": 1238,
+    "espn_id": "1153",
+    "name": "TBD"
+  },
+  {
+    "value": 1239,
+    "espn_id": "1154",
+    "name": "TBD"
+  },
+  {
+    "value": 1240,
+    "espn_id": "198",
+    "name": "TCU Horned Frogs"
+  },
+  {
+    "value": 1241,
+    "espn_id": "2628",
+    "name": "TCU Horned Frogs"
+  },
+  {
+    "value": 1242,
+    "espn_id": "114",
+    "name": "Temple Owls"
+  },
+  {
+    "value": 1243,
+    "espn_id": "218",
+    "name": "Temple Owls"
+  },
+  {
+    "value": 1244,
+    "espn_id": "2633",
+    "name": "Tennessee Lady Volunteers"
+  },
+  {
+    "value": 1245,
+    "espn_id": "2634",
+    "name": "Tennessee State Lady Tigers"
+  },
+  {
+    "value": 1246,
+    "espn_id": "440",
+    "name": "Tennessee State Tigers"
+  },
+  {
+    "value": 1247,
+    "espn_id": "2634",
+    "name": "Tennessee State Tigers"
+  },
+  {
+    "value": 1248,
+    "espn_id": "441",
+    "name": "Tennessee Tech Golden Eagles"
+  },
+  {
+    "value": 1249,
+    "espn_id": "2635",
+    "name": "Tennessee Tech Golden Eagles"
+  },
+  {
+    "value": 1250,
+    "espn_id": "10",
+    "name": "Tennessee Titans"
+  },
+  {
+    "value": 1251,
+    "espn_id": "199",
+    "name": "Tennessee Volunteers"
+  },
+  {
+    "value": 1252,
+    "espn_id": "2633",
+    "name": "Tennessee Volunteers"
+  },
+  {
+    "value": 1253,
+    "espn_id": "123",
+    "name": "Texas A&M Aggies"
+  },
+  {
+    "value": 1254,
+    "espn_id": "245",
+    "name": "Texas A&M Aggies"
+  },
+  {
+    "value": 1255,
+    "espn_id": "357",
+    "name": "Texas A&M-Corpus Christi Islanders"
+  },
+  {
+    "value": 1256,
+    "espn_id": "443",
+    "name": "Texas A&M-Corpus Christi Islanders"
+  },
+  {
+    "value": 1257,
+    "espn_id": "2658",
+    "name": "Texas A&M-Kingsville Javelinas"
+  },
+  {
+    "value": 1258,
+    "espn_id": "2637",
+    "name": "Texas College Steers"
+  },
+  {
+    "value": 1259,
+    "espn_id": "126",
+    "name": "Texas Longhorns"
+  },
+  {
+    "value": 1260,
+    "espn_id": "251",
+    "name": "Texas Longhorns"
+  },
+  {
+    "value": 1261,
+    "espn_id": "846",
+    "name": "Texas Lutheran Bulldogs"
+  },
+  {
+    "value": 1262,
+    "espn_id": "2639",
+    "name": "Texas Lutheran Bulldogs"
+  },
+  {
+    "value": 1263,
+    "espn_id": "13",
+    "name": "Texas Rangers"
+  },
+  {
+    "value": 1264,
+    "espn_id": "200",
+    "name": "Texas Southern Tigers"
+  },
+  {
+    "value": 1265,
+    "espn_id": "2640",
+    "name": "Texas Southern Tigers"
+  },
+  {
+    "value": 1266,
+    "espn_id": "147",
+    "name": "Texas State Bobcats"
+  },
+  {
+    "value": 1267,
+    "espn_id": "326",
+    "name": "Texas State Bobcats"
+  },
+  {
+    "value": 1268,
+    "espn_id": "2641",
+    "name": "Texas Tech Lady Raiders"
+  },
+  {
+    "value": 1269,
+    "espn_id": "201",
+    "name": "Texas Tech Red Raiders"
+  },
+  {
+    "value": 1270,
+    "espn_id": "2641",
+    "name": "Texas Tech Red Raiders"
+  },
+  {
+    "value": 1271,
+    "espn_id": "444",
+    "name": "Texas-Pan American Broncs"
+  },
+  {
+    "value": 1272,
+    "espn_id": "202",
+    "name": "The Citadel Bulldogs"
+  },
+  {
+    "value": 1273,
+    "espn_id": "2643",
+    "name": "The Citadel Bulldogs"
+  },
+  {
+    "value": 1274,
+    "espn_id": "2442",
+    "name": "The College of New Jersey Lions"
+  },
+  {
+    "value": 1275,
+    "espn_id": "2644",
+    "name": "Thiel Tomcats"
+  },
+  {
+    "value": 1276,
+    "espn_id": "2646",
+    "name": "Thomas More Saints"
+  },
+  {
+    "value": 1277,
+    "espn_id": "134000",
+    "name": "Thomas Night Hawks"
+  },
+  {
+    "value": 1278,
+    "espn_id": "2838",
+    "name": "Tiffin Dragons"
+  },
+  {
+    "value": 1279,
+    "espn_id": "445",
+    "name": "Toledo Rockets"
+  },
+  {
+    "value": 1280,
+    "espn_id": "2649",
+    "name": "Toledo Rockets"
+  },
+  {
+    "value": 1281,
+    "espn_id": "14",
+    "name": "Toronto Blue Jays"
+  },
+  {
+    "value": 1282,
+    "espn_id": "7318",
+    "name": "Toronto FC"
+  },
+  {
+    "value": 1283,
+    "espn_id": "21",
+    "name": "Toronto Maple Leafs"
+  },
+  {
+    "value": 1284,
+    "espn_id": "28",
+    "name": "Toronto Raptors"
+  },
+  {
+    "value": 1285,
+    "espn_id": "131935",
+    "name": "Toronto Tempo"
+  },
+  {
+    "value": 1286,
+    "espn_id": "367",
+    "name": "Tottenham Hotspur"
+  },
+  {
+    "value": 1287,
+    "espn_id": "119",
+    "name": "Towson Tigers"
+  },
+  {
+    "value": 1288,
+    "espn_id": "305",
+    "name": "Towson Tigers"
+  },
+  {
+    "value": 1289,
+    "espn_id": "2651",
+    "name": "Trine Thunder"
+  },
+  {
+    "value": 1290,
+    "espn_id": "2977",
+    "name": "Trinity (CT) Bantams"
+  },
+  {
+    "value": 1291,
+    "espn_id": "386",
+    "name": "Trinity (TX) Tigers"
+  },
+  {
+    "value": 1292,
+    "espn_id": "3214",
+    "name": "Trinity Bible Lions"
+  },
+  {
+    "value": 1293,
+    "espn_id": "269",
+    "name": "Troy Trojans"
+  },
+  {
+    "value": 1294,
+    "espn_id": "2653",
+    "name": "Troy Trojans"
+  },
+  {
+    "value": 1295,
+    "espn_id": "3237",
+    "name": "Troy Vikings"
+  },
+  {
+    "value": 1296,
+    "espn_id": "924",
+    "name": "Truman State Bulldogs"
+  },
+  {
+    "value": 1297,
+    "espn_id": "2654",
+    "name": "Truman State Bulldogs"
+  },
+  {
+    "value": 1298,
+    "espn_id": "112",
+    "name": "Tufts Jumbos"
+  },
+  {
+    "value": 1299,
+    "espn_id": "203",
+    "name": "Tulane Green Wave"
+  },
+  {
+    "value": 1300,
+    "espn_id": "2655",
+    "name": "Tulane Green Wave"
+  },
+  {
+    "value": 1301,
+    "espn_id": "202",
+    "name": "Tulsa Golden Hurricane"
+  },
+  {
+    "value": 1302,
+    "espn_id": "446",
+    "name": "Tulsa Golden Hurricane"
+  },
+  {
+    "value": 1303,
+    "espn_id": "2839",
+    "name": "Tusculum Pioneers"
+  },
+  {
+    "value": 1304,
+    "espn_id": "2657",
+    "name": "Tuskegee Golden Tigers"
+  },
+  {
+    "value": 1305,
+    "espn_id": "5",
+    "name": "UAB Blazers"
+  },
+  {
+    "value": 1306,
+    "espn_id": "447",
+    "name": "UAB Blazers"
+  },
+  {
+    "value": 1307,
+    "espn_id": "154",
+    "name": "UAlbany Great Danes"
+  },
+  {
+    "value": 1308,
+    "espn_id": "399",
+    "name": "UAlbany Great Danes"
+  },
+  {
+    "value": 1309,
+    "espn_id": "302",
+    "name": "UC Davis Aggies"
+  },
+  {
+    "value": 1310,
+    "espn_id": "448",
+    "name": "UC Davis Aggies"
+  },
+  {
+    "value": 1311,
+    "espn_id": "142",
+    "name": "UC Irvine Anteaters"
+  },
+  {
+    "value": 1312,
+    "espn_id": "300",
+    "name": "UC Irvine Anteaters"
+  },
+  {
+    "value": 1313,
+    "espn_id": "27",
+    "name": "UC Riverside Highlanders"
+  },
+  {
+    "value": 1314,
+    "espn_id": "67",
+    "name": "UC Riverside Highlanders"
+  },
+  {
+    "value": 1315,
+    "espn_id": "28",
+    "name": "UC San Diego Tritons"
+  },
+  {
+    "value": 1316,
+    "espn_id": "1147",
+    "name": "UC San Diego Tritons"
+  },
+  {
+    "value": 1317,
+    "espn_id": "290",
+    "name": "UC Santa Barbara Gauchos"
+  },
+  {
+    "value": 1318,
+    "espn_id": "2540",
+    "name": "UC Santa Barbara Gauchos"
+  },
+  {
+    "value": 1319,
+    "espn_id": "160",
+    "name": "UCF Knights"
+  },
+  {
+    "value": 1320,
+    "espn_id": "2116",
+    "name": "UCF Knights"
+  },
+  {
+    "value": 1321,
+    "espn_id": "26",
+    "name": "UCLA Bruins"
+  },
+  {
+    "value": 1322,
+    "espn_id": "66",
+    "name": "UCLA Bruins"
+  },
+  {
+    "value": 1323,
+    "espn_id": "41",
+    "name": "UConn Huskies"
+  },
+  {
+    "value": 1324,
+    "espn_id": "69",
+    "name": "UConn Huskies"
+  },
+  {
+    "value": 1325,
+    "espn_id": "80",
+    "name": "UIC Flames"
+  },
+  {
+    "value": 1326,
+    "espn_id": "82",
+    "name": "UIC Flames"
+  },
+  {
+    "value": 1327,
+    "espn_id": "272",
+    "name": "UL Monroe Warhawks"
+  },
+  {
+    "value": 1328,
+    "espn_id": "2433",
+    "name": "UL Monroe Warhawks"
+  },
+  {
+    "value": 1329,
+    "espn_id": "379",
+    "name": "UMass Dartmouth Corsairs"
+  },
+  {
+    "value": 1330,
+    "espn_id": "449",
+    "name": "UMass Lowell River Hawks"
+  },
+  {
+    "value": 1331,
+    "espn_id": "2349",
+    "name": "UMass Lowell River Hawks"
+  },
+  {
+    "value": 1332,
+    "espn_id": "450",
+    "name": "UMBC Retrievers"
+  },
+  {
+    "value": 1333,
+    "espn_id": "2378",
+    "name": "UMBC Retrievers"
+  },
+  {
+    "value": 1334,
+    "espn_id": "452",
+    "name": "UNC Asheville Bulldogs"
+  },
+  {
+    "value": 1335,
+    "espn_id": "2427",
+    "name": "UNC Asheville Bulldogs"
+  },
+  {
+    "value": 1336,
+    "espn_id": "181",
+    "name": "UNC Greensboro Spartans"
+  },
+  {
+    "value": 1337,
+    "espn_id": "2430",
+    "name": "UNC Greensboro Spartans"
+  },
+  {
+    "value": 1338,
+    "espn_id": "2882",
+    "name": "UNC Pembroke Braves"
+  },
+  {
+    "value": 1339,
+    "espn_id": "152",
+    "name": "UNC Wilmington Seahawks"
+  },
+  {
+    "value": 1340,
+    "espn_id": "350",
+    "name": "UNC Wilmington Seahawks"
+  },
+  {
+    "value": 1341,
+    "espn_id": "237",
+    "name": "Union Garnet Chargers"
+  },
+  {
+    "value": 1342,
+    "espn_id": "559",
+    "name": "University of Mary Marauders"
+  },
+  {
+    "value": 1343,
+    "espn_id": "3212",
+    "name": "University of Mexico MEXICO U"
+  },
+  {
+    "value": 1344,
+    "espn_id": "2439",
+    "name": "UNLV Lady Rebels"
+  },
+  {
+    "value": 1345,
+    "espn_id": "182",
+    "name": "UNLV Rebels"
+  },
+  {
+    "value": 1346,
+    "espn_id": "2439",
+    "name": "UNLV Rebels"
+  },
+  {
+    "value": 1347,
+    "espn_id": "389",
+    "name": "Upper Iowa Peacocks"
+  },
+  {
+    "value": 1348,
+    "espn_id": "1239",
+    "name": "Upper Iowa Peacocks"
+  },
+  {
+    "value": 1349,
+    "espn_id": "2667",
+    "name": "Ursinus Bears"
+  },
+  {
+    "value": 1350,
+    "espn_id": "30",
+    "name": "USC Trojans"
+  },
+  {
+    "value": 1351,
+    "espn_id": "68",
+    "name": "USC Trojans"
+  },
+  {
+    "value": 1352,
+    "espn_id": "125",
+    "name": "UT Arlington Mavericks"
+  },
+  {
+    "value": 1353,
+    "espn_id": "250",
+    "name": "UT Arlington Mavericks"
+  },
+  {
+    "value": 1354,
+    "espn_id": "442",
+    "name": "UT Martin Skyhawks"
+  },
+  {
+    "value": 1355,
+    "espn_id": "2630",
+    "name": "UT Martin Skyhawks"
+  },
+  {
+    "value": 1356,
+    "espn_id": "110243",
+    "name": "UT Permian Basin Falcons"
+  },
+  {
+    "value": 1357,
+    "espn_id": "292",
+    "name": "UT Rio Grande Valley Vaqueros"
+  },
+  {
+    "value": 1358,
+    "espn_id": "932",
+    "name": "UT Rio Grande Valley Vaqueros"
+  },
+  {
+    "value": 1359,
+    "espn_id": "26",
+    "name": "Utah Jazz"
+  },
+  {
+    "value": 1360,
+    "espn_id": "129764",
+    "name": "Utah Mammoth"
+  },
+  {
+    "value": 1361,
+    "espn_id": "328",
+    "name": "Utah State Aggies"
+  },
+  {
+    "value": 1362,
+    "espn_id": "454",
+    "name": "Utah State Aggies"
+  },
+  {
+    "value": 1363,
+    "espn_id": "1146",
+    "name": "Utah Tech Trailblazers"
+  },
+  {
+    "value": 1364,
+    "espn_id": "3101",
+    "name": "Utah Tech Trailblazers"
+  },
+  {
+    "value": 1365,
+    "espn_id": "128",
+    "name": "Utah Utes"
+  },
+  {
+    "value": 1366,
+    "espn_id": "254",
+    "name": "Utah Utes"
+  },
+  {
+    "value": 1367,
+    "espn_id": "455",
+    "name": "Utah Valley Wolverines"
+  },
+  {
+    "value": 1368,
+    "espn_id": "3084",
+    "name": "Utah Valley Wolverines"
+  },
+  {
+    "value": 1369,
+    "espn_id": "456",
+    "name": "UTEP Miners"
+  },
+  {
+    "value": 1370,
+    "espn_id": "2638",
+    "name": "UTEP Miners"
+  },
+  {
+    "value": 1371,
+    "espn_id": "390",
+    "name": "Utica Pioneers"
+  },
+  {
+    "value": 1372,
+    "espn_id": "297",
+    "name": "UTSA Roadrunners"
+  },
+  {
+    "value": 1373,
+    "espn_id": "2636",
+    "name": "UTSA Roadrunners"
+  },
+  {
+    "value": 1374,
+    "espn_id": "2842",
+    "name": "UVA Wise Cavaliers"
+  },
+  {
+    "value": 1375,
+    "espn_id": "851",
+    "name": "Valdosta State Blazers"
+  },
+  {
+    "value": 1376,
+    "espn_id": "2673",
+    "name": "Valdosta State Blazers"
+  },
+  {
+    "value": 1377,
+    "espn_id": "628",
+    "name": "Valley City State Vikings"
+  },
+  {
+    "value": 1378,
+    "espn_id": "302",
+    "name": "Valparaiso Beacons"
+  },
+  {
+    "value": 1379,
+    "espn_id": "2674",
+    "name": "Valparaiso Beacons"
+  },
+  {
+    "value": 1380,
+    "espn_id": "22",
+    "name": "Vancouver Canucks"
+  },
+  {
+    "value": 1381,
+    "espn_id": "9727",
+    "name": "Vancouver Whitecaps"
+  },
+  {
+    "value": 1382,
+    "espn_id": "120",
+    "name": "Vanderbilt Commodores"
+  },
+  {
+    "value": 1383,
+    "espn_id": "238",
+    "name": "Vanderbilt Commodores"
+  },
+  {
+    "value": 1384,
+    "espn_id": "204",
+    "name": "VCU Rams"
+  },
+  {
+    "value": 1385,
+    "espn_id": "2670",
+    "name": "VCU Rams"
+  },
+  {
+    "value": 1386,
+    "espn_id": "37",
+    "name": "Vegas Golden Knights"
+  },
+  {
+    "value": 1387,
+    "espn_id": "261",
+    "name": "Vermont Catamounts"
+  },
+  {
+    "value": 1388,
+    "espn_id": "457",
+    "name": "Vermont Catamounts"
+  },
+  {
+    "value": 1389,
+    "espn_id": "293",
+    "name": "Vermont State Castleton Spartans"
+  },
+  {
+    "value": 1390,
+    "espn_id": "222",
+    "name": "Villanova Wildcats"
+  },
+  {
+    "value": 1391,
+    "espn_id": "458",
+    "name": "Villanova Wildcats"
+  },
+  {
+    "value": 1392,
+    "espn_id": "131",
+    "name": "Virginia Cavaliers"
+  },
+  {
+    "value": 1393,
+    "espn_id": "258",
+    "name": "Virginia Cavaliers"
+  },
+  {
+    "value": 1394,
+    "espn_id": "2355",
+    "name": "Virginia Lynchburg Dragons"
+  },
+  {
+    "value": 1395,
+    "espn_id": "330",
+    "name": "Virginia State Trojans"
+  },
+  {
+    "value": 1396,
+    "espn_id": "132",
+    "name": "Virginia Tech Hokies"
+  },
+  {
+    "value": 1397,
+    "espn_id": "259",
+    "name": "Virginia Tech Hokies"
+  },
+  {
+    "value": 1398,
+    "espn_id": "2676",
+    "name": "Virginia Union Panthers"
+  },
+  {
+    "value": 1399,
+    "espn_id": "459",
+    "name": "VMI Keydets"
+  },
+  {
+    "value": 1400,
+    "espn_id": "2678",
+    "name": "VMI Keydets"
+  },
+  {
+    "value": 1401,
+    "espn_id": "89",
+    "name": "Wabash Little Giants"
+  },
+  {
+    "value": 1402,
+    "espn_id": "460",
+    "name": "Wagner Seahawks"
+  },
+  {
+    "value": 1403,
+    "espn_id": "2681",
+    "name": "Wagner Seahawks"
+  },
+  {
+    "value": 1404,
+    "espn_id": "97",
+    "name": "Wake Forest Demon Deacons"
+  },
+  {
+    "value": 1405,
+    "espn_id": "154",
+    "name": "Wake Forest Demon Deacons"
+  },
+  {
+    "value": 1406,
+    "espn_id": "3080",
+    "name": "Waldorf Warriors"
+  },
+  {
+    "value": 1407,
+    "espn_id": "2682",
+    "name": "Walsh Cavaliers"
+  },
+  {
+    "value": 1408,
+    "espn_id": "2683",
+    "name": "Warner Royals"
+  },
+  {
+    "value": 1409,
+    "espn_id": "2685",
+    "name": "Wartburg Knights"
+  },
+  {
+    "value": 1410,
+    "espn_id": "129756",
+    "name": "Wartburg Knights"
+  },
+  {
+    "value": 1411,
+    "espn_id": "2687",
+    "name": "Washburn Ichabods"
+  },
+  {
+    "value": 1412,
+    "espn_id": "129773",
+    "name": "Washburn Ichabods"
+  },
+  {
+    "value": 1413,
+    "espn_id": "2686",
+    "name": "Washington & Jefferson Presidents"
+  },
+  {
+    "value": 1414,
+    "espn_id": "2688",
+    "name": "Washington and Lee Generals"
+  },
+  {
+    "value": 1415,
+    "espn_id": "23",
+    "name": "Washington Capitals"
+  },
+  {
+    "value": 1416,
+    "espn_id": "28",
+    "name": "Washington Commanders"
+  },
+  {
+    "value": 1417,
+    "espn_id": "133",
+    "name": "Washington Huskies"
+  },
+  {
+    "value": 1418,
+    "espn_id": "264",
+    "name": "Washington Huskies"
+  },
+  {
+    "value": 1419,
+    "espn_id": "16",
+    "name": "Washington Mystics"
+  },
+  {
+    "value": 1420,
+    "espn_id": "20",
+    "name": "Washington Nationals"
+  },
+  {
+    "value": 1421,
+    "espn_id": "143",
+    "name": "Washington St. Louis Bears"
+  },
+  {
+    "value": 1422,
+    "espn_id": "134",
+    "name": "Washington State Cougars"
+  },
+  {
+    "value": 1423,
+    "espn_id": "265",
+    "name": "Washington State Cougars"
+  },
+  {
+    "value": 1424,
+    "espn_id": "27",
+    "name": "Washington Wizards"
+  },
+  {
+    "value": 1425,
+    "espn_id": "630",
+    "name": "Wayland Baptist Pioneers"
+  },
+  {
+    "value": 1426,
+    "espn_id": "131",
+    "name": "Wayne State (MI) Warriors"
+  },
+  {
+    "value": 1427,
+    "espn_id": "852",
+    "name": "Wayne State (NE) Wildcats"
+  },
+  {
+    "value": 1428,
+    "espn_id": "2844",
+    "name": "Wayne State (NE) Wildcats"
+  },
+  {
+    "value": 1429,
+    "espn_id": "2845",
+    "name": "Waynesburg Yellow Jackets"
+  },
+  {
+    "value": 1430,
+    "espn_id": "2691",
+    "name": "Webber International Warriors"
+  },
+  {
+    "value": 1431,
+    "espn_id": "461",
+    "name": "Weber State Wildcats"
+  },
+  {
+    "value": 1432,
+    "espn_id": "2692",
+    "name": "Weber State Wildcats"
+  },
+  {
+    "value": 1433,
+    "espn_id": "336",
+    "name": "Wesleyan (CT) Cardinals"
+  },
+  {
+    "value": 1434,
+    "espn_id": "2695",
+    "name": "West Alabama Tigers"
+  },
+  {
+    "value": 1435,
+    "espn_id": "223",
+    "name": "West Chester Golden Rams"
+  },
+  {
+    "value": 1436,
+    "espn_id": "2697",
+    "name": "West Florida Argonauts"
+  },
+  {
+    "value": 1437,
+    "espn_id": "110242",
+    "name": "West Florida Argonauts"
+  },
+  {
+    "value": 1438,
+    "espn_id": "2698",
+    "name": "West Georgia Wolves"
+  },
+  {
+    "value": 1439,
+    "espn_id": "129699",
+    "name": "West Georgia Wolves"
+  },
+  {
+    "value": 1440,
+    "espn_id": "2699",
+    "name": "West Liberty Hilltoppers"
+  },
+  {
+    "value": 1441,
+    "espn_id": "3211",
+    "name": "West Memphis Crusaders"
+  },
+  {
+    "value": 1442,
+    "espn_id": "2704",
+    "name": "West Texas A&M Buffaloes"
+  },
+  {
+    "value": 1443,
+    "espn_id": "136",
+    "name": "West Virginia Mountaineers"
+  },
+  {
+    "value": 1444,
+    "espn_id": "277",
+    "name": "West Virginia Mountaineers"
+  },
+  {
+    "value": 1445,
+    "espn_id": "2707",
+    "name": "West Virginia State Yellow Jackets"
+  },
+  {
+    "value": 1446,
+    "espn_id": "455",
+    "name": "West Virginia Wesleyan Bobcats"
+  },
+  {
+    "value": 1447,
+    "espn_id": "205",
+    "name": "Western Carolina Catamounts"
+  },
+  {
+    "value": 1448,
+    "espn_id": "2717",
+    "name": "Western Carolina Catamounts"
+  },
+  {
+    "value": 1449,
+    "espn_id": "2714",
+    "name": "Western Colorado Mountaineers"
+  },
+  {
+    "value": 1450,
+    "espn_id": "2843",
+    "name": "Western Connecticut State Wolves"
+  },
+  {
+    "value": 1451,
+    "espn_id": "462",
+    "name": "Western Illinois Leathernecks"
+  },
+  {
+    "value": 1452,
+    "espn_id": "2710",
+    "name": "Western Illinois Leathernecks"
+  },
+  {
+    "value": 1453,
+    "espn_id": "84",
+    "name": "Western Kentucky Hilltoppers"
+  },
+  {
+    "value": 1454,
+    "espn_id": "98",
+    "name": "Western Kentucky Hilltoppers"
+  },
+  {
+    "value": 1455,
+    "espn_id": "98",
+    "name": "Western Kentucky Lady Toppers"
+  },
+  {
+    "value": 1456,
+    "espn_id": "463",
+    "name": "Western Michigan Broncos"
+  },
+  {
+    "value": 1457,
+    "espn_id": "2711",
+    "name": "Western Michigan Broncos"
+  },
+  {
+    "value": 1458,
+    "espn_id": "2702",
+    "name": "Western New England Golden Bears"
+  },
+  {
+    "value": 1459,
+    "espn_id": "2703",
+    "name": "Western New Mexico Mustangs"
+  },
+  {
+    "value": 1460,
+    "espn_id": "2848",
+    "name": "Western Oregon Wolves"
+  },
+  {
+    "value": 1461,
+    "espn_id": "2909",
+    "name": "Westfield State Owls"
+  },
+  {
+    "value": 1462,
+    "espn_id": "134087",
+    "name": "Westgate Christian Ravens"
+  },
+  {
+    "value": 1463,
+    "espn_id": "433",
+    "name": "Westminster (MO) Blue Jays"
+  },
+  {
+    "value": 1464,
+    "espn_id": "2849",
+    "name": "Westminster (PA) Titans"
+  },
+  {
+    "value": 1465,
+    "espn_id": "396",
+    "name": "Wheaton (IL) Thunder"
+  },
+  {
+    "value": 1466,
+    "espn_id": "112335",
+    "name": "Wheeling Cardinals"
+  },
+  {
+    "value": 1467,
+    "espn_id": "2850",
+    "name": "Whittier Poets"
+  },
+  {
+    "value": 1468,
+    "espn_id": "2721",
+    "name": "Whitworth Pirates"
+  },
+  {
+    "value": 1469,
+    "espn_id": "206",
+    "name": "Wichita State Shockers"
+  },
+  {
+    "value": 1470,
+    "espn_id": "2724",
+    "name": "Wichita State Shockers"
+  },
+  {
+    "value": 1471,
+    "espn_id": "2725",
+    "name": "Widener Pride"
+  },
+  {
+    "value": 1472,
+    "espn_id": "398",
+    "name": "Wilkes Colonels"
+  },
+  {
+    "value": 1473,
+    "espn_id": "2930",
+    "name": "Willamette Bearcats"
+  },
+  {
+    "value": 1474,
+    "espn_id": "289",
+    "name": "William & Mary Tribe"
+  },
+  {
+    "value": 1475,
+    "espn_id": "2729",
+    "name": "William & Mary Tribe"
+  },
+  {
+    "value": 1476,
+    "espn_id": "2911",
+    "name": "William Jewell Cardinals"
+  },
+  {
+    "value": 1477,
+    "espn_id": "2970",
+    "name": "William Paterson Pioneers"
+  },
+  {
+    "value": 1478,
+    "espn_id": "2912",
+    "name": "William Penn Statesmen"
+  },
+  {
+    "value": 1479,
+    "espn_id": "129741",
+    "name": "William Woods Owls"
+  },
+  {
+    "value": 1480,
+    "espn_id": "853",
+    "name": "William Woods WILLIAM WOODS"
+  },
+  {
+    "value": 1481,
+    "espn_id": "2731",
+    "name": "Williams Ephs"
+  },
+  {
+    "value": 1482,
+    "espn_id": "3130",
+    "name": "Williamson Mechanics"
+  },
+  {
+    "value": 1483,
+    "espn_id": "2733",
+    "name": "Wilmington (OH) Fightin' Quakers"
+  },
+  {
+    "value": 1484,
+    "espn_id": "351",
+    "name": "Wingate Bulldogs"
+  },
+  {
+    "value": 1485,
+    "espn_id": "28",
+    "name": "Winnipeg Jets"
+  },
+  {
+    "value": 1486,
+    "espn_id": "2851",
+    "name": "Winona State Warriors"
+  },
+  {
+    "value": 1487,
+    "espn_id": "2736",
+    "name": "Winston-Salem State Rams"
+  },
+  {
+    "value": 1488,
+    "espn_id": "207",
+    "name": "Winthrop Eagles"
+  },
+  {
+    "value": 1489,
+    "espn_id": "2737",
+    "name": "Winthrop Eagles"
+  },
+  {
+    "value": 1490,
+    "espn_id": "275",
+    "name": "Wisconsin Badgers"
+  },
+  {
+    "value": 1491,
+    "espn_id": "464",
+    "name": "Wisconsin Badgers"
+  },
+  {
+    "value": 1492,
+    "espn_id": "2738",
+    "name": "Wisconsin Eau Claire Blugolds"
+  },
+  {
+    "value": 1493,
+    "espn_id": "2740",
+    "name": "Wisconsin La Crosse Eagles"
+  },
+  {
+    "value": 1494,
+    "espn_id": "2741",
+    "name": "Wisconsin Lutheran Warriors"
+  },
+  {
+    "value": 1495,
+    "espn_id": "271",
+    "name": "Wisconsin Oshkosh Titans"
+  },
+  {
+    "value": 1496,
+    "espn_id": "272",
+    "name": "Wisconsin Platteville Pioneers"
+  },
+  {
+    "value": 1497,
+    "espn_id": "129763",
+    "name": "Wisconsin Platteville Pioneers"
+  },
+  {
+    "value": 1498,
+    "espn_id": "2723",
+    "name": "Wisconsin River Falls Falcons"
+  },
+  {
+    "value": 1499,
+    "espn_id": "2743",
+    "name": "Wisconsin Stevens Point Pointers"
+  },
+  {
+    "value": 1500,
+    "espn_id": "2744",
+    "name": "Wisconsin Stout Blue Devils"
+  },
+  {
+    "value": 1501,
+    "espn_id": "2745",
+    "name": "Wisconsin Whitewater Warhawks"
+  },
+  {
+    "value": 1502,
+    "espn_id": "2746",
+    "name": "Wittenberg Tigers"
+  },
+  {
+    "value": 1503,
+    "espn_id": "208",
+    "name": "Wofford Terriers"
+  },
+  {
+    "value": 1504,
+    "espn_id": "2747",
+    "name": "Wofford Terriers"
+  },
+  {
+    "value": 1505,
+    "espn_id": "2748",
+    "name": "Wooster Fighting Scots"
+  },
+  {
+    "value": 1506,
+    "espn_id": "402",
+    "name": "Worcester State Lancers"
+  },
+  {
+    "value": 1507,
+    "espn_id": "2749",
+    "name": "WPI Engineers"
+  },
+  {
+    "value": 1508,
+    "espn_id": "270",
+    "name": "Wright State Raiders"
+  },
+  {
+    "value": 1509,
+    "espn_id": "2750",
+    "name": "Wright State Raiders"
+  },
+  {
+    "value": 1510,
+    "espn_id": "2706",
+    "name": "WVU Tech Golden Bears"
+  },
+  {
+    "value": 1511,
+    "espn_id": "465",
+    "name": "Wyoming Cowboys"
+  },
+  {
+    "value": 1512,
+    "espn_id": "2751",
+    "name": "Wyoming Cowboys"
+  },
+  {
+    "value": 1513,
+    "espn_id": "2751",
+    "name": "Wyoming Cowgirls"
+  },
+  {
+    "value": 1514,
+    "espn_id": "312",
+    "name": "Xavier Musketeers"
+  },
+  {
+    "value": 1515,
+    "espn_id": "2752",
+    "name": "Xavier Musketeers"
+  },
+  {
+    "value": 1516,
+    "espn_id": "43",
+    "name": "Yale Bulldogs"
+  },
+  {
+    "value": 1517,
+    "espn_id": "466",
+    "name": "Yale Bulldogs"
+  },
+  {
+    "value": 1518,
+    "espn_id": "209",
+    "name": "Youngstown State Penguins"
+  },
+  {
+    "value": 1519,
+    "espn_id": "2754",
+    "name": "Youngstown State Penguins"
+  }
+]

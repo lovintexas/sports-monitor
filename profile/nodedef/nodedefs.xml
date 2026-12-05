@@ -40,6 +40,9 @@
       <st id="GV20" editor="record" />
       <st id="GV21" editor="datetime" />
       <st id="GV22" editor="datetime" />
+      <st id="GV23" editor="opponent" />
+      <st id="GV24" editor="opponent" />
+      <st id="GV25" editor="opponent" />
     </sts>
     <cmds>
       <sends />

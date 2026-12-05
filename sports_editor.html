@@ -135,6 +135,22 @@ button.danger {
     font-size: 13px;
     margin-bottom: 12px;
 }
+.iox-address {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+.iox-address code {
+    user-select: all;
+    overflow-wrap: anywhere;
+}
+.iox-address button {
+    padding: 4px 8px;
+    font-size: 11px;
+}
 .team-score {
     font-size: 26px;
     font-weight: bold;
@@ -593,6 +609,37 @@ function renderTeam(team, state) {
             "offline"
         ));
         return card;
+    }
+
+    if (team.iox_address) {
+        const addressRow = makeElement("div", "", "iox-address");
+
+        addressRow.append(makeElement(
+            "span", "IoX: ", "muted"
+        ));
+
+        addressRow.append(makeElement(
+            "code", team.iox_address
+        ));
+
+        const copy = makeElement("button", "Copy", "secondary");
+        copy.type = "button";
+
+        copy.onclick = async () => {
+            try {
+                await navigator.clipboard.writeText(team.iox_address);
+                copy.textContent = "Copied!";
+            } catch (error) {
+                copy.textContent = "Copy manually";
+            }
+
+            setTimeout(() => {
+                copy.textContent = "Copy";
+            }, 2000);
+        };
+
+        addressRow.append(copy);
+        card.append(addressRow);
     }
 
     const connection = !state

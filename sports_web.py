@@ -324,8 +324,22 @@ def get_configuration():
     except Exception as exc:
         raise HTTPException(503, str(exc))
 
+    identity = json.loads(IDENTITY_FILE.read_text())
+    profile = str(identity.get("profileNum", ""))
+
+    if not profile.isascii() or not profile.isdigit():
+        raise HTTPException(503, "Invalid plugin slot number")
+
+    teams = configured_teams(params)
+
+    for team in teams:
+        if team.get("valid") and team.get("address"):
+            team["iox_address"] = (
+                f"n{int(profile):03d}_{team['address']}"
+            )
+
     return {
-        "teams": configured_teams(params),
+        "teams": teams,
         "max_teams": MAX_TEAMS,
     }
 

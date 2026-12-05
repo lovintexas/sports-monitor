@@ -102,7 +102,7 @@ footer {
 <div>
 <h1>Sports Monitor</h1>
 <p>Live sports scores, schedules and team monitoring for IoX</p>
-<p>Version 1.0.0 &mdash; User Guide</p>
+<p>Version 1.1.0 &mdash; User Guide</p>
 </div>
 </header>
 
@@ -264,6 +264,7 @@ Depending on the available data, each card includes:</p>
 
 <ul>
 <li>Team name and league.</li>
+<li>Full IoX node address with a Copy button.</li>
 <li>Connection status.</li>
 <li>Season record.</li>
 <li>Current or most recent opponent.</li>
@@ -276,6 +277,7 @@ Depending on the available data, each card includes:</p>
 
 <table>
 <tr><th>Button</th><th>Function</th></tr>
+<tr><td>Copy</td><td>Copy the full IoX node address to the clipboard.</td></tr>
 <tr><td>Poll Now</td><td>Queue an immediate data refresh for this team.</td></tr>
 <tr><td>Rename</td><td>Change the team's display name.</td></tr>
 <tr><td>Remove</td><td>Delete the team and its IoX node.</td></tr>
@@ -319,7 +321,7 @@ expressed as Unix time.</td></tr>
 <h2>7. Team Nodes</h2>
 
 <p>Each monitored team has its own IoX node containing the following
-21 status fields.</p>
+26 status fields.</p>
 
 <div class="table-wrap">
 <table>
@@ -368,6 +370,17 @@ negative when behind.</td></tr>
 <td>Unknown, Our Team, Opponent. Available for supported game feeds.</td></tr>
 <tr><td>GV20</td><td>Overtime Losses</td>
 <td>Overtime losses, primarily applicable to hockey.</td></tr>
+<tr><td>GV21</td><td>Next Game Date/Time</td>
+<td>Next game timestamp using IoX date/time formatting.</td></tr>
+<tr><td>GV22</td><td>Last Update Date/Time</td>
+<td>Last successful update using IoX date/time formatting.</td></tr>
+<tr><td>GV23</td><td>Last Game Opponent</td>
+<td>Name of the opponent in the last completed game.</td></tr>
+<tr><td>GV24</td><td>Next Game Opponent</td>
+<td>Name of the opponent in the next scheduled game.</td></tr>
+<tr><td>GV25</td><td>Current Game Opponent</td>
+<td>Name of the live game opponent, or the most recently completed
+game opponent when no game is in progress.</td></tr>
 </table>
 </div>
 
@@ -386,6 +399,18 @@ negative when behind.</td></tr>
 <tr><td>Possession</td><td>0 Unknown, 1 Our Team, 2 Opponent</td></tr>
 </table>
 </div>
+
+<h3>Opponent Names</h3>
+<p>Sports Monitor includes a built-in directory of 1,519 unique
+opponents across its 11 supported leagues. Opponent names are
+available directly in IoX through enumerated status fields.</p>
+
+<p>Each directory entry has a permanent numeric identifier.
+Future directory additions should preserve existing identifiers
+to maintain compatibility with existing IoX programs.</p>
+
+<p>Unknown or unrecognized opponents use value 0 (Unknown).
+Opponent name reporting requires no additional ESPN API requests.</p>
 
 <h3>Understanding Node Values</h3>
 <ul>
@@ -465,6 +490,22 @@ without waiting for the next scheduled poll.</p>
 The following examples illustrate possible applications.
 Replace the example node names, scenes and notification actions
 with those in your own system.</p>
+
+<h3>Opponent Names in Notifications</h3>
+
+<p>Use the Copy button on a team dashboard card to obtain its full
+IoX node address. The address automatically includes the installed
+plugin slot number.</p>
+
+<p>For example, an IoX notification may contain:</p>
+
+<pre>Last opponent: ${sys.node.n027_taa5b0cfe120d0.GV23}
+Next opponent: ${sys.node.n027_taa5b0cfe120d0.GV24}
+Current opponent: ${sys.node.n027_taa5b0cfe120d0.GV25}</pre>
+
+<p>Replace the example node address with the address of your own
+team node. IoX substitutes the displayed opponent name rather
+than the underlying numeric identifier.</p>
 
 <h3>Example 1: Upcoming Game Reminder</h3>
 <pre>If
@@ -726,6 +767,18 @@ not for applications requiring guaranteed real-time sports data.</p>
 
 <section class="card">
 <h2>Version History</h2>
+<h3>Version 1.1.0 &mdash; Opponent Names and Node Addresses</h3>
+<ul>
+<li>Added Last Game Opponent, Next Game Opponent and Current Game Opponent.</li>
+<li>Added a built-in directory of 1,519 unique opponents.</li>
+<li>Opponent names supported in IoX notification substitutions.</li>
+<li>Full IoX node addresses displayed on team dashboard cards.</li>
+<li>One-click clipboard copying of node addresses.</li>
+<li>Automatic plugin slot detection.</li>
+<li>No additional ESPN requests or changes to polling frequency.</li>
+<li>Expanded documentation covering all 26 team node drivers.</li>
+</ul>
+
 <h3>Version 1.0.0 &mdash; Initial Release</h3>
 <ul>
 <li>Support for 11 sports leagues and up to 32 monitored teams.</li>
@@ -746,7 +799,7 @@ GitHub - Sports Monitor</a></p>
 </main>
 
 <footer>
-Sports Monitor &mdash; Version 1.0.0
+Sports Monitor &mdash; Version 1.1.0
 </footer>
 
 </body>

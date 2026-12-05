@@ -8,9 +8,13 @@ game schedules, team records and game results for home automation.
 - Monitor up to 32 teams simultaneously.
 - Support for 11 professional and collegiate sports leagues.
 - Automatic team discovery from ESPN.
-- Individual IoX nodes with 21 status fields per team.
+- Individual IoX nodes with 26 status fields per team.
 - Live scores, game status, game clock and possession.
 - Season records, rankings and upcoming game information.
+- Last, next and current game opponent names available in IoX.
+- Built-in directory of 1,519 unique opponents.
+- Opponent names supported in IoX notification substitutions.
+- Full IoX node addresses with clipboard copying in the web dashboard.
 - Adaptive polling with 30-second intervals during live games.
 - Secure HTTPS configuration interface.
 - Add, rename and remove teams without restarting the plugin.
@@ -42,6 +46,24 @@ game schedules, team records and game results for home automation.
 6. Select a league and add the teams you want to monitor.
 
 Each configured team automatically receives its own IoX node.
+The full node address is displayed on its dashboard card with a Copy button.
+
+Opponent names can be included in IoX notifications using:
+
+    Next opponent: ${sys.node.n027_taa5b0cfe120d0.GV24}
+
+Replace the example node address with the address copied from your
+own dashboard.
+
+Opponent drivers:
+
+| Driver | Field |
+|---|---|
+| GV23 | Last Game Opponent |
+| GV24 | Next Game Opponent |
+| GV25 | Current Game Opponent |
+
+Opponent name reporting requires no additional ESPN API requests.
 
 ## Automation Possibilities
 
@@ -92,6 +114,6 @@ affiliated with or endorsed by ESPN or any sports league.
 
 ## Version
 
-Current version: 1.0.0
+Current version: 1.1.0
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.

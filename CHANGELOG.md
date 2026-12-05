@@ -1,5 +1,30 @@
 # Changelog
 
+## Version 1.1.0 - Opponent Names and Node Addresses
+
+### Sports Monitoring
+
+- Added Last Game Opponent (GV23).
+- Added Next Game Opponent (GV24).
+- Added Current Game Opponent (GV25).
+- Built-in directory of 1,519 unique opponents across 11 leagues.
+- Permanent opponent identifiers for future directory expansion.
+- Opponent names supported in IoX notification variable substitution.
+- No additional ESPN API requests or polling changes.
+
+### Web Configuration
+
+- Full IoX node address displayed on each configured team card.
+- Copy button for convenient clipboard copying.
+- Automatic detection and formatting of the installed plugin slot.
+- Existing node addresses and saved configuration remain unchanged.
+
+### Documentation
+
+- Updated README and HTML user guide.
+- Added opponent notification substitution examples.
+- Documented all 26 team node drivers.
+
 ## Version 1.0.0 - Initial Release
 
 ### Sports Monitoring
