@@ -30,7 +30,7 @@ from sports_config_bridge import start_bridge
 
 LOGGER = udi_interface.LOGGER
 
-VERSION = "1.0.2"
+VERSION = "1.1.0"
 
 
 class Controller(udi_interface.Node):
