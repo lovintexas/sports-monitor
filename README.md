@@ -8,7 +8,9 @@ game schedules, team records and game results for home automation.
 - Monitor up to 32 teams simultaneously.
 - Support for 11 professional and collegiate sports leagues.
 - Automatic team discovery from ESPN.
-- Individual IoX nodes with 26 status fields per team.
+- Individual IoX nodes with 32 status fields per team.
+- TV Network and TV Market information for current/most recent, next and last games.
+- Readable broadcast network names and National, Regional, Mixed or Unknown market classifications.
 - Live scores, game status, game clock and possession.
 - Season records, rankings and upcoming game information.
 - Last, next and current game opponent names available in IoX.
@@ -61,7 +63,7 @@ Opponent drivers:
 |---|---|
 | GV23 | Last Game Opponent |
 | GV24 | Next Game Opponent |
-| GV25 | Current Game Opponent |
+| GV25 | Current/Most Recent Game Opponent |
 
 Opponent name reporting requires no additional ESPN API requests.
 
