@@ -13,6 +13,7 @@ from pathlib import Path
 from copy import deepcopy
 
 import udi_interface
+import markdown2
 
 from sports_engine import SportsEngine
 from sports_team import SportsTeam
@@ -655,6 +656,11 @@ if __name__ == "__main__":
             polyglot.STOP,
             stop_handler,
         )
+
+        configuration_help = Path(__file__).resolve().parent / "configdoc.md"
+        if configuration_help.is_file():
+            cfgdoc = markdown2.markdown_path(str(configuration_help))
+            polyglot.setCustomParamsDoc(cfgdoc)
 
         polyglot.ready()
 
