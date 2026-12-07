@@ -20,6 +20,33 @@ def opponent_value(game):
     )
 
 
+
+BROADCAST_NETWORKS = {
+    entry["name"].casefold(): entry["value"]
+    for entry in json.loads(
+        Path(__file__).with_name("broadcast_directory.json").read_text()
+    )
+}
+
+BROADCAST_COVERAGE = {
+    "Unknown": 0,
+    "National": 1,
+    "Regional": 2,
+    "Mixed": 3,
+}
+
+
+def broadcast_network_value(game):
+    name = str(game.get("broadcast_network") or "").strip()
+    return BROADCAST_NETWORKS.get(name.casefold(), 0)
+
+
+def broadcast_coverage_value(game):
+    return BROADCAST_COVERAGE.get(
+        game.get("broadcast_coverage"), 0
+    )
+
+
 LOGGER = udi_interface.LOGGER
 
 GAME_STATUS = {
@@ -145,6 +172,12 @@ class SportsTeam(udi_interface.Node):
         {"driver": "GV23", "value": 0, "uom": 25},
         {"driver": "GV24", "value": 0, "uom": 25},
         {"driver": "GV25", "value": 0, "uom": 25},
+        {"driver": "GV26", "value": 0, "uom": 25},
+        {"driver": "GV27", "value": 0, "uom": 25},
+        {"driver": "GV28", "value": 0, "uom": 25},
+        {"driver": "GV29", "value": 0, "uom": 25},
+        {"driver": "GV30", "value": 0, "uom": 25},
+        {"driver": "GV31", "value": 0, "uom": 25},
     ]
 
     def __init__(self, polyglot, primary, address, name,
@@ -215,6 +248,12 @@ class SportsTeam(udi_interface.Node):
             "GV23": opponent_value(previous),
             "GV24": opponent_value(upcoming),
             "GV25": opponent_value(current),
+            "GV26": broadcast_coverage_value(current),
+            "GV27": broadcast_coverage_value(upcoming),
+            "GV28": broadcast_coverage_value(previous),
+            "GV29": broadcast_network_value(current),
+            "GV30": broadcast_network_value(upcoming),
+            "GV31": broadcast_network_value(previous),
         }
 
         for driver, value in values.items():

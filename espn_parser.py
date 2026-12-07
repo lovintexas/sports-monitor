@@ -1,9 +1,10 @@
 """Normalize ESPN game and schedule data."""
 
 from espn_api import ESPNClient
+from sports_broadcast import parse_broadcasts
 
 
-def parse_game(event, team_id):
+def parse_game(event, team_id, league=None):
     team_id = str(team_id)
     competitions = event.get("competitions") or []
 
@@ -75,6 +76,7 @@ def parse_game(event, team_id):
     date = event.get("date") or c.get("date")
 
     return {
+        **parse_broadcasts(c, league=league),
         "event_id": str(event.get("id") or c.get("id")),
         "name": event.get("name", ""),
         "timestamp": ESPNClient.parse_timestamp(date),
@@ -109,12 +111,12 @@ def parse_game(event, team_id):
     }
 
 
-def parse_schedule(data, team_id):
+def parse_schedule(data, team_id, league=None):
     team = data.get("team", {})
     games = []
 
     for event in data.get("events", []):
-        game = parse_game(event, team_id)
+        game = parse_game(event, team_id, league=league)
 
         if game is not None:
             games.append(game)

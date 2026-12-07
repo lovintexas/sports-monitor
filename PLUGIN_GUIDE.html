@@ -102,7 +102,7 @@ footer {
 <div>
 <h1>Sports Monitor</h1>
 <p>Live sports scores, schedules and team monitoring for IoX</p>
-<p>Version 1.1.0 &mdash; User Guide</p>
+<p>Version 1.2.0 &mdash; User Guide</p>
 </div>
 </header>
 
@@ -767,6 +767,18 @@ not for applications requiring guaranteed real-time sports data.</p>
 
 <section class="card">
 <h2>Version History</h2>
+<h3>Version 1.2.0 &mdash; TV Broadcast Information</h3>
+<ul>
+<li>Added TV Network and TV Market fields for current/most recent, next and last games.</li>
+<li>Added a directory of 56 broadcast networks with readable IoX values.</li>
+<li>Added National, Regional, Mixed and Unknown TV Market classifications.</li>
+<li>Conservatively classifies NFL FOX/CBS coverage as Unknown when regional distribution cannot be determined reliably.</li>
+<li>Preserves broadcast information when live ESPN updates omit it.</li>
+<li>Renamed Current Game labels to Current/Most Recent Game for clarity.</li>
+<li>Preserved existing IoX driver IDs, node addresses and program compatibility.</li>
+<li>No additional ESPN requests or changes to polling frequency.</li>
+</ul>
+
 <h3>Version 1.1.0 &mdash; Opponent Names and Node Addresses</h3>
 <ul>
 <li>Added Last Game Opponent, Next Game Opponent and Current Game Opponent.</li>
@@ -799,7 +811,7 @@ GitHub - Sports Monitor</a></p>
 </main>
 
 <footer>
-Sports Monitor &mdash; Version 1.1.0
+Sports Monitor &mdash; Version 1.2.0
 </footer>
 
 </body>

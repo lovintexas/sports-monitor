@@ -1,5 +1,16 @@
 # Changelog
 
+## Version 1.2.0 - TV Broadcast Information
+
+- Added TV Network and TV Market fields for current/most recent, next, and last games.
+- Added 56 broadcast network names with IoX enumeration support.
+- Added National, Regional, Mixed, and Unknown TV Market classifications.
+- Improved NFL FOX/CBS classification to avoid incorrectly identifying regional games as national.
+- Preserved broadcast information when ESPN live updates omit it.
+- Renamed Current Game labels to Current/Most Recent Game.
+- Preserved existing IoX driver IDs, node addresses, and program compatibility.
+- No additional ESPN requests or changes to polling frequency.
+
 ## Version 1.1.0 - Opponent Names and Node Addresses
 
 ### Sports Monitoring

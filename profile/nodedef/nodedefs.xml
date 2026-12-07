@@ -43,6 +43,12 @@
       <st id="GV23" editor="opponent" />
       <st id="GV24" editor="opponent" />
       <st id="GV25" editor="opponent" />
+      <st id="GV26" editor="broadcastcoverage" />
+      <st id="GV27" editor="broadcastcoverage" />
+      <st id="GV28" editor="broadcastcoverage" />
+      <st id="GV29" editor="broadcastnetwork" />
+      <st id="GV30" editor="broadcastnetwork" />
+      <st id="GV31" editor="broadcastnetwork" />
     </sts>
     <cmds>
       <sends />

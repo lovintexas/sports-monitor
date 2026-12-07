@@ -49,4 +49,10 @@
   <editor id="opponent">
     <range uom="25" subset="0-1519" nls="OPPONENT" />
   </editor>
+  <editor id="broadcastcoverage">
+    <range uom="25" subset="0-3" nls="BROADCASTCOVERAGE" />
+  </editor>
+  <editor id="broadcastnetwork">
+    <range uom="25" subset="0-56" nls="BROADCASTNETWORK" />
+  </editor>
 </editors>

@@ -72,7 +72,7 @@ class SportsEngine:
             if g.get("completed")
         }
 
-        schedule = parse_schedule(raw, team["team_id"])
+        schedule = parse_schedule(raw, team["team_id"], league=team["league"])
 
         games = {
             g["event_id"]: g
@@ -131,9 +131,16 @@ class SportsEngine:
 
         for event in scoreboard.get("events", []):
             if str(event.get("id")) == event_id:
-                parsed = parse_game(event, team_id)
+                parsed = parse_game(event, team_id, league=league)
 
                 if parsed:
+                    if not parsed.get("broadcasts"):
+                        for field in (
+                            "broadcasts",
+                            "broadcast_coverage",
+                            "broadcast_network",
+                        ):
+                            parsed[field] = game.get(field)
                     return parsed
 
         # Individual game fallback.
@@ -146,12 +153,20 @@ class SportsEngine:
             "competitions": header.get("competitions", []),
         }
 
-        parsed = parse_game(event, team_id)
+        parsed = parse_game(event, team_id, league=league)
 
         if parsed:
             if not parsed["timestamp"]:
                 parsed["timestamp"] = game["timestamp"]
                 parsed["time_valid"] = game["time_valid"]
+
+            if not parsed.get("broadcasts"):
+                for field in (
+                    "broadcasts",
+                    "broadcast_coverage",
+                    "broadcast_network",
+                ):
+                    parsed[field] = game.get(field)
 
             return parsed
 

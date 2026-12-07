@@ -114,6 +114,6 @@ affiliated with or endorsed by ESPN or any sports league.
 
 ## Version
 
-Current version: 1.1.0
+Current version: 1.2.0
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.
